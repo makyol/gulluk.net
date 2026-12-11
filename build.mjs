@@ -4,22 +4,32 @@ const project = new URL('./', import.meta.url);
 const host = 'https://gulluk.net';
 const languages = { tr: 'Türkçe', en: 'English', de: 'Deutsch' };
 const sections = ['eat', 'stay', 'around'];
+const sectionPaths = {
+  tr: { eat: 'yemek', stay: 'konaklama', around: 'gezi' },
+  en: { eat: 'eat', stay: 'stay', around: 'around' },
+  de: { eat: 'essen', stay: 'unterkunft', around: 'umgebung' }
+};
 const load = async path => JSON.parse(await readFile(new URL(path, project), 'utf8'));
 const [copy, places] = await Promise.all([load('data/copy.json'), load('data/places.json')]);
 const esc = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 })[char]);
-const route = (lang, business = false) => `/${lang}/${business ? 'business/' : ''}`;
-const alternates = business => [
-  ...Object.keys(languages).map(lang => [lang, route(lang, business)]),
-  ['x-default', route('tr', business)]
+const route = (lang, page = false) => {
+  if (page === true) return `/${lang}/business/`;
+  if (page) return `/${lang}/${sectionPaths[lang][page.section]}/${page.slug}/`;
+  return `/${lang}/`;
+};
+const alternates = page => [
+  ...Object.keys(languages).map(lang => [lang, route(lang, page)]),
+  ['x-default', route('tr', page)]
 ];
-const alternateLinks = business => alternates(business).map(([lang, url]) =>
+const alternateLinks = page => alternates(page).map(([lang, url]) =>
   `<link rel="alternate" hreflang="${lang}" href="${host}${url}">`).join('\n');
 const arrow = '<span aria-hidden="true">↗</span>';
 const mark = '<span class="mark" aria-hidden="true">≈</span>';
 
-function layout(lang, business, content) {
+function layout(lang, page, content, metadata = {}) {
+  const business = page === true;
   const t = copy[lang];
   const home = route(lang);
   const title = business ? `${t.businessTitle} · Güllük.net` : `${t.subtitle} · Güllük.net`;
@@ -29,17 +39,17 @@ function layout(lang, business, content) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102653">
-<meta name="description" content="${esc(business ? t.businessIntro : t.intro)}">
-<title>${esc(title)}</title>
-<link rel="canonical" href="${host}${route(lang, business)}">
-${alternateLinks(business)}
-<link rel="stylesheet" href="/assets/site.css">
+<meta name="description" content="${esc(metadata.description ?? (business ? t.businessIntro : t.intro))}">
+<title>${esc(metadata.title ?? title)}</title>
+<link rel="canonical" href="${host}${route(lang, page)}">
+${alternateLinks(page)}
+<link rel="stylesheet" href="/assets/site.css">${metadata.schema ?? ''}
 </head>
 <body>
 <a class="skip" href="#main">${esc(t.skip)}</a>
 <header class="site-header"><div class="wrap header-inner">
   <a class="brand" href="${home}">${mark}Güllük<span>.net</span></a>
-  <nav class="languages" aria-label="Türkçe / English / Deutsch">${Object.entries(languages).map(([code, label]) => `<a href="${route(code, business)}" lang="${code}" hreflang="${code}" aria-label="${label}"${code === lang ? ' aria-current="page"' : ''}>${code.toUpperCase()}</a>`).join('')}</nav>
+  <nav class="languages" aria-label="Türkçe / English / Deutsch">${Object.entries(languages).map(([code, label]) => `<a href="${route(code, page)}" lang="${code}" hreflang="${code}" aria-label="${label}"${code === lang ? ' aria-current="page"' : ''}>${code.toUpperCase()}</a>`).join('')}</nav>
 </div></header>
 <nav class="site-nav" aria-label="${esc(t.home)}"><div class="wrap nav-inner">
   ${sections.map((section, index) => `<a href="${home}#${section}">${esc(t.nav[index])}</a>`).join('')}
@@ -56,17 +66,79 @@ ${alternateLinks(business)}
 </html>`;
 }
 
+const defaultTypes = { eat: 'Restaurant', stay: 'LodgingBusiness', around: 'TouristAttraction' };
+const directoryPlaces = Object.fromEntries(sections.map(section => [section, places[section].map(
+  ([name, tr, en, de, search, details]) => ({ section, name, lines: { tr, en, de }, search, ...details })
+)]));
+
+function localizedPlace(lang, place) {
+  const title = Array.isArray(place.name) ? place.name[Object.keys(languages).indexOf(lang)] : place.name;
+  const query = place.search ?? `${title}, Güllük, Milas`;
+  return {
+    title,
+    line: place.lines[lang] ?? place.lines.tr,
+    map: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`
+  };
+}
+
 function directory(lang, section, sectionIndex) {
   const t = copy[lang];
-  const index = Object.keys(languages).indexOf(lang);
   return `<section class="directory directory-${section}" id="${section}">
   <div class="directory-head"><h2>${esc(t.nav[sectionIndex])}</h2><p>${esc(t[section])}</p></div>
-  <ul>${places[section].map(([name, tr, en, de, search]) => {
-    const title = Array.isArray(name) ? name[index] : name;
-    const description = [tr, en, de][index] ?? tr;
-    const query = search ?? `${title}, Güllük, Milas`;
-    return `<li><a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(query)}" aria-label="${esc(`${title} · ${t.map}`)}"><div><strong>${esc(title)}</strong>${description ? `<span>${esc(description)}</span>` : ''}</div>${arrow}</a></li>`;
+  <ul>${directoryPlaces[section].map(place => {
+    const { title, line, map } = localizedPlace(lang, place);
+    return `<li><a href="${route(lang, place)}"><div><strong>${esc(title)}</strong>${line ? `<span>${esc(line)}</span>` : ''}</div></a><a class="directory-map" href="${esc(map)}" aria-label="${esc(`${title} · ${t.map}`)}" title="${esc(t.map)}">${arrow}</a></li>`;
   }).join('')}</ul></section>`;
+}
+
+function placePage(lang, place) {
+  const t = copy[lang];
+  const { title, line, map } = localizedPlace(lang, place);
+  const sectionLabel = t.nav[sections.indexOf(place.section)];
+  const sectionLink = `${route(lang)}#${place.section}`;
+  const url = host + route(lang, place);
+  const description = `${title} · Güllük, Milas. ${line ? `${line}.` : t.placeListing[place.section]}`;
+  const schemas = [{
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      ['Güllük', host + route(lang)], [sectionLabel, host + sectionLink], [title, url]
+    ].map(([name, item], index) => ({ '@type': 'ListItem', position: index + 1, name, item }))
+  }, {
+    '@context': 'https://schema.org',
+    '@type': place.type ?? defaultTypes[place.section],
+    name: title,
+    url,
+    description,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Güllük',
+      addressRegion: 'Muğla',
+      postalCode: '48670',
+      addressCountry: 'TR',
+      ...(place.streetAddress && { streetAddress: place.streetAddress })
+    },
+    ...(place.geo && { geo: { '@type': 'GeoCoordinates', ...place.geo } }),
+    hasMap: map
+  }];
+  const schema = schemas.map(entity =>
+    `<script type="application/ld+json">${JSON.stringify(entity).replace(/</g, '\\u003c')}</script>`
+  ).join('\n');
+  return layout(lang, place, `<div class="wrap business">
+  <section class="business-intro">
+    <p class="region">${esc(t.region)}</p>
+    <h1>${esc(title)}</h1>
+    ${line ? `<p class="intro">${esc(line)}</p>` : `<p class="intro">${esc(t.placeListing[place.section])}</p>`}
+    ${place.streetAddress ? `<p class="intro">${esc(place.streetAddress)}</p>` : ''}
+    <a class="button" href="${esc(map)}">${esc(t.map)} ${arrow}</a>
+  </section>
+  <section class="business-feature">
+    <h2>${esc(t.placeVisit)}</h2>
+    <p>${esc(t.placeFacts[place.fact] ?? t[place.fact])}</p>
+    <p>${esc(t.placeCheck)}</p>
+    <a class="text-link" href="${sectionLink}"><span aria-hidden="true">←</span> ${esc(sectionLabel)}</a>
+  </section>
+</div>`, { title: `${title} · Güllük, Milas · Güllük.net`, description, schema });
 }
 
 function homePage(lang) {
@@ -114,11 +186,21 @@ async function emit(path, content) {
 }
 
 const sitemap = [];
+async function emitPage(lang, page, content) {
+  const url = route(lang, page);
+  await emit(`${url.slice(1)}index.html`, content);
+  const links = alternates(page).map(([code, href]) =>
+    `    <xhtml:link rel="alternate" hreflang="${code}" href="${host}${href}" />`).join('\n');
+  sitemap.push(`  <url><loc>${host}${url}</loc>\n${links}\n  </url>`);
+}
+
 for (const lang of Object.keys(languages)) {
-  for (const business of [false, true]) {
-    const url = route(lang, business);
-    await emit(`${url.slice(1)}index.html`, business ? businessPage(lang) : homePage(lang));
-    sitemap.push(`  <url><loc>${host}${url}</loc>\n${alternates(business).map(([code, href]) => `    <xhtml:link rel="alternate" hreflang="${code}" href="${host}${href}" />`).join('\n')}\n  </url>`);
+  await emitPage(lang, false, homePage(lang));
+  await emitPage(lang, true, businessPage(lang));
+  for (const section of sections) {
+    for (const place of directoryPlaces[section]) {
+      await emitPage(lang, place, placePage(lang, place));
+    }
   }
 }
 await Promise.all([

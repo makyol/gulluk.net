@@ -1,25 +1,25 @@
 {
   "eat": [
-    ["Güllük Ata Restoran", "Manastır Caddesi · Balık ve meze", "Manastır Caddesi · Fish and meze", "Manastır Caddesi · Fisch und Meze"],
-    ["Berkhan Restaurant", "Limanda · 1994’ten beri", "At the harbor · Since 1994", "Am Hafen · Seit 1994"],
-    ["Eski Depo", "İskele Caddesi · Eski depoda balık", "İskele Caddesi · Fish in an old warehouse", "İskele Caddesi · Fisch im alten Lagerhaus"],
-    ["Köfteci Mustafa", "Hermias Caddesi"],
-    ["Doğa Cafe & Restaurant", "Adnan Menderes Caddesi · Ev yemekleri, gözleme ve kahvaltı", "Adnan Menderes Caddesi · Home cooking, gözleme and breakfast", "Adnan Menderes Caddesi · Hausmannskost, Gözleme und Frühstück"],
-    ["Polat Global Cafe & Restaurant", "Manastır halk plajı yanında", "By Manastır public beach", "Am öffentlichen Strand von Manastır"],
-    ["Belediye çay bahçesi", "İskelede çay · Tekne hemen yanından kalkar", "Tea on the pier · The boat leaves next door", "Tee am Anleger · Das Boot fährt gleich daneben ab"]
+    ["Güllük Ata Restoran", "Manastır Caddesi · Balık ve meze", "Manastır Caddesi · Fish and meze", "Manastır Caddesi · Fisch und Meze", null, {"slug": "gulluk-ata-restoran", "fact": "fish"}],
+    ["Berkhan Restaurant", "Limanda · 1994’ten beri", "At the harbor · Since 1994", "Am Hafen · Seit 1994", null, {"slug": "berkhan-restaurant", "fact": "fish"}],
+    ["Eski Depo", "İskele Caddesi · Eski depoda balık", "İskele Caddesi · Fish in an old warehouse", "İskele Caddesi · Fisch im alten Lagerhaus", null, {"slug": "eski-depo", "fact": "warehouses"}],
+    ["Köfteci Mustafa", "Hermias Caddesi", null, null, null, {"slug": "kofteci-mustafa", "fact": "market"}],
+    ["Doğa Cafe & Restaurant", "Adnan Menderes Caddesi · Ev yemekleri, gözleme ve kahvaltı", "Adnan Menderes Caddesi · Home cooking, gözleme and breakfast", "Adnan Menderes Caddesi · Hausmannskost, Gözleme und Frühstück", null, {"slug": "doga-cafe-restaurant", "fact": "market", "type": "CafeOrCoffeeShop", "streetAddress": "Adnan Menderes Caddesi 3/A", "geo": {"latitude": 37.237535, "longitude": 27.597673}}],
+    ["Polat Global Cafe & Restaurant", "Manastır halk plajı yanında", "By Manastır public beach", "Am öffentlichen Strand von Manastır", null, {"slug": "polat-global-cafe-restaurant", "fact": "beachSeason", "type": "CafeOrCoffeeShop", "streetAddress": "Manastır, 271. Sokak no:38", "geo": {"latitude": 37.24093, "longitude": 27.599523}}],
+    ["Belediye çay bahçesi", "İskelede çay · Tekne hemen yanından kalkar", "Tea on the pier · The boat leaves next door", "Tee am Anleger · Das Boot fährt gleich daneben ab", null, {"slug": "belediye-cay-bahcesi", "fact": "boat", "type": "CafeOrCoffeeShop"}]
   ],
   "stay": [
-    ["Med-Inn Hotel"],
-    ["Güllük Yalı Boutique Otel"],
-    ["Hermias Butik Pansiyon"],
-    ["Roseira Mar-Inn", "Manastır kıyısı · Rehbere göre 2024’te açıldı", "Manastır shore · Listed as opened in 2024", "An der Manastır-Küste · Laut Reiseführer 2024 eröffnet"]
+    ["Med-Inn Hotel", null, null, null, null, {"slug": "med-inn-hotel", "fact": "beachSeason"}],
+    ["Güllük Yalı Boutique Otel", null, null, null, null, {"slug": "gulluk-yali-boutique-otel", "fact": "warehouses"}],
+    ["Hermias Butik Pansiyon", null, null, null, null, {"slug": "hermias-butik-pansiyon", "fact": "market"}],
+    ["Roseira Mar-Inn", "Manastır kıyısı · Rehbere göre 2024’te açıldı", "Manastır shore · Listed as opened in 2024", "An der Manastır-Küste · Laut Reiseführer 2024 eröffnet", null, {"slug": "roseira-mar-inn", "fact": "beachSeason"}]
   ],
   "around": [
-    [["İskele ve taş depolar", "Pier and stone warehouses", "Anleger und steinerne Lagerhäuser"], "Hermias ve yunus heykeli", "Hermias-and-dolphin statue", "Statue von Hermias und dem Delfin", "Güllük Hermias Heykeli"],
-    [["Manastır halk plajı", "Manastır public beach", "Öffentlicher Strand von Manastır"], "", "", "", "Manastır Halk Plajı Güllük"],
-    ["Egesu Güllük Marina"],
-    ["Iasos", "Kıyıkışlacık", "Kıyıkışlacık", "Kıyıkışlacık", "Iasos Antik Kenti Kıyıkışlacık"],
-    [["Zeytinlikuyu plajı", "Zeytinlikuyu beach", "Strand von Zeytinlikuyu"], "", "", "", "Zeytinlikuyu Plajı Kıyıkışlacık"],
-    [["Perşembe pazarı", "Thursday market", "Donnerstagsmarkt"], "Gazhane Caddesi", "Gazhane Caddesi", "Gazhane Caddesi", "Güllük Pazarı Gazhane Caddesi"]
+    [["İskele ve taş depolar", "Pier and stone warehouses", "Anleger und steinerne Lagerhäuser"], "Hermias ve yunus heykeli", "Hermias-and-dolphin statue", "Statue von Hermias und dem Delfin", "Güllük Hermias Heykeli", {"slug": "iskele-ve-tas-depolar", "fact": "warehouses"}],
+    [["Manastır halk plajı", "Manastır public beach", "Öffentlicher Strand von Manastır"], "", "", "", "Manastır Halk Plajı Güllük", {"slug": "manastir-halk-plaji", "fact": "beachSeason", "type": "Beach"}],
+    ["Egesu Güllük Marina", null, null, null, null, {"slug": "egesu-gulluk-marina", "fact": "harbor"}],
+    ["Iasos", "Kıyıkışlacık", "Kıyıkışlacık", "Kıyıkışlacık", "Iasos Antik Kenti Kıyıkışlacık", {"slug": "iasos", "fact": "boatCheck"}],
+    [["Zeytinlikuyu plajı", "Zeytinlikuyu beach", "Strand von Zeytinlikuyu"], "", "", "", "Zeytinlikuyu Plajı Kıyıkışlacık", {"slug": "zeytinlikuyu-plaji", "fact": "beachSeason", "type": "Beach"}],
+    [["Perşembe pazarı", "Thursday market", "Donnerstagsmarkt"], "Gazhane Caddesi", "Gazhane Caddesi", "Gazhane Caddesi", "Güllük Pazarı Gazhane Caddesi", {"slug": "persembe-pazari", "fact": "market"}]
   ]
 }

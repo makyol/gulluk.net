@@ -30,7 +30,21 @@
     "home": "Güllük rehberi",
     "province": "Muğla’yı keşfet",
     "sources": "Rehber kaynakları",
-    "skip": "İçeriğe geç"
+    "skip": "İçeriğe geç",
+    "placeVisit": "Ziyaret bilgileri",
+    "placeCheck": "Saatler ve fiyatlar bu rehberde listelenmiyor. Yerinde kontrol edin.",
+    "placeListing": {
+      "eat": "Güllük yeme içme rehberinde.",
+      "stay": "Güllük konaklama rehberinde.",
+      "around": "Güllük gezi rehberinde."
+    },
+    "placeFacts": {
+      "fish": "Güllük’te balık sipariş ederken lüfer, kefal veya çipura olup olmadığını sorun.",
+      "warehouses": "Limandaki taş depolar bugün dükkân ve restoran olarak kullanılıyor.",
+      "market": "Perşembe pazarı Gazhane Caddesi’nde kurulur.",
+      "beachSeason": "Plaj sezonu mayıstan ekime sürer.",
+      "harbor": "Güllük limanı yıl boyunca çalışır."
+    }
   },
   "en": {
     "subtitle": "Güllük harbor guide",
@@ -63,7 +77,21 @@
     "home": "Güllük guide",
     "province": "Explore Muğla",
     "sources": "Guide sources",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "placeVisit": "Visiting information",
+    "placeCheck": "Hours and prices are not listed here. Check at the door.",
+    "placeListing": {
+      "eat": "In the Güllük food and drink guide.",
+      "stay": "In the Güllük accommodation guide.",
+      "around": "In the Güllük sightseeing guide."
+    },
+    "placeFacts": {
+      "fish": "When ordering fish in Güllük, ask if bluefish, grey mullet or sea bream is available.",
+      "warehouses": "The stone warehouses at the harbor now house shops and restaurants.",
+      "market": "The Thursday market takes place on Gazhane Caddesi.",
+      "beachSeason": "Beach season runs from May through October.",
+      "harbor": "Güllük harbor works year-round."
+    }
   },
   "de": {
     "subtitle": "Hafenführer für Güllük",
@@ -96,6 +124,20 @@
     "home": "Güllük-Reiseführer",
     "province": "Muğla entdecken",
     "sources": "Quellen des Reiseführers",
-    "skip": "Zum Inhalt springen"
+    "skip": "Zum Inhalt springen",
+    "placeVisit": "Hinweise zum Besuch",
+    "placeCheck": "Öffnungszeiten und Preise sind hier nicht aufgeführt. Fragen Sie vor Ort nach.",
+    "placeListing": {
+      "eat": "Im Güllük-Reiseführer für Essen und Trinken.",
+      "stay": "Im Güllük-Reiseführer für Unterkünfte.",
+      "around": "Im Güllük-Reiseführer für Ausflüge."
+    },
+    "placeFacts": {
+      "fish": "Fragen Sie bei der Fischbestellung in Güllük nach Blaufisch, Meeräsche oder Dorade.",
+      "warehouses": "In den steinernen Lagerhäusern am Hafen befinden sich heute Läden und Restaurants.",
+      "market": "Der Donnerstagsmarkt findet in der Gazhane Caddesi statt.",
+      "beachSeason": "Die Strandsaison dauert von Mai bis Oktober.",
+      "harbor": "Der Hafen von Güllük ist das ganze Jahr in Betrieb."
+    }
   }
 }
