@@ -1,0 +1,259 @@
+{
+  "id": "thursday-market-olive-oil",
+  "category": "culture",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": ["overview", "seafood", "milas-day-trips", "one-day-itinerary"],
+  "places": ["persembe-pazari", "doga-cafe-restaurant", "kofteci-mustafa"],
+  "sources": [
+    ["Milas Zeytinyağı (Türk Patent Coğrafi İşaretler)", "https://ci.turkpatent.gov.tr/cografi-isaretler/detay/38126"],
+    ["AB Muğla’nın Milas yağlı zeytinini tanıdı (EEAS)", "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/ab-mu%C4%9Fla%E2%80%99n%C4%B1n-milas-ya%C4%9Fl%C4%B1-zeytinini-tan%C4%B1d%C4%B1_tr"],
+    ["Milas (Wikipedia)", "https://en.wikipedia.org/wiki/Milas"],
+    ["Güllük Gezilecek Yerler (BodrumGuru)", "https://bodrumguru.com/gulluk-rehberi/"]
+  ],
+  "tr": {
+    "slug": "persembe-pazari-ve-milas-zeytinyagi",
+    "title": "Güllük Perşembe pazarı ve Milas zeytinyağı",
+    "description": "Gazhane Caddesi’nde kurulan Güllük Perşembe pazarı ile AB coğrafi işaretli Milas zeytinyağı, Memecik yağlı zeytini ve Milas halıları hakkında rehber.",
+    "answer": "Güllük’ün haftalık semt pazarı her perşembe Gazhane Caddesi’nde kurulur ve yıl boyunca taze meyve, sebze ile yerel ürünler sunar. Güllük aynı zamanda Milas ilçesine bağlıdır; Milas zeytinyağı (2020) ve Milas yağlı zeytini (2023) Avrupa Birliği’nden Menşe Adı (PDO) coğrafi işareti almış iki yöresel üründür.",
+    "facts": [
+      ["Pazar günü ve yeri", "Her perşembe · Gazhane Caddesi, Güllük"],
+      ["AB tescilli ürünler", "Milas Zeytinyağı (2020) ve Milas Yağlı Zeytini (2023)"],
+      ["Zeytin çeşidi", "Bölgeye özgü Memecik zeytini (~13,18 milyon ağaç)"],
+      ["El sanatı", "Milas çevresindeki köylerde dokunan yün Milas halıları"],
+      ["Alışveriş notu", "Zeytinyağı ve yerel ürünler için etiket ve üreticiyi sorun"]
+    ],
+    "sections": [
+      {
+        "h": "Güllük Perşembe pazarı nerede kurulur?",
+        "p": [
+          "Güllük’ün haftalık pazarı her perşembe günü Gazhane Caddesi’nde kurulur. Kışın da yazın da işleyen bu pazar, mevsim sebze ve meyvelerini, yeşillikleri, zeytin ve günlük ihtiyaçları bulmak için mahallenin ana buluşma noktasıdır.",
+          "Yaz aylarında öğle sıcağından önce, sabah saatlerinde pazarı gezmek hem daha serin olur hem de çevredeki Adnan Menderes Caddesi üzerindeki Doğa Cafe & Restaurant veya Hermias Caddesi tarafındaki esnaf lokantalarıyla kolayca birleşir."
+        ]
+      },
+      {
+        "h": "AB coğrafi işaretli Milas zeytinyağı ve yağlı zeytini",
+        "p": [
+          "Güllük’ün bağlı olduğu Milas ilçesi zeytincilikle öne çıkar; Milas Ticaret ve Sanayi Odası verilerine göre ilçede yaklaşık 13 milyon 180 bin zeytin ağacı vardır. Bölgeye özgü Memecik çeşidinden üretilen Milas Zeytinyağı, 23 Aralık 2020’de Avrupa Birliği’nden Menşe Adı (PDO) tescili alarak AB’nin tescil ettiği ilk Türk zeytinyağı olmuştur.",
+          "Eylül 2023’te ise Milas Yağlı Zeytini de AB PDO koruması kazandı; böylece Milas, Türkiye’de iki ürünü birden AB tarafından coğrafi işaretle tescillenen ilk ilçe oldu. Siyah ve mor tonlu, dikine yarılan bu sofralık zeytin yine Memecik zeytinyağı içinde saklanarak daha az tuzla hazırlanır."
+        ]
+      },
+      {
+        "h": "Dağlık arazi Memecik tadını nasıl etkiler?",
+        "p": [
+          "AB Türkiye Delegasyonu’nun aktardığına göre Milas’ın kireçli toprakları ve sulamaya imkân vermeyen dağlık yapısı, Memecik zeytin ağaçlarının köklerini derinleştirmesine ve meyvenin daha yüksek polifenol oranı ile belirgin meyvemsi bir aroma kazanmasına katkı sağlar.",
+          "Pazarda veya kooperatif satış noktalarında zeytinyağı alırken hasat dönemini, sıkım türünü ve varsa coğrafi işaret etiketini doğrudan üreticiye sormak en sağlıklı yoldur."
+        ]
+      },
+      {
+        "h": "Milas halıları ve çevre köyler",
+        "p": [
+          "Milas’ın bilinen bir diğer geleneği de yün halı ve kilim dokumacılığıdır. Bugün dokumalar Milas ilçe merkezinden çok çevredeki yaklaşık bir düzine köyde yaşatılmaktadır; yerel kaynaklar ilçe genelinde tezgâhların aktif olarak çalıştığını belirtir.",
+          "Güllük ziyaretini Milas merkez veya Beçin tarafına uzatanlar hem dokuma kültürünü hem de zeytinyağı satış noktalarını bir arada görebilir."
+        ]
+      }
+    ],
+    "faq": [
+      ["Güllük’te pazar hangi gün ve nerede kuruluyor?", "Her hafta perşembe günleri Gazhane Caddesi’nde kurulur."],
+      ["Milas’ın hangi ürünleri AB coğrafi işaretlidir?", "Memecik çeşidine dayanan Milas Zeytinyağı (2020) ve Milas Yağlı Zeytini (2023) Avrupa Birliği Menşe Adı (PDO) tesciline sahiptir."],
+      ["Perşembe pazarı kışın da kurulur mu?", "Evet, Güllük’te yıl boyunca yaşayan yerleşik nüfus bulunduğu için perşembe pazarı sezon dışında da düzenlenir."],
+      ["Fiyat veya tezgâh saatleri neden belirtilmiyor?", "Tezgâh düzeni ve ürün fiyatları mevsime ve üreticiye göre değiştiğinden pazarda yerinde görülmesi gerekir."]
+    ]
+  },
+  "en": {
+    "slug": "gulluk-thursday-market-and-milas-olive-oil",
+    "title": "Güllük Thursday market and Milas olive oil",
+    "description": "Guide to Güllük’s weekly Thursday market on Gazhane Caddesi and the wider Milas region’s EU PDO Memecik olive oil, table olives and woven carpets.",
+    "answer": "Güllük holds its weekly street market every Thursday on Gazhane Caddesi, selling seasonal produce, herbs, olives and everyday household goods year-round. Because Güllük sits in Milas district, local stalls also connect visitors to two EU-protected foods: Milas Olive Oil (PDO 2020) and Milas Oily Table Olives (PDO 2023), both made from native Memecik olives.",
+    "facts": [
+      ["Market day & street", "Every Thursday · Gazhane Caddesi, Güllük"],
+      ["EU PDO products", "Milas Olive Oil (2020) & Milas Table Olives (2023)"],
+      ["Olive cultivar", "Native Memecik (~13.18 million trees in Milas district)"],
+      ["Local craft", "Traditional wool Milas carpets woven in surrounding villages"],
+      ["Buying tip", "Check harvest notes and PDO labels directly with sellers"]
+    ],
+    "sections": [
+      {
+        "h": "Visiting Güllük’s Thursday market",
+        "p": [
+          "Every Thursday, Gazhane Caddesi in central Güllük fills with stalls for the weekly neighbourhood market. Serving full-time residents as well as summer visitors, it runs year-round with seasonal fruit, vegetables, greens, cheeses and olives.",
+          "Visiting in the morning keeps you ahead of summer heat and puts you close to Doğa Cafe & Restaurant on Adnan Menderes Caddesi or casual spots around Hermias Caddesi."
+        ]
+      },
+      {
+        "h": "Milas olive oil and table olives with EU PDO status",
+        "p": [
+          "Milas is one of Turkey’s oldest olive-growing districts, with around 13.18 million olive trees according to the Milas Chamber of Commerce and Industry. In December 2020, Milas Zeytinyağı (pressed from native Memecik olives) became the first Turkish olive oil awarded European Union Protected Designation of Origin (PDO) status.",
+          "In September 2023, Milas Yağlı Zeytini (slit black-purple Memecik table olives cured in Memecik olive oil so less salt is needed) received its own EU PDO registration — making Milas the first district in Turkey with two EU-protected geographical indications."
+        ]
+      },
+      {
+        "h": "Why Memecik groves shape the local flavour",
+        "p": [
+          "As noted by the EU Delegation to Türkiye, the calcareous soils and steep hills around Milas leave most Memecik groves unirrigated, encouraging deep roots, higher polyphenol levels and a distinct fruity, slightly peppery taste.",
+          "When buying oil or cured olives at the market or from local cooperatives, ask sellers directly about the harvest year, extraction method and geographical indication seal rather than relying on unlabelled bottles."
+        ]
+      },
+      {
+        "h": "Milas wool carpets in district villages",
+        "p": [
+          "Alongside olives, Milas has centuries-old wool carpet-weaving traditions. While workshops are largely based in roughly a dozen surrounding villages rather than inside Güllük itself, weaving looms remain active across the district.",
+          "Combining a Thursday morning in Güllük with an inland trip to Milas town centre gives a fuller picture of the district’s agriculture and crafts."
+        ]
+      }
+    ],
+    "faq": [
+      ["When and where is Güllük market held?", "Every Thursday along Gazhane Caddesi in central Güllük."],
+      ["Which local Milas foods hold EU PDO protection?", "Milas Olive Oil (registered in 2020) and Milas Oily Table Olives (registered in 2023), both produced from Memecik olives."],
+      ["Does the Thursday market run in winter too?", "Yes. Because Güllük has a year-round community of over 7,000 residents, the market continues outside summer."],
+      ["Are market opening times or prices fixed?", "Stall hours and produce prices vary by season and vendor; inspect goods and check prices on the spot."]
+    ]
+  },
+  "de": {
+    "slug": "donnerstagsmarkt-und-milas-olivenoel",
+    "title": "Donnerstagsmarkt in Güllük und Milas-Olivenöl",
+    "description": "Der Wochenmarkt am Donnerstag in Güllük (Gazhane Caddesi) sowie EU-geschütztes Milas-Olivenöl, Memecik-Oliven und Milas-Teppiche im Überblick.",
+    "answer": "Jeden Donnerstag findet in der Gazhane Caddesi der Wochenmarkt von Güllük statt und versorgt Einheimische wie Gäste das ganze Jahr über mit Obst, Gemüse, Kräutern und Oliven. Über den Landkreis Milas begegnet man hier zudem zwei EU-geschützten Herkunftsprodukten aus Memecik-Oliven: Milas-Olivenöl (g.U. 2020) und Milas-Tafeloliven (g.U. 2023).",
+    "facts": [
+      ["Markttag & Ort", "Jeden Donnerstag · Gazhane Caddesi, Güllük"],
+      ["EU-Schutzsiegel", "Milas-Olivenöl (2020) & Milas-Tafeloliven (2023)"],
+      ["Olivensorte", "Regionale Sorte Memecik (~13,18 Mio. Bäume im Kreis)"],
+      ["Handwerk", "Traditionelle Wollteppiche aus Dörfern rund um Milas"],
+      ["Einkaufstipp", "Ernte, Pressung und Herkunftssiegel direkt am Stand erfragen"]
+    ],
+    "sections": [
+      {
+        "h": "Der Donnerstagsmarkt in der Gazhane Caddesi",
+        "p": [
+          "Jeden Donnerstag bauen Händler entlang der Gazhane Caddesi im Zentrum von Güllük ihre Stände auf. Da der Ort ganzjährig bewohnt ist, findet der Markt auch außerhalb der Badesaison regelmäßig statt und bietet saisonales Obst, Gemüse, Wildkräuter und Käse.",
+          "Am angenehmsten ist ein Besuch am Vormittag vor der Mittagshitze; gleich in der Nähe liegen Lokale wie das Doğa Cafe & Restaurant an der Adnan Menderes Caddesi oder einfache Imbisse rund um die Hermias Caddesi."
+        ]
+      },
+      {
+        "h": "EU-geschütztes Olivenöl und Tafeloliven aus Milas",
+        "p": [
+          "Im Landkreis Milas stehen nach Angaben der örtlichen Industrie- und Handelskammer rund 13,18 Millionen Olivenbäume. Im Dezember 2020 erhielt Milas Zeytinyağı aus der heimischen Sorte Memecik als erstes türkisches Olivenöl die geschützte Ursprungsbezeichnung (g.U. / PDO) der Europäischen Union.",
+          "Im September 2023 folgte die Eintragung der geschlitzten, in Memecik-Öl eingelegten Tafeloliven (Milas Yağlı Zeytini) – damit besitzt Milas als erster Landkreis der Türkei gleich zwei EU-geschützte Herkunftsprodukte."
+        ]
+      },
+      {
+        "h": "Warum die Hänge von Milas das Aroma prägen",
+        "p": [
+          "Wie die EU-Delegation in der Türkei beschreibt, wachsen die Memecik-Bäume auf kalkhaltigen, hügeligen Böden meist ohne künstliche Bewässerung. Das fördert tiefe Wurzeln, einen hohen Polyphenolgehalt und ein fruchtiges, leicht herbes Aroma.",
+          "Wer Öl oder Oliven auf dem Markt oder bei Kooperativen kauft, fragt am besten direkt nach Jahrgang, Pressart und Herkunftszeichen."
+        ]
+      },
+      {
+        "h": "Wollteppiche aus den Dörfern um Milas",
+        "p": [
+          "Neben dem Olivenbau ist der Landkreis für geknüpfte Wollteppiche bekannt. Die Webstühle stehen heute nicht mehr im Stadtzentrum von Milas oder in Güllük selbst, sondern überwiegend in rund einem Dutzend umliegender Dörfer.",
+          "Wer einen Donnerstag in Güllük mit einem Ausflug ins Zentrum von Milas verbindet, lernt beide Seiten der Region kennen."
+        ]
+      }
+    ],
+    "faq": [
+      ["Wann und wo findet der Markt in Güllük statt?", "Jeden Donnerstag in der Gazhane Caddesi im Zentrum von Güllük."],
+      ["Welche Spezialitäten aus Milas tragen das EU-Herkunftssiegel?", "Milas-Olivenöl (seit 2020) und Milas-Tafeloliven in Öl (seit 2023), beide aus der Sorte Memecik."],
+      ["Gibt es den Donnerstagsmarkt auch im Winter?", "Ja. Da über 7.000 Menschen dauerhaft in Güllük leben, wird der Wochenmarkt das ganze Jahr über abgehalten."],
+      ["Warum nennt der Führer keine festen Marktpreise?", "Preise und genaues Angebot schwanken je nach Saison und Händler und werden direkt am Stand vereinbart."]
+    ]
+  },
+  "fr": {
+    "slug": "marche-du-jeudi-et-huile-olive-milas",
+    "title": "Marché du jeudi à Güllük et huile d’olive de Milas",
+    "description": "Guide du marché du jeudi sur Gazhane Caddesi à Güllük, de l’huile d’olive et des olives de table de Milas (AOP de l’UE) et des tapis de la région.",
+    "answer": "Le marché hebdomadaire de Güllük se tient chaque jeudi sur Gazhane Caddesi toute l’année, avec fruits, légumes de saison, herbes et olives. Rattaché au district de Milas, le bourg donne accès à deux spécialités reconnues par une AOP européenne : l’huile d’olive de Milas (2020) et les olives de table à l’huile de Milas (2023), issues de la variété locale Memecik.",
+    "facts": [
+      ["Jour et lieu", "Tous les jeudis · Gazhane Caddesi, Güllük"],
+      ["AOP européennes", "Huile d’olive de Milas (2020) et olives de table (2023)"],
+      ["Variété locale", "Olive Memecik (~13,18 millions d’oliviers dans le district)"],
+      ["Artisanat", "Tapis de laine traditionnels tissés dans les villages de Milas"],
+      ["Conseil d’achat", "Demander année de récolte et label AOP au vendeur"]
+    ],
+    "sections": [
+      {
+        "h": "Le marché hebdomadaire sur Gazhane Caddesi",
+        "p": [
+          "Chaque jeudi, Gazhane Caddesi accueille les étals du marché de quartier de Güllük. Fréquenté par les habitants à l’année autant que par les estivants, il fonctionne en toute saison pour les primeurs, herbes aromatiques, fromages et olives.",
+          "Passer le matin permet d’éviter la chaleur d’été tout en restant à deux pas d’Adnan Menderes Caddesi (où se trouve Doğa Cafe & Restaurant) ou des petites tables autour d’Hermias Caddesi."
+        ]
+      },
+      {
+        "h": "Huile d’olive et olives de Milas sous AOP européenne",
+        "p": [
+          "Selon la Chambre de commerce et d’industrie de Milas, le district compte environ 13,18 millions d’oliviers. En décembre 2020, l’huile d’olive de Milas (Milas Zeytinyağı), pressée à partir de la variété locale Memecik, est devenue la première huile d’olive turque protégée par une AOP de l’Union européenne.",
+          "En septembre 2023, les olives de table noires fendues et conservées dans l’huile Memecik (Milas Yağlı Zeytini) ont obtenu à leur tour une AOP européenne, faisant de Milas le premier district de Turquie à compter deux appellations reconnues par l’UE."
+        ]
+      },
+      {
+        "h": "Un terroir calcaire non irrigué",
+        "p": [
+          "D’après la délégation de l’Union européenne en Turquie, le relief montagneux et les sols calcaires autour de Milas limitent l’irrigation, ce qui donne à la Memecik une teneur élevée en polyphénols et un goût fruité légèrement amer.",
+          "Sur les étals ou auprès des coopératives, interrogez directement les producteurs sur la date de récolte, l’extraction et la présence du label officiel."
+        ]
+      },
+      {
+        "h": "Les tapis en laine des villages de Milas",
+        "p": [
+          "En marge de l’oléiculture, la région reste réputée pour ses tapis de laine. Les métiers à tisser sont aujourd’hui actifs surtout dans une douzaine de villages des environs de Milas plutôt qu’à Güllük même.",
+          "Associer le marché du jeudi matin à une visite du bourg de Milas offre ainsi un bon aperçu des productions du district."
+        ]
+      }
+    ],
+    "faq": [
+      ["Quand et où se tient le marché de Güllük ?", "Tous les jeudis sur Gazhane Caddesi, au centre de Güllük."],
+      ["Quels produits locaux portent une AOP de l’UE ?", "L’huile d’olive de Milas (enregistrée en 2020) et les olives de table à l’huile de Milas (enregistrées en 2023), toutes deux issues de l’olive Memecik."],
+      ["Le marché a-t-il lieu aussi en hiver ?", "Oui. Güllük comptant plus de 7 000 habitants permanents, le marché se poursuit hors saison."],
+      ["Pourquoi les prix ne sont-ils pas indiqués ?", "Les tarifs et l’assortiment varient selon la saison et les étals ; vérifiez sur place avant d’acheter."]
+    ]
+  },
+  "es": {
+    "slug": "mercado-del-jueves-y-aceite-de-milas",
+    "title": "Mercado del jueves en Güllük y aceite de Milas",
+    "description": "Guía del mercado semanal del jueves en Gazhane Caddesi, del aceite y aceitunas de mesa de Milas (DOP europea) y de las alfombras de la comarca.",
+    "answer": "El mercado semanal de Güllük se instala todos los jueves en Gazhane Caddesi durante todo el año con fruta, verdura, hierbas y aceitunas. Al pertenecer al distrito de Milas, la comarca destaca también por dos productos con Denominación de Origen Protegida (DOP) de la UE elaborados con aceituna Memecik: el aceite de oliva de Milas (2020) y la aceituna de mesa Milas Yağlı Zeytini (2023).",
+    "facts": [
+      ["Día y calle", "Todos los jueves · Gazhane Caddesi, Güllük"],
+      ["Sellos DOP de la UE", "Aceite de Milas (2020) y aceituna de mesa Milas (2023)"],
+      ["Variedad local", "Aceituna Memecik (~13,18 millones de olivos en Milas)"],
+      ["Artesanía", "Alfombras de lana tejidas en aldeas alrededor de Milas"],
+      ["Consejo", "Preguntar en el puesto por cosecha y sello de origen"]
+    ],
+    "sections": [
+      {
+        "h": "El mercado de los jueves en Gazhane Caddesi",
+        "p": [
+          "Cada jueves, los puestos ocupan Gazhane Caddesi en el centro de Güllük. Dado que el barrio mantiene vida vecinal todo el año, el mercado abre tanto en verano como en invierno con productos de temporada.",
+          "Recorrerlo por la mañana evita el calor del mediodía y permite acercarse después a Doğa Cafe & Restaurant en Adnan Menderes Caddesi o a locales sencillos en torno a Hermias Caddesi."
+        ]
+      },
+      {
+        "h": "Aceite de oliva y aceitunas de Milas con DOP de la UE",
+        "p": [
+          "Según la Cámara de Comercio e Industria de Milas, el distrito reúne unos 13,18 millones de olivos. En diciembre de 2020, el aceite de oliva de Milas (Milas Zeytinyağı), prensado a partir de la variedad local Memecik, se convirtió en el primer aceite turco con Denominación de Origen Protegida de la Unión Europea.",
+          "En septiembre de 2023 se sumó la aceituna de mesa Milas Yağlı Zeytini —aceitunas negras rajadas y conservadas en aceite Memecik con menos sal—, convirtiendo a Milas en el primer distrito de Turquía con dos registros DOP europeos."
+        ]
+      },
+      {
+        "h": "Cultivo de secano y sabor de la variedad Memecik",
+        "p": [
+          "Tal como detalla la Delegación de la UE en Turquía, las laderas calcáreas de Milas impiden el regadío en la mayor parte de los olivares, lo que favorece raíces profundas, mayor concentración de polifenoles y un aroma afrutado con ligero amargor.",
+          "Al comprar aceite o aceitunas en el mercado o en cooperativas, conviene preguntar directamente por la campaña de cosecha y revisar el etiquetado oficial."
+        ]
+      },
+      {
+        "h": "Alfombras de lana en las aldeas de Milas",
+        "p": [
+          "Además del olivar, Milas es conocida por sus alfombras de lana tejidas a mano. Hoy los telares siguen activos principalmente en una docena de aldeas del entorno más que en el casco de Güllük.",
+          "Combinar una mañana de mercado en Güllük con una visita al centro de Milas ayuda a conocer de cerca ambos oficios de la comarca."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿Qué día y dónde se celebra el mercado de Güllük?", "Todos los jueves en Gazhane Caddesi, en el centro de Güllük."],
+      ["¿Qué productos de Milas cuentan con DOP de la UE?", "El aceite de oliva de Milas (registrado en 2020) y la aceituna de mesa Milas Yağlı Zeytini (2023), ambos de aceituna Memecik."],
+      ["¿Abre el mercado del jueves también en invierno?", "Sí. Güllük supera los 7.000 habitantes permanentes y el mercado semanal funciona todo el año."],
+      ["¿Por qué no figuran precios ni horarios fijos?", "Tanto la oferta como las tarifas cambian según el puesto y la estación; compruébelos directamente en el mercado."]
+    ]
+  }
+}

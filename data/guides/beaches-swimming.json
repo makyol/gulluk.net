@@ -1,0 +1,431 @@
+{
+  "id": "beaches-swimming",
+  "category": "places",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "when-to-visit",
+    "iasos",
+    "mandalya-gulf",
+    "marina-sailing-gulets"
+  ],
+  "places": [
+    "manastir-halk-plaji",
+    "zeytinlikuyu-plaji",
+    "polat-global-cafe-restaurant"
+  ],
+  "sources": [
+    [
+      "Güllük (Vikipedi)",
+      "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"
+    ],
+    [
+      "Güllük Gulf (Wikipedia)",
+      "https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk_Gulf"
+    ],
+    [
+      "Milas (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Milas"
+    ]
+  ],
+  "tr": {
+    "slug": "gulluk-plaj-ve-yuzme",
+    "title": "Güllük'te plaj ve yüzme: Manastır ve Zeytinlikuyu",
+    "description": "Güllük'te nerede yüzülür? Manastır halk plajı, Iasos yakınındaki Zeytinlikuyu, mayıs–kasım yüzme sezonu, deniz sıcaklığı ve temel güvenlik notları.",
+    "answer": "Güllük'te yüzmek için en bilinen yer Manastır halk plajıdır; Kıyıkışlacık (Iasos) yakınında ise Zeytinlikuyu plajı vardır. Deniz yaklaşık mayıstan kasıma kadar yüzmeye elverişlidir. Körfezin bazı koylarındaki balık çiftlikleri çevre açısından eleştirilir; gitmeden yerinde bilgi alın.",
+    "facts": [
+      [
+        "Halk plajı",
+        "Manastır halk plajı"
+      ],
+      [
+        "Diğer plaj",
+        "Zeytinlikuyu, Kıyıkışlacık yakını"
+      ],
+      [
+        "Yüzme sezonu",
+        "Yaklaşık mayıs–kasım"
+      ],
+      [
+        "Deniz sıcaklığı",
+        "Bu aylarda yaklaşık 20 °C üzeri"
+      ],
+      [
+        "Dikkat",
+        "Balık çiftlikleri, tekne trafiği"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Güllük'te nerede yüzülür?",
+        "p": [
+          "Mahallenin kendi plajı Manastır halk plajıdır. Yanında Polat Global Cafe & Restaurant bulunur ve Manastır kıyısında bir pansiyon ile bir otel de yer alır. Plajın zemini, düzeni ve olanakları hakkında burada ayrıntı vermiyoruz; yerinde bakmak en doğrusu.",
+          "Güllük limanı ise çalışan bir liman; bauksit ve feldispat sevkiyatı ile balıkçılığın yapıldığı yerde yüzmek önerilmez."
+        ]
+      },
+      {
+        "h": "Zeytinlikuyu plajı nerede?",
+        "p": [
+          "Zeytinlikuyu plajı, körfezin karşı kıyısında, Kıyıkışlacık'a yakındır. Iasos antik kentini gezerken plajla birleştirmek kolaydır. Sezonda Güllük'ten tekneyle yaklaşık 30 dakika, karayoluyla körfezi dolaşarak yaklaşık 35 km tutar. Tekne saatlerini önceden kontrol edin."
+        ]
+      },
+      {
+        "h": "Yüzme sezonu ne zaman ve deniz kaç derece?",
+        "p": [
+          "Deniz yaklaşık mayıs ile kasım arasında yüzmeye elverişlidir. Yaklaşık değerlere göre deniz sıcaklığı bu aylarda 20 °C üzerinde kalır. Yakındaki Milas istasyonunda ortalama en yüksek sıcaklık mayısta 28,0, temmuzda 36,8, ekimde 27,4 °C'dir; kıyı biraz daha serin olabilir.",
+          "Bu sitede tekne ve plaj sezonu mayıs–ekim olarak anılır. Sezon kenarlarında hava ve deniz değişkendir; kasımda deniz yüzülebilir olsa da işletmelerin çoğu açık olmayabilir, yerinde sorun."
+        ]
+      },
+      {
+        "h": "Balık çiftlikleri yüzmeyi etkiler mi?",
+        "p": [
+          "Güllük Körfezi'nin birçok koyunda çipura ve levrek yetiştiren balık çiftlikleri vardır. Körfezin doğu yakasındaki çiftlikler, Coast Guide TR tarafından çevresel bir sorun olarak anılır. Su durumu mevsime ve yere göre değişebilir; yüzmeden önce yerel halka ve plaj işletmecilerine sorun."
+        ]
+      },
+      {
+        "h": "Güvenlik için nelere dikkat edilmeli?",
+        "p": [
+          "Genel kurallar geçerlidir: bayrak ve uyarı levhalarına bakın, çocukları gözetimsiz bırakmayın, yalnız yüzmeyin ve iskele ile tekne rotalarından uzak durun. Plajda cankurtaran bulunup bulunmadığını varsaymayın, yerinde kontrol edin. Hava durumunu ve rüzgârı yüzmeden önce gözden geçirin."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Güllük'te halka açık plaj var mı?",
+        "Evet, Manastır halk plajı var. Yanında Polat Global Cafe & Restaurant bulunur."
+      ],
+      [
+        "Yüzme sezonu ne zaman?",
+        "Deniz yaklaşık mayıs–kasım arasında yüzmeye elverişlidir; bu sitede tekne ve plaj sezonu mayıs–ekim olarak verilir."
+      ],
+      [
+        "Zeytinlikuyu plajına nasıl gidilir?",
+        "Kıyıkışlacık yakınındadır. Sezonda Güllük'ten tekneyle yaklaşık 30 dakika, karayoluyla yaklaşık 35 km."
+      ],
+      [
+        "Balık çiftlikleri sorun mu?",
+        "Körfezin doğu yakasındaki çiftlikler çevresel bir endişe olarak anılır. Yüzmeden önce yerinde bilgi alın."
+      ]
+    ]
+  },
+  "en": {
+    "slug": "gulluk-beaches-swimming",
+    "title": "Swimming and beaches around Güllük",
+    "description": "Where to swim near Güllük: Manastır public beach, Zeytinlikuyu near Iasos, the May–November season, sea temperatures, safety basics and a fish-farm caveat.",
+    "answer": "The best-known swimming spot in Güllük is Manastır public beach; near Kıyıkışlacık (Iasos) there is Zeytinlikuyu beach. The sea is suitable for swimming from about May to November. Fish farms in some coves of the gulf are described as an environmental concern, so ask locally.",
+    "facts": [
+      [
+        "Public beach",
+        "Manastır public beach"
+      ],
+      [
+        "Other beach",
+        "Zeytinlikuyu, near Kıyıkışlacık"
+      ],
+      [
+        "Swimming season",
+        "About May–November"
+      ],
+      [
+        "Sea temperature",
+        "Roughly above 20 °C in those months"
+      ],
+      [
+        "Watch for",
+        "Fish farms, boat traffic"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Where can you swim in Güllük?",
+        "p": [
+          "The neighbourhood's own beach is Manastır public beach. Polat Global Cafe & Restaurant stands next to it, and a guesthouse and a hotel also sit on the Manastır shore. We do not describe the beach surface, layout or facilities here; it is best to look on arrival.",
+          "The harbour itself is a working port, handling bauxite and feldspar shipments and fishing boats, so it is not a place to swim."
+        ]
+      },
+      {
+        "h": "Where is Zeytinlikuyu beach?",
+        "p": [
+          "Zeytinlikuyu beach lies on the opposite shore of the gulf, near Kıyıkışlacık. It combines easily with a visit to the ancient city of Iasos. In season the boat from Güllük takes about 30 minutes; by road round the gulf it is about 35 km. Check boat times in advance."
+        ]
+      },
+      {
+        "h": "When is the swimming season, and how warm is the sea?",
+        "p": [
+          "The sea is suitable for swimming from about May to November. According to approximate figures the sea temperature stays above 20 °C in those months. At the nearby Milas weather station the mean daily maximum is 28.0 °C in May, 36.8 °C in July and 27.4 °C in October; the coast may be a little cooler.",
+          "This site gives the boat and beach season as May to October. At the edges of the season weather and sea conditions vary, and in November many businesses may be closed even if the water is still swimmable, so ask locally."
+        ]
+      },
+      {
+        "h": "Do the fish farms affect swimming?",
+        "p": [
+          "Many coves of the Gulf of Güllük hold fish farms producing sea bream and sea bass. Farms in coves on the east side of the gulf are described by Coast Guide TR as an environmental concern. Water conditions can vary by place and season, so ask residents and beach operators before you swim."
+        ]
+      },
+      {
+        "h": "What are the safety basics?",
+        "p": [
+          "The usual rules apply: read any flags and signs, keep an eye on children, avoid swimming alone and stay away from piers and boat routes. Do not assume a lifeguard is present; check on site. Look at the weather and wind before you get in."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Is there a public beach in Güllük?",
+        "Yes, Manastır public beach. Polat Global Cafe & Restaurant is next to it."
+      ],
+      [
+        "When is the swimming season?",
+        "The sea is suitable from about May to November; this site gives the boat and beach season as May to October."
+      ],
+      [
+        "How do I get to Zeytinlikuyu beach?",
+        "It is near Kıyıkışlacık. In season it is about 30 minutes by boat from Güllük, or about 35 km by road."
+      ],
+      [
+        "Are the fish farms a problem?",
+        "Farms in coves on the east side of the gulf are described as an environmental concern. Ask locally before swimming."
+      ]
+    ]
+  },
+  "de": {
+    "slug": "gulluk-straende-schwimmen",
+    "title": "Baden und Strände rund um Güllük",
+    "description": "Baden bei Güllük: öffentlicher Strand Manastır, Zeytinlikuyu bei Iasos, Badesaison Mai–November, Wassertemperatur und Hinweise zu Fischfarmen.",
+    "answer": "Die bekannteste Bademöglichkeit in Güllük ist der öffentliche Strand von Manastır; bei Kıyıkışlacık (Iasos) liegt der Strand Zeytinlikuyu. Zum Baden eignet sich das Meer etwa von Mai bis November. Fischfarmen in einigen Buchten des Golfs gelten als Umweltproblem – fragen Sie vor Ort nach.",
+    "facts": [
+      [
+        "Öffentlicher Strand",
+        "Manastır"
+      ],
+      [
+        "Weiterer Strand",
+        "Zeytinlikuyu bei Kıyıkışlacık"
+      ],
+      [
+        "Badesaison",
+        "Etwa Mai–November"
+      ],
+      [
+        "Wassertemperatur",
+        "In diesen Monaten grob über 20 °C"
+      ],
+      [
+        "Beachten",
+        "Fischfarmen, Bootsverkehr"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Wo kann man in Güllük baden?",
+        "p": [
+          "Der Strand des Viertels ist der öffentliche Strand von Manastır. Daneben liegt das Polat Global Cafe & Restaurant, und am Ufer von Manastır stehen auch eine Pension und ein Hotel. Zu Untergrund, Aufbau und Ausstattung des Strandes machen wir hier keine Angaben; schauen Sie am besten vor Ort.",
+          "Der Hafen selbst ist ein Arbeitshafen mit Bauxit- und Feldspatverladung sowie Fischerbooten und deshalb kein Ort zum Baden."
+        ]
+      },
+      {
+        "h": "Wo liegt der Strand Zeytinlikuyu?",
+        "p": [
+          "Der Strand von Zeytinlikuyu liegt am gegenüberliegenden Ufer der Bucht, nahe Kıyıkışlacık. Er lässt sich gut mit einem Besuch der antiken Stadt Iasos verbinden. In der Saison dauert die Bootsfahrt ab Güllük etwa 30 Minuten, auf der Straße um die Bucht sind es rund 35 km. Prüfen Sie die Bootszeiten vorab."
+        ]
+      },
+      {
+        "h": "Wann ist Badesaison, und wie warm ist das Meer?",
+        "p": [
+          "Zum Baden eignet sich das Meer etwa von Mai bis November. Nach ungefähren Angaben bleibt die Wassertemperatur in diesen Monaten über 20 °C. An der nahen Wetterstation Milas liegt das mittlere Tagesmaximum im Mai bei 28,0 °C, im Juli bei 36,8 °C und im Oktober bei 27,4 °C; an der Küste kann es etwas kühler sein.",
+          "Diese Seite nennt als Boots- und Strandsaison Mai bis Oktober. Am Rand der Saison schwanken Wetter und Meer, und im November haben viele Betriebe womöglich geschlossen, auch wenn man noch baden kann – fragen Sie vor Ort."
+        ]
+      },
+      {
+        "h": "Beeinflussen Fischfarmen das Baden?",
+        "p": [
+          "In vielen Buchten des Golfs von Güllük gibt es Fischfarmen für Dorade und Wolfsbarsch. Farmen in Buchten an der Ostseite des Golfs werden von Coast Guide TR als Umweltproblem beschrieben. Die Wasserverhältnisse können je nach Ort und Jahreszeit variieren; fragen Sie vor dem Baden Einheimische und Strandbetreiber."
+        ]
+      },
+      {
+        "h": "Welche Sicherheitsgrundlagen gelten?",
+        "p": [
+          "Es gelten die üblichen Regeln: Flaggen und Schilder beachten, Kinder im Blick behalten, nicht allein schwimmen und Anleger sowie Bootsrouten meiden. Gehen Sie nicht davon aus, dass ein Rettungsschwimmer anwesend ist; prüfen Sie das vor Ort. Achten Sie vor dem Baden auf Wetter und Wind."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Gibt es in Güllük einen öffentlichen Strand?",
+        "Ja, den öffentlichen Strand von Manastır. Das Polat Global Cafe & Restaurant liegt direkt daneben."
+      ],
+      [
+        "Wann ist die Badesaison?",
+        "Das Meer eignet sich etwa von Mai bis November; diese Seite nennt Mai bis Oktober als Boots- und Strandsaison."
+      ],
+      [
+        "Wie komme ich zum Strand Zeytinlikuyu?",
+        "Er liegt bei Kıyıkışlacık. In der Saison etwa 30 Minuten per Boot ab Güllük oder etwa 35 km über die Straße."
+      ],
+      [
+        "Sind die Fischfarmen ein Problem?",
+        "Farmen in Buchten an der Ostseite des Golfs gelten als Umweltproblem. Fragen Sie vor dem Baden vor Ort."
+      ]
+    ]
+  },
+  "fr": {
+    "slug": "gulluk-plages-baignade",
+    "title": "Plages et baignade autour de Güllük",
+    "description": "Où se baigner près de Güllük : plage de Manastır, Zeytinlikuyu près d’Iasos, saison de mai à novembre, température de l’eau et conseils.",
+    "answer": "Le lieu de baignade le plus connu de Güllük est la plage publique de Manastır ; près de Kıyıkışlacık (Iasos) se trouve la plage de Zeytinlikuyu. La mer se prête à la baignade environ de mai à novembre. Les fermes piscicoles de certaines criques du golfe sont décrites comme un souci écologique : renseignez-vous sur place.",
+    "facts": [
+      [
+        "Plage publique",
+        "Plage publique de Manastır"
+      ],
+      [
+        "Autre plage",
+        "Zeytinlikuyu, près de Kıyıkışlacık"
+      ],
+      [
+        "Saison de baignade",
+        "Environ mai–novembre"
+      ],
+      [
+        "Température de l'eau",
+        "Environ plus de 20 °C ces mois-là"
+      ],
+      [
+        "À surveiller",
+        "Fermes piscicoles, trafic de bateaux"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Où se baigner à Güllük ?",
+        "p": [
+          "La plage du quartier est la plage publique de Manastır. Le Polat Global Cafe & Restaurant se trouve à côté, et une pension et un hôtel bordent aussi le littoral de Manastır. Nous ne décrivons pas ici le sol, l'aménagement ni les équipements de la plage ; le mieux est de regarder sur place.",
+          "Le port lui-même est un port de travail, avec le chargement de bauxite et de feldspath et les bateaux de pêche : ce n'est pas un endroit où nager."
+        ]
+      },
+      {
+        "h": "Où se trouve la plage de Zeytinlikuyu ?",
+        "p": [
+          "La plage de Zeytinlikuyu est sur la rive opposée du golfe, près de Kıyıkışlacık. Elle se combine facilement avec la visite de la cité antique d'Iasos. En saison, le bateau depuis Güllük met environ 30 minutes ; par la route autour du golfe, il y a environ 35 km. Vérifiez les horaires du bateau à l'avance."
+        ]
+      },
+      {
+        "h": "Quelle est la saison de baignade et quelle est la température de la mer ?",
+        "p": [
+          "La mer se prête à la baignade d'environ mai à novembre. D'après des valeurs approximatives, la température de l'eau reste supérieure à 20 °C durant ces mois. À la station météo voisine de Milas, la température maximale moyenne est de 28,0 °C en mai, 36,8 °C en juillet et 27,4 °C en octobre ; la côte peut être un peu plus fraîche.",
+          "Ce site indique la saison des bateaux et des plages de mai à octobre. En début et en fin de saison, le temps et la mer varient, et en novembre beaucoup d'établissements peuvent être fermés même si l'on peut encore se baigner : demandez sur place."
+        ]
+      },
+      {
+        "h": "Les fermes piscicoles gênent-elles la baignade ?",
+        "p": [
+          "De nombreuses criques du golfe de Güllük abritent des fermes d'élevage de daurades et de bars. Les fermes situées dans des criques de la rive est du golfe sont décrites par Coast Guide TR comme un souci écologique. L'état de l'eau peut varier selon le lieu et la saison ; demandez aux habitants et aux exploitants de plage avant de vous baigner."
+        ]
+      },
+      {
+        "h": "Quelles sont les bases de sécurité ?",
+        "p": [
+          "Les règles habituelles s'appliquent : lire les drapeaux et panneaux, surveiller les enfants, éviter de nager seul et rester à distance des jetées et des routes des bateaux. Ne supposez pas qu'un maître-nageur est présent ; vérifiez sur place. Regardez la météo et le vent avant d'entrer dans l'eau."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Y a-t-il une plage publique à Güllük ?",
+        "Oui, la plage publique de Manastır. Le Polat Global Cafe & Restaurant se trouve à côté."
+      ],
+      [
+        "Quand est la saison de baignade ?",
+        "La mer convient d'environ mai à novembre ; ce site indique mai à octobre pour la saison des bateaux et des plages."
+      ],
+      [
+        "Comment rejoindre la plage de Zeytinlikuyu ?",
+        "Elle est près de Kıyıkışlacık. En saison, environ 30 minutes en bateau depuis Güllük, ou environ 35 km par la route."
+      ],
+      [
+        "Les fermes piscicoles posent-elles problème ?",
+        "Les fermes des criques de la rive est du golfe sont décrites comme un souci écologique. Renseignez-vous sur place avant de vous baigner."
+      ]
+    ]
+  },
+  "es": {
+    "slug": "gulluk-playas-bano",
+    "title": "Playas y baño en los alrededores de Güllük",
+    "description": "Dónde bañarse cerca de Güllük: playa pública de Manastır, Zeytinlikuyu junto a Iasos, temporada de mayo a noviembre y temperatura del agua.",
+    "answer": "El lugar de baño más conocido de Güllük es la playa pública de Manastır; cerca de Kıyıkışlacık (Iasos) está la playa de Zeytinlikuyu. El mar es apto para bañarse aproximadamente de mayo a noviembre. Las piscifactorías de algunas calas del golfo se describen como un problema ambiental, así que pregunte en el lugar.",
+    "facts": [
+      [
+        "Playa pública",
+        "Playa pública de Manastır"
+      ],
+      [
+        "Otra playa",
+        "Zeytinlikuyu, junto a Kıyıkışlacık"
+      ],
+      [
+        "Temporada de baño",
+        "Aprox. mayo–noviembre"
+      ],
+      [
+        "Temperatura del mar",
+        "Aprox. por encima de 20 °C en esos meses"
+      ],
+      [
+        "Atención a",
+        "Piscifactorías, tráfico de barcos"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "¿Dónde se puede nadar en Güllük?",
+        "p": [
+          "La playa del barrio es la playa pública de Manastır. Junto a ella está el Polat Global Cafe & Restaurant, y en la costa de Manastır hay también una pensión y un hotel. Aquí no describimos el suelo, la disposición ni los servicios de la playa; lo mejor es verlo al llegar.",
+          "El puerto es un puerto de trabajo, con embarques de bauxita y feldespato y barcos de pesca, por lo que no es un lugar para nadar."
+        ]
+      },
+      {
+        "h": "¿Dónde está la playa de Zeytinlikuyu?",
+        "p": [
+          "La playa de Zeytinlikuyu está en la orilla opuesta del golfo, cerca de Kıyıkışlacık. Se combina fácilmente con la visita a la ciudad antigua de Iasos. En temporada, el barco desde Güllük tarda unos 30 minutos; por carretera, rodeando el golfo, son unos 35 km. Compruebe los horarios del barco con antelación."
+        ]
+      },
+      {
+        "h": "¿Cuándo es la temporada de baño y qué temperatura tiene el mar?",
+        "p": [
+          "El mar es apto para el baño aproximadamente de mayo a noviembre. Según cifras aproximadas, la temperatura del agua se mantiene por encima de 20 °C en esos meses. En la cercana estación meteorológica de Milas, la temperatura máxima media diaria es de 28,0 °C en mayo, 36,8 °C en julio y 27,4 °C en octubre; la costa puede ser algo más fresca.",
+          "Este sitio indica la temporada de barcos y playas de mayo a octubre. En los extremos de la temporada el tiempo y el mar varían, y en noviembre muchos negocios pueden estar cerrados aunque aún se pueda nadar; pregunte en el lugar."
+        ]
+      },
+      {
+        "h": "¿Afectan las piscifactorías al baño?",
+        "p": [
+          "En muchas calas del golfo de Güllük hay piscifactorías de dorada y lubina. Coast Guide TR describe como problema ambiental las granjas de las calas de la orilla este del golfo. El estado del agua puede variar según el lugar y la época; pregunte a los vecinos y a los gestores de la playa antes de bañarse."
+        ]
+      },
+      {
+        "h": "¿Cuáles son las nociones básicas de seguridad?",
+        "p": [
+          "Valen las normas habituales: atender a banderas y carteles, vigilar a los niños, no nadar solo y mantenerse lejos de los muelles y las rutas de los barcos. No dé por hecho que hay socorrista; compruébelo en el lugar. Mire el tiempo y el viento antes de entrar al agua."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "¿Hay una playa pública en Güllük?",
+        "Sí, la playa pública de Manastır. El Polat Global Cafe & Restaurant está a su lado."
+      ],
+      [
+        "¿Cuándo es la temporada de baño?",
+        "El mar es apto de mayo a noviembre aproximadamente; este sitio da la temporada de barcos y playas de mayo a octubre."
+      ],
+      [
+        "¿Cómo se llega a la playa de Zeytinlikuyu?",
+        "Está cerca de Kıyıkışlacık. En temporada, unos 30 minutos en barco desde Güllük, o unos 35 km por carretera."
+      ],
+      [
+        "¿Son un problema las piscifactorías?",
+        "Las granjas de las calas de la orilla este del golfo se describen como un problema ambiental. Pregunte en el lugar antes de bañarse."
+      ]
+    ]
+  }
+}

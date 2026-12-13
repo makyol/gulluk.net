@@ -1,0 +1,445 @@
+{
+  "id": "history",
+  "category": "culture",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "hermias-legend",
+    "iasos",
+    "mandalya-gulf",
+    "marina-sailing-gulets"
+  ],
+  "places": [
+    "iasos",
+    "iskele-ve-tas-depolar",
+    "eski-depo"
+  ],
+  "sources": [
+    [
+      "Güllük (Vikipedi)",
+      "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"
+    ],
+    [
+      "Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)",
+      "https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK"
+    ],
+    [
+      "Iasos (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Iasos"
+    ],
+    [
+      "Bizans’ta ‘Kent’ ve ‘Kırsal’: Güllük (Mandalya) Körfezi (Sanat, 2023)",
+      "https://dergipark.org.tr/tr/pub/iuarts/article/1292488"
+    ]
+  ],
+  "tr": {
+    "slug": "gulluk-tarihi",
+    "title": "Güllük tarihi: Küllük’ten bugüne",
+    "description": "Güllük’ün tarihi: Mandalya Körfezi, Iasos, Bizans, Osmanlı’da Rum tüccarlar, nüfus mübadelesi, liman ve gulet yapımı. Kısa ve sade bir özet.",
+    "answer": "Güllük’ün öyküsü, Karya ve Iasos çağlarından Bizans’a, Osmanlı döneminin Rum tüccar iskelesinden 1923 mübadelesine uzanır. Mahalle 1933’e kadar Küllük adını taşıdı ve 1933’te Güllük oldu. Bugün liman, balıkçılık ve turizmle yaşıyor.",
+    "facts": [
+      [
+        "Eski adı",
+        "Küllük (1933’e kadar)"
+      ],
+      [
+        "Körfezin eski adı",
+        "Mandalya Körfezi"
+      ],
+      [
+        "Karşı kıyıda",
+        "Iasos, yerleşim M.Ö. 3. binyılın sonlarına uzanır"
+      ],
+      [
+        "Mübadele",
+        "1923; Girit, İstanköy ve Mora’dan aileler"
+      ],
+      [
+        "Belediye",
+        "1986–2012; sonra Milas mahallesi"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Güllük’ün tarihi nereden başlar?",
+        "p": [
+          "Güllük’ün kendi adıyla yazılmış erken kaynakları sınırlıdır. Vikipedi’ye göre bölgeye ilişkin en eski bilgiler Bizans kaynaklarından gelir; bu kaynaklar, kendine özgü taş evleri ve sokakları ve çeşitli balıklarıyla anılan bir balıkçı kasabasını anlatır. Adı o dönemde bilinmiyor, yani bunun Güllük olduğu bir varsayımdır.",
+          "Körfezin karşı kıyısında ise daha eski ve çok daha iyi belgelenmiş bir kent vardı: Iasos."
+        ]
+      },
+      {
+        "h": "Karya, Iasos ve Mandalya Körfezi",
+        "p": [
+          "Kültür ve Turizm Bakanlığı’na göre Iasos’ta yerleşim M.Ö. 3. binyılın sonlarına uzanır. Antik gelenek kenti Argos’tan gelen yerleşimcilere bağlar; zenginliği balıkçılıktan gelir. Kent Delos Birliği’ne üye oldu, M.Ö. 4. yüzyılda Hekatomnos hanedanının satraplığına bağlıydı ve Büyük İskender tarafından alındı. 15.–16. yüzyıl dolaylarında terk edildi.",
+          "Körfez adını çevresindeki antik kentlerden aldı. 1988–2011 arasında süren Mandalya Arkeolojik Yüzey Araştırma Projesi, körfez çevresindeki Geç Antik ve Bizans dönemi yerleşimlerini inceledi."
+        ]
+      },
+      {
+        "h": "Küllük’ten Güllük’e: Osmanlı ve mübadele",
+        "p": [
+          "Eski adı Küllük olan yerleşim, Osmanlı döneminde Rum tüccarların iskelesiydi. 1923 nüfus mübadelesinden sonra Girit, İstanköy (Kos) ve Mora’dan gelen aileler buraya yerleşti. Mahalle 1933’te Güllük adını aldı.",
+          "Limandaki taş depolar bu geçmişten kalma yapılardır; bugün dükkân ve restoran olarak kullanılıyor."
+        ]
+      },
+      {
+        "h": "Liman, boksit ve gulet yapımı",
+        "p": [
+          "Güllük limanı bugün ağırlıklı olarak çevre bölgeden gelen boksit ve feldspatın sevk noktasıdır. Vikipedi’ye göre Bodrum çevresinde gulet yapımı da Güllük’te, Giritli “Nami Kaptan”ın oğlu usta Mehmet Uyav ile başlamıştır; bu bilgi tek kaynağa dayandığından “Vikipedi’ye göre” diye aktarılmalıdır.",
+          "Cumhuriyet döneminde Güllük 17 Aralık 1986’da belediye oldu; 2012’de çıkan 6360 sayılı Kanun’la Milas’ın mahallesi haline geldi."
+        ]
+      },
+      {
+        "h": "Hermias ve yunus efsanesi",
+        "p": [
+          "Halikarnas Balıkçısı (Cevat Şakir Kabaağaçlı), Hermias ile yunusun öyküsünü 1954’te “Anadolu Efsaneleri”nde yayımladı. Efsane çoğunlukla Iasos’a bağlanır; ancak yerel anlatılara ve bazı kaynaklara göre olay büyük olasılıkla Güllük’te geçmiştir. Güllük’te Hermias ile yunusun bir heykeli bulunur."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Güllük’ün eski adı neydi?",
+        "Küllük. Mahalle 1933’te Güllük adını aldı."
+      ],
+      [
+        "Güllük’e kimler yerleşti?",
+        "1923 nüfus mübadelesinden sonra Girit, İstanköy ve Mora’dan gelen aileler yerleşti. Daha önce, Osmanlı döneminde burası Rum tüccarların iskelesiydi."
+      ],
+      [
+        "Iasos ile Güllük arasında bağ var mı?",
+        "Iasos körfezin karşı kıyısındadır. Hermias ve yunus efsanesi geleneksel olarak Iasos’la anılır, ancak bazı kaynaklar olayın Güllük’te geçtiğini düşünür."
+      ],
+      [
+        "Güllük limanı ne için kullanılır?",
+        "Başlıca olarak çevre bölgeden gelen boksit ve feldspatın sevkiyatı için; balıkçılık ve turizm de ana geçim kaynaklarıdır."
+      ]
+    ]
+  },
+  "en": {
+    "slug": "gulluk-history",
+    "title": "Güllük history: from Küllük to today",
+    "description": "The history of Güllük: the Mandalya Gulf, Iasos, Byzantine sources, Ottoman Greek merchants, the 1923 exchange, the port and gulet building.",
+    "answer": "Güllük’s story runs from the Carian and Iasos era through Byzantine times to an Ottoman pier of Greek merchants and the 1923 population exchange. The neighbourhood was called Küllük until it became Güllük in 1933. Today it lives from its port, fishing and tourism.",
+    "facts": [
+      [
+        "Former name",
+        "Küllük (until 1933)"
+      ],
+      [
+        "Old name of the gulf",
+        "Mandalya Gulf"
+      ],
+      [
+        "Across the gulf",
+        "Iasos, settled from the late 3rd millennium BC"
+      ],
+      [
+        "Population exchange",
+        "1923; families from Crete, Kos and the Peloponnese"
+      ],
+      [
+        "Municipality",
+        "1986–2012; now a neighbourhood of Milas"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Where does Güllük’s history begin?",
+        "p": [
+          "Early sources that name Güllük itself are scarce. According to Turkish Wikipedia, the earliest information about the area comes from Byzantine sources describing a fishing town with distinctive stone houses and streets and a variety of fish. Its name at the time is unknown, so identifying it with Güllük is an assumption.",
+          "On the opposite shore of the gulf stood an older and far better documented city: Iasos."
+        ]
+      },
+      {
+        "h": "Caria, Iasos and the Mandalya Gulf",
+        "p": [
+          "According to the Turkish Ministry of Culture and Tourism, settlement at Iasos goes back to the late third millennium BC. Ancient tradition says the city was colonised from Argos, and its wealth came from fishing. It was a member of the Delian League, part of the Hecatomnid satrapy in the 4th century BC, and was conquered by Alexander the Great. It was abandoned around the 15th–16th century.",
+          "The gulf took its ancient name from the cities around it. The Mandalya Archaeological Surface Survey Project, which ran from 1988 to 2011, studied Late Antique and Byzantine settlement around the gulf."
+        ]
+      },
+      {
+        "h": "From Küllük to Güllük: Ottoman times and the exchange",
+        "p": [
+          "The settlement, then called Küllük, was a pier of Greek merchants in Ottoman times. After the 1923 population exchange, families from Crete, Kos (İstanköy) and the Peloponnese (Mora) settled here. The neighbourhood took the name Güllük in 1933.",
+          "The stone warehouses at the harbour survive from this past; today they house shops and restaurants."
+        ]
+      },
+      {
+        "h": "Port, bauxite and gulet building",
+        "p": [
+          "Today the port is busy mainly as a shipping point for bauxite and feldspar from the surrounding region. According to Turkish Wikipedia, gulet building in the Bodrum area is said to have begun in Güllük with the master builder Mehmet Uyav, son of “Nami Kaptan” from Crete; this rests on a single source and should be read as “according to Wikipedia”.",
+          "In the republican period Güllük became a municipality on 17 December 1986, and in 2012 Law No. 6360 made it a neighbourhood of Milas."
+        ]
+      },
+      {
+        "h": "The Hermias and dolphin legend",
+        "p": [
+          "The writer Halikarnas Balıkçısı (Cevat Şakir Kabaağaçlı) published the story of Hermias and the dolphin in “Anadolu Efsaneleri” in 1954. It is often placed at Iasos, but local accounts and some sources hold that it probably happened at Güllük. A statue of Hermias and the dolphin stands in Güllük."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "What was Güllük called before?",
+        "Küllük. The neighbourhood took the name Güllük in 1933."
+      ],
+      [
+        "Who settled in Güllük?",
+        "After the 1923 population exchange, families from Crete, Kos and the Peloponnese settled here. Before that, in Ottoman times, it was a pier of Greek merchants."
+      ],
+      [
+        "Is Güllük connected to Iasos?",
+        "Iasos lies across the gulf. The Hermias and dolphin legend is traditionally linked to Iasos, though some sources think it happened at Güllük."
+      ],
+      [
+        "What is the port used for?",
+        "Mainly shipping bauxite and feldspar from the surrounding region; fishing and tourism are the other main livelihoods."
+      ]
+    ]
+  },
+  "de": {
+    "slug": "gulluk-geschichte",
+    "title": "Geschichte von Güllük: von Küllük bis heute",
+    "description": "Die Geschichte von Güllük: Golf von Mandalya, Iasos, Byzanz, griechische Händler der Osmanenzeit, Bevölkerungsaustausch 1923, Hafen und Gulet-Bau.",
+    "answer": "Güllüks Geschichte reicht von der karischen Zeit und Iasos über Byzanz bis zum osmanischen Anleger griechischer Händler und dem Bevölkerungsaustausch von 1923. Der Ort hieß bis 1933 Küllük und wurde dann zu Güllük. Heute lebt er von Hafen, Fischerei und Tourismus.",
+    "facts": [
+      [
+        "Früherer Name",
+        "Küllük (bis 1933)"
+      ],
+      [
+        "Alter Name des Golfs",
+        "Golf von Mandalya"
+      ],
+      [
+        "Gegenüber",
+        "Iasos, besiedelt seit dem späten 3. Jahrtausend v. Chr."
+      ],
+      [
+        "Bevölkerungsaustausch",
+        "1923; Familien aus Kreta, Kos und der Peloponnes"
+      ],
+      [
+        "Gemeinde",
+        "1986–2012; heute Stadtteil von Milas"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Wo beginnt die Geschichte von Güllük?",
+        "p": [
+          "Frühe Quellen, die Güllük selbst nennen, sind selten. Laut türkischer Wikipedia stammen die ältesten Informationen zur Gegend aus byzantinischen Quellen, die eine Fischerstadt mit eigentümlichen Steinhäusern und Straßen und vielen Fischarten beschreiben. Ihr damaliger Name ist unbekannt; die Gleichsetzung mit Güllük ist daher eine Annahme.",
+          "Am gegenüberliegenden Ufer des Golfs lag eine ältere und weit besser belegte Stadt: Iasos."
+        ]
+      },
+      {
+        "h": "Karien, Iasos und der Golf von Mandalya",
+        "p": [
+          "Nach Angaben des türkischen Kultur- und Tourismusministeriums reicht die Besiedlung von Iasos bis ins späte 3. Jahrtausend v. Chr. zurück. Die antike Überlieferung führt die Stadt auf Siedler aus Argos zurück; ihr Reichtum stammte aus der Fischerei. Sie gehörte dem Delisch-Attischen Seebund an, war im 4. Jahrhundert v. Chr. Teil der Satrapie der Hekatomniden und wurde von Alexander dem Großen erobert. Um das 15./16. Jahrhundert wurde sie aufgegeben.",
+          "Der Golf erhielt seinen antiken Namen von den Städten ringsum. Das Mandalya Archaeological Surface Survey Project (1988–2011) untersuchte die spätantike und byzantinische Besiedlung rund um den Golf."
+        ]
+      },
+      {
+        "h": "Von Küllük zu Güllük: Osmanenzeit und Bevölkerungsaustausch",
+        "p": [
+          "Die Siedlung hieß damals Küllük und war in osmanischer Zeit ein Anleger griechischer Kaufleute. Nach dem Bevölkerungsaustausch von 1923 ließen sich Familien aus Kreta, Kos (İstanköy) und von der Peloponnes (Mora) hier nieder. 1933 erhielt der Ort den Namen Güllük.",
+          "Die steinernen Lagerhäuser am Hafen stammen aus dieser Vergangenheit; heute beherbergen sie Läden und Restaurants."
+        ]
+      },
+      {
+        "h": "Hafen, Bauxit und Gulet-Bau",
+        "p": [
+          "Der Hafen ist heute vor allem als Verladeplatz für Bauxit und Feldspat aus der Umgebung belebt. Nach der türkischen Wikipedia soll der Gulet-Bau in der Region Bodrum in Güllük begonnen haben, mit dem Schiffbaumeister Mehmet Uyav, Sohn des „Nami Kaptan“ aus Kreta; das beruht auf einer einzigen Quelle und ist als „laut Wikipedia“ zu lesen.",
+          "In der Zeit der Republik wurde Güllük am 17. Dezember 1986 Gemeinde; 2012 machte das Gesetz Nr. 6360 es zu einem Stadtteil von Milas."
+        ]
+      },
+      {
+        "h": "Die Legende von Hermias und dem Delfin",
+        "p": [
+          "Der Schriftsteller Halikarnas Balıkçısı (Cevat Şakir Kabaağaçlı) veröffentlichte die Geschichte von Hermias und dem Delfin 1954 in „Anadolu Efsaneleri“. Sie wird meist in Iasos verortet, doch lokale Überlieferungen und einige Quellen halten es für wahrscheinlich, dass sie sich in Güllük ereignete. In Güllük steht eine Statue von Hermias und dem Delfin."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Wie hieß Güllük früher?",
+        "Küllük. 1933 erhielt der Ort den Namen Güllük."
+      ],
+      [
+        "Wer siedelte sich in Güllük an?",
+        "Nach dem Bevölkerungsaustausch von 1923 ließen sich Familien aus Kreta, Kos und der Peloponnes nieder. Zuvor war der Ort in osmanischer Zeit ein Anleger griechischer Händler."
+      ],
+      [
+        "Besteht eine Verbindung zwischen Güllük und Iasos?",
+        "Iasos liegt auf der anderen Seite des Golfs. Die Legende von Hermias und dem Delfin wird traditionell mit Iasos verbunden, manche Quellen verorten sie aber in Güllük."
+      ],
+      [
+        "Wofür wird der Hafen genutzt?",
+        "Vor allem für die Verschiffung von Bauxit und Feldspat aus der Umgebung; Fischerei und Tourismus sind die weiteren Haupteinnahmequellen."
+      ]
+    ]
+  },
+  "fr": {
+    "slug": "histoire-de-gulluk",
+    "title": "Histoire de Güllük : de Küllük à aujourd’hui",
+    "description": "L’histoire de Güllük : golfe de Mandalya, Iasos, sources byzantines, marchands grecs ottomans, échange de 1923, port et construction de goélettes.",
+    "answer": "L’histoire de Güllük va de l’époque carienne et d’Iasos à Byzance, puis à l’embarcadère des marchands grecs de l’époque ottomane et à l’échange de populations de 1923. Le quartier s’appelait Küllük jusqu’en 1933, date à laquelle il devint Güllük. Il vit aujourd’hui de son port, de la pêche et du tourisme.",
+    "facts": [
+      [
+        "Ancien nom",
+        "Küllük (jusqu’en 1933)"
+      ],
+      [
+        "Ancien nom du golfe",
+        "Golfe de Mandalya"
+      ],
+      [
+        "En face",
+        "Iasos, occupée depuis la fin du IIIe millénaire av. J.-C."
+      ],
+      [
+        "Échange de populations",
+        "1923 ; familles de Crète, de Kos et du Péloponnèse"
+      ],
+      [
+        "Commune",
+        "1986–2012 ; aujourd’hui quartier de Milas"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Où commence l’histoire de Güllük ?",
+        "p": [
+          "Les sources anciennes qui nomment Güllük elle-même sont rares. Selon Wikipédia en turc, les plus anciennes informations sur la région viennent de sources byzantines décrivant une ville de pêcheurs aux maisons et aux rues de pierre caractéristiques, riche en poissons variés. Son nom d’alors est inconnu ; l’identifier à Güllük reste une hypothèse.",
+          "Sur la rive opposée du golfe se trouvait une cité plus ancienne et bien mieux documentée : Iasos."
+        ]
+      },
+      {
+        "h": "La Carie, Iasos et le golfe de Mandalya",
+        "p": [
+          "D’après le ministère turc de la Culture et du Tourisme, l’occupation d’Iasos remonte à la fin du IIIe millénaire av. J.-C. La tradition antique la fait fonder par des colons d’Argos, et sa richesse venait de la pêche. Elle fit partie de la Ligue de Délos, de la satrapie des Hécatomnides au IVe siècle av. J.-C., et fut conquise par Alexandre le Grand. Elle fut abandonnée vers le XVe–XVIe siècle.",
+          "Le golfe tire son nom antique des cités qui l’entourent. Le Mandalya Archaeological Surface Survey Project (1988–2011) a étudié l’occupation de l’Antiquité tardive et de l’époque byzantine autour du golfe."
+        ]
+      },
+      {
+        "h": "De Küllük à Güllük : époque ottomane et échange de populations",
+        "p": [
+          "L’établissement, alors appelé Küllük, était à l’époque ottomane un embarcadère de marchands grecs. Après l’échange de populations de 1923, des familles de Crète, de Kos (İstanköy) et du Péloponnèse (Mora) s’y installèrent. Le quartier prit le nom de Güllük en 1933.",
+          "Les entrepôts de pierre du port datent de ce passé ; ils abritent aujourd’hui des boutiques et des restaurants."
+        ]
+      },
+      {
+        "h": "Port, bauxite et construction de goélettes",
+        "p": [
+          "Aujourd’hui, le port est actif surtout comme point d’expédition de la bauxite et du feldspath de la région. Selon Wikipédia en turc, la construction de goélettes (gulets) dans la région de Bodrum aurait commencé à Güllük avec le maître charpentier Mehmet Uyav, fils de « Nami Kaptan », originaire de Crète ; cette information repose sur une seule source et doit se lire « selon Wikipédia ».",
+          "À l’époque républicaine, Güllük devint commune le 17 décembre 1986 ; en 2012, la loi n° 6360 en fit un quartier de Milas."
+        ]
+      },
+      {
+        "h": "La légende d’Hermias et du dauphin",
+        "p": [
+          "L’écrivain Halikarnas Balıkçısı (Cevat Şakir Kabaağaçlı) publia l’histoire d’Hermias et du dauphin en 1954 dans « Anadolu Efsaneleri ». On la situe souvent à Iasos, mais des récits locaux et certaines sources estiment qu’elle s’est probablement déroulée à Güllük. Une statue d’Hermias et du dauphin s’y dresse."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Comment s’appelait Güllük autrefois ?",
+        "Küllük. Le quartier prit le nom de Güllük en 1933."
+      ],
+      [
+        "Qui s’est installé à Güllük ?",
+        "Après l’échange de populations de 1923, des familles de Crète, de Kos et du Péloponnèse. Auparavant, à l’époque ottomane, c’était un embarcadère de marchands grecs."
+      ],
+      [
+        "Güllük a-t-elle un lien avec Iasos ?",
+        "Iasos se trouve de l’autre côté du golfe. La légende d’Hermias et du dauphin lui est traditionnellement associée, mais certaines sources la situent à Güllük."
+      ],
+      [
+        "À quoi sert le port ?",
+        "Surtout à expédier la bauxite et le feldspath de la région ; la pêche et le tourisme sont les autres ressources principales."
+      ]
+    ]
+  },
+  "es": {
+    "slug": "historia-de-gulluk",
+    "title": "Historia de Güllük: de Küllük a la actualidad",
+    "description": "La historia de Güllük: golfo de Mandalya, Iasos, fuentes bizantinas, comerciantes griegos otomanos, el intercambio de 1923, el puerto y los goletas.",
+    "answer": "La historia de Güllük va de la época caria e Iasos a Bizancio, y de ahí al embarcadero de comerciantes griegos de época otomana y al intercambio de poblaciones de 1923. El barrio se llamó Küllük hasta 1933, cuando pasó a ser Güllük. Hoy vive de su puerto, la pesca y el turismo.",
+    "facts": [
+      [
+        "Nombre anterior",
+        "Küllük (hasta 1933)"
+      ],
+      [
+        "Antiguo nombre del golfo",
+        "Golfo de Mandalya"
+      ],
+      [
+        "Enfrente",
+        "Iasos, habitada desde finales del III milenio a. C."
+      ],
+      [
+        "Intercambio de poblaciones",
+        "1923; familias de Creta, Cos y el Peloponeso"
+      ],
+      [
+        "Municipio",
+        "1986–2012; hoy barrio de Milas"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "¿Dónde empieza la historia de Güllük?",
+        "p": [
+          "Son escasas las fuentes antiguas que nombran a la propia Güllük. Según la Wikipedia turca, la información más antigua sobre la zona procede de fuentes bizantinas que describen una población de pescadores con casas y calles de piedra características y gran variedad de peces. Se ignora su nombre de entonces, de modo que identificarla con Güllük es una suposición.",
+          "En la orilla opuesta del golfo había una ciudad más antigua y mucho mejor documentada: Iasos."
+        ]
+      },
+      {
+        "h": "Caria, Iasos y el golfo de Mandalya",
+        "p": [
+          "Según el Ministerio de Cultura y Turismo de Turquía, el asentamiento de Iasos se remonta a finales del tercer milenio a. C. La tradición antigua la hace colonia de Argos, y su riqueza procedía de la pesca. Formó parte de la Liga de Delos, de la satrapía de los hecatómnidas en el siglo IV a. C., y fue conquistada por Alejandro Magno. Fue abandonada hacia los siglos XV–XVI.",
+          "El golfo tomó su nombre antiguo de las ciudades que lo rodean. El Mandalya Archaeological Surface Survey Project (1988–2011) estudió el poblamiento de la Antigüedad tardía y de época bizantina en torno al golfo."
+        ]
+      },
+      {
+        "h": "De Küllük a Güllük: época otomana e intercambio de poblaciones",
+        "p": [
+          "El asentamiento, entonces llamado Küllük, fue en época otomana un embarcadero de comerciantes griegos. Tras el intercambio de poblaciones de 1923 se establecieron aquí familias de Creta, Cos (İstanköy) y el Peloponeso (Mora). El barrio recibió el nombre de Güllük en 1933.",
+          "Los almacenes de piedra del puerto proceden de ese pasado; hoy albergan tiendas y restaurantes."
+        ]
+      },
+      {
+        "h": "Puerto, bauxita y construcción de goletas",
+        "p": [
+          "Hoy el puerto tiene actividad sobre todo como punto de embarque de bauxita y feldespato de la comarca. Según la Wikipedia turca, la construcción de goletas (gulets) en la zona de Bodrum habría comenzado en Güllük con el maestro Mehmet Uyav, hijo de «Nami Kaptan», natural de Creta; el dato se apoya en una sola fuente y debe leerse como «según la Wikipedia».",
+          "En época republicana, Güllük se convirtió en municipio el 17 de diciembre de 1986; en 2012, la Ley n.º 6360 lo hizo barrio de Milas."
+        ]
+      },
+      {
+        "h": "La leyenda de Hermias y el delfín",
+        "p": [
+          "El escritor Halikarnas Balıkçısı (Cevat Şakir Kabaağaçlı) publicó la historia de Hermias y el delfín en 1954 en «Anadolu Efsaneleri». Suele situarse en Iasos, pero relatos locales y algunas fuentes sostienen que probablemente ocurrió en Güllük. En Güllük hay una estatua de Hermias y el delfín."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "¿Cómo se llamaba Güllük antes?",
+        "Küllük. El barrio recibió el nombre de Güllük en 1933."
+      ],
+      [
+        "¿Quiénes se asentaron en Güllük?",
+        "Tras el intercambio de poblaciones de 1923, familias de Creta, Cos y el Peloponeso. Antes, en época otomana, era un embarcadero de comerciantes griegos."
+      ],
+      [
+        "¿Tiene Güllük relación con Iasos?",
+        "Iasos está al otro lado del golfo. La leyenda de Hermias y el delfín se asocia tradicionalmente a Iasos, aunque algunas fuentes creen que ocurrió en Güllük."
+      ],
+      [
+        "¿Para qué se usa el puerto?",
+        "Sobre todo para embarcar bauxita y feldespato de la comarca; la pesca y el turismo son los otros medios de vida principales."
+      ]
+    ]
+  }
+}

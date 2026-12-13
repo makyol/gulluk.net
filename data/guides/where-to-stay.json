@@ -1,0 +1,269 @@
+{
+  "id": "where-to-stay",
+  "category": "planning",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": ["overview", "getting-there", "gulluk-or-bodrum", "marina-sailing-gulets"],
+  "places": [
+    "med-inn-hotel",
+    "gulluk-yali-boutique-otel",
+    "hermias-butik-pansiyon",
+    "roseira-mar-inn",
+    "urga-butik-otel",
+    "roseira-beach-resort",
+    "gulluk-uno-elegance-otel",
+    "bb-cabana-life",
+    "egesu-gulluk-marina",
+    "kiyikislacik"
+  ],
+  "sources": [
+    ["Güllük Gezilecek Yerler (BodrumGuru)", "https://bodrumguru.com/gulluk-rehberi/"],
+    ["Güllük (Wikipedia)", "https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk"],
+    ["Güllük Egesu Marina", "https://www.egesumarina.com/"]
+  ],
+  "tr": {
+    "slug": "gulluk-nerede-kalinir",
+    "title": "Güllük’te nerede kalınır? Bölgeler ve konaklama",
+    "description": "Güllük konaklama rehberi: liman çevresi, Manastır kıyısı, marina tarafı ve Kıyıkışlacık seçenekleri. Doğrudan iletişim ve havalimanı yakınlığı.",
+    "answer": "Güllük’te konaklama ağırlıklı olarak küçük oteller, butik tesisler, pansiyonlar ve yazlıklardan oluşur; büyük her şey dahil tatil köyleri çok azdır. Liman çevresi yürüyüş kolaylığı, Manastır kıyısı deniz erişimi, marina tarafı ise daha sakin bir ortam sunar. Havalimanına yaklaşık 10 km uzaklık, erken uçuş öncesi gecelemek için de pratiktir.",
+    "facts": [
+      ["Konaklama tipi", "Küçük otel, butik otel, pansiyon ve yazlık evler"],
+      ["Merkez bölgeler", "Liman ve iskele çevresi, Manastır kıyısı, Sıralık Caddesi"],
+      ["Havalimanı yakınlığı", "Milas-Bodrum Havalimanı’na yaklaşık 10 km (15 dk)"],
+      ["Karşı kıyı alternatifi", "Kıyıkışlacık ve Port Iasos tarafı"],
+      ["Rezervasyon notu", "Bu site oda satışı yapmaz; işletmeyle doğrudan görüşün"]
+    ],
+    "sections": [
+      {
+        "h": "Güllük’te hangi konaklama bölgeleri var?",
+        "p": [
+          "Liman ve iskele çevresi, restoranlara, belediye çay bahçesine, Iasos teknesine ve Perşembe pazarına yürüyerek ulaşmak isteyenler için en pratik bölgedir. Güllük Yalı Boutique Otel, Hermias Butik Pansiyon, Güllük Uno Elegance Otel ve B&B Cabana Life bu merkez çevrede veya sahil hattında yer alan seçenekler arasındadır.",
+          "Kuzeye doğru uzanan Manastır kıyısı, halk plajının çevresinde konumlanır; rehbere göre 2024’te açılan Roseira Mar-Inn bu hat üzerindedir. Güneybatıdaki Sıralık Caddesi ve Çamlık Caddesi tarafında ise Urga Butik Otel, Roseira Beach Resort ve Egesu Güllük Marina’nın konukevi seçenekleri bulunur."
+        ]
+      },
+      {
+        "h": "Güllük’te büyük tatil köyü bulunur mu?",
+        "p": [
+          "Bodrum yarımadasındaki yoğun resort kuşağının aksine Güllük daha çok iç turizme ve yazlık yaşamına dayalı, küçük ölçekli işletmelerden oluşur. Çamlık Caddesi’ndeki Roseira Beach Resort ve kendine ait plaj alanına sahip Med-Inn Hotel gibi tesisler dışında büyük ölçekli tatil köyü azdır.",
+          "Geniş kum plajlı büyük tatil köyleri arayanlar genellikle güneye, Boğaziçi ve Güvercinlik yönüne ya da Bodrum yarımadasındaki diğer koylara yönelir. Güllük ise akşam yemeği sonrası iskelede yürüyüş ve sakin sokaklar isteyenlere hitap eder."
+        ]
+      },
+      {
+        "h": "Havalimanı ve Iasos için konaklama avantajı",
+        "p": [
+          "Milas-Bodrum Havalimanı’na yaklaşık 10 km (araçla yaklaşık 15 dakika) uzaklık, Güllük’ü geç varışlar veya sabah erken uçuşlar öncesi tek gecelik konaklamalar için kullanışlı kılar. Bodrum merkezin yaklaşık 42 km uzakta olması nedeniyle havaalanına yakın kalmak isteyen gezginler burayı tercih edebiliyor.",
+          "Karşı kıyıdaki Kıyıkışlacık köyü ve Port Iasos Marina çevresi ise özellikle Iasos’a yakın uyanmak veya tekneyle körfezde kalmak isteyenler için daha sessiz bir seçenektir."
+        ]
+      },
+      {
+        "h": "Doğrudan rezervasyon ve dikkat edilecekler",
+        "p": [
+          "Güllük.net oda satışı yapmaz ve komisyonlu rezervasyon yürütmez. Yaz aylarında yazlıkçı nüfusun artmasıyla birlikte kıyı otellerinde yer bulmak zorlaşabildiğinden, müsaitlik ve fiyat bilgilerini doğrudan işletmeden teyit etmek gerekir.",
+          "Otel seçerken klimalı oda, deniz erişimi veya otopark gibi ayrıntıları mevsime göre önceden sormak ve kış aylarında hangi tesislerin açık kaldığını kontrol etmek yararlıdır."
+        ]
+      }
+    ],
+    "faq": [
+      ["Güllük’te her şey dahil büyük otel var mı?", "Çok azdır. Güllük’teki konaklama daha çok küçük oteller, butik oteller, pansiyonlar ve yazlık daireler etrafında şekillenir."],
+      ["Arabasız kalmak için hangi bölge uygundur?", "İskele ve liman çevresi en elverişli alandır; MUTTAŞ otobüs duraklarına, lokantalara, marketlere ve sezon teknesine yürüyerek ulaşılır."],
+      ["Havalimanına yakın konaklamak için Güllük uygun mu?", "Evet. Milas-Bodrum Havalimanı’na yaklaşık 10 km mesafesi nedeniyle ilk gece veya dönüş uçuşu öncesi pratik bir duraktır."],
+      ["Güllük.net üzerinden oda ayırtabilir miyim?", "Hayır. Bu rehber yalnızca bilgi sunar; rezervasyon ve güncel fiyatlar için doğrudan konaklama işletmesiyle iletişime geçilmelidir."]
+    ]
+  },
+  "en": {
+    "slug": "where-to-stay-in-gulluk",
+    "title": "Where to stay in Güllük: areas and options",
+    "description": "Accommodation guide to Güllük: harbour centre, Manastır shore, the marina road and Kıyıkışlacık. Small hotels, airport proximity and direct booking.",
+    "answer": "Güllük has very few large all-inclusive resorts; accommodation mostly consists of small hotels, boutique stays, guesthouses and summer apartments. Staying near the harbour gives easy access on foot, Manastır sits closer to the public beach, and the marina road is quieter. Being roughly 10 km from Milas-Bodrum Airport also makes Güllük practical before early flights.",
+    "facts": [
+      ["Typical stays", "Small hotels, boutique stays, guesthouses and apartments"],
+      ["Main areas", "Harbour and pier centre, Manastır shore, Sıralık Caddesi"],
+      ["Airport distance", "About 10 km (15 min) from Milas-Bodrum Airport"],
+      ["Across the gulf", "Kıyıkışlacık village and Port Iasos Marina"],
+      ["Booking policy", "This site does not sell rooms; contact providers directly"]
+    ],
+    "sections": [
+      {
+        "h": "Which areas of Güllük can you stay in?",
+        "p": [
+          "The harbour and pier area suits visitors travelling without a car, as restaurants, the municipal tea garden, the seasonal Iasos boat and the Thursday market are all a short walk away. Options around the centre and waterfront include Güllük Yalı Boutique Otel, Hermias Butik Pansiyon, Güllük Uno Elegance Otel and B&B Cabana Life.",
+          "North of the centre, the Manastır shore borders the public beach; Roseira Mar-Inn opened along this stretch in 2024 according to local listings. Southwest along Sıralık Caddesi and Çamlık Caddesi sit Urga Butik Otel, Roseira Beach Resort, Med-Inn Hotel and the guesthouse inside Egesu Güllük Marina."
+        ]
+      },
+      {
+        "h": "Are there big all-inclusive resorts in Güllük?",
+        "p": [
+          "Compared with the Bodrum Peninsula, Güllük remains small in scale and relies largely on domestic summer visitors and local family-run stays. Aside from properties such as Roseira Beach Resort or Med-Inn Hotel with its own beach area, large resort complexes are rare.",
+          "Travellers looking specifically for sprawling resorts, long sandy beaches or late-night beach clubs usually head south toward Boğaziçi and Güvercinlik or onto the Bodrum Peninsula."
+        ]
+      },
+      {
+        "h": "Staying near the airport or across the gulf",
+        "p": [
+          "Because Milas-Bodrum Airport lies only around 10 km away, Güllük works well for a first night after a late arrival or a final night before an early departure. Central Bodrum is roughly 42 km away, making Güllük significantly closer to the terminal.",
+          "Across the water, Kıyıkışlacık village and Port Iasos Marina offer a quieter base beside the ancient ruins of Iasos, though getting around outside the boat season is much easier with a car."
+        ]
+      },
+      {
+        "h": "Booking directly and checking seasonal openings",
+        "p": [
+          "Güllük.net does not handle bookings or sell rooms. Peak July and August demand increases sharply as summer residents return, so booking ahead is advisable during school holidays.",
+          "In winter some smaller beachfront places reduce capacity or close, while central options remain focused on year-round residents and business travellers; confirm availability, parking and sea-access details directly with each property."
+        ]
+      }
+    ],
+    "faq": [
+      ["Are there large all-inclusive resorts in Güllük?", "Very few. Most places to stay in Güllük are small boutique hotels, guesthouses and holiday apartments."],
+      ["Where should I stay without a car?", "Near the harbour and pier, where MUTTAŞ buses, restaurants, shops and the seasonal Iasos boat are within walking distance."],
+      ["Is Güllük good for an overnight stay near Bodrum Airport?", "Yes. At roughly 10 km (about 15 minutes by road), it is much closer to Milas-Bodrum Airport than central Bodrum."],
+      ["Does Güllük.net take hotel reservations?", "No. The guide lists places for reference only and advises contacting each accommodation provider directly."]
+    ]
+  },
+  "de": {
+    "slug": "uebernachten-in-gulluk",
+    "title": "Übernachten in Güllük: Lagen und Unterkünfte",
+    "description": "Unterkunftsführer für Güllük: Hafenviertel, Manastır-Küste, Marina-Straße und Kıyıkışlacık. Kleine Hotels, Flughafennähe und Direktbuchung.",
+    "answer": "In Güllük gibt es kaum große All-inclusive-Resorts; überwiegend findet man kleine Hotels, Boutique-Häuser, Pensionen und Ferienwohnungen. Das Hafenviertel punktet mit kurzen Wegen zu Fuß, die Manastır-Küste liegt am öffentlichen Strand und die Marina-Straße ist ruhiger. Dank rund 10 km zum Flughafen Milas-Bodrum eignet sich der Ort auch vor frühen Abflügen.",
+    "facts": [
+      ["Unterkunftsart", "Kleine Hotels, Boutique-Hotels, Pensionen und Apartments"],
+      ["Wichtige Lagen", "Hafen und Anleger, Manastır-Ufer, Sıralık Caddesi"],
+      ["Flughafennähe", "Etwa 10 km (ca. 15 Min.) zum Flughafen Milas-Bodrum"],
+      ["Gegenüber am Golf", "Dorf Kıyıkışlacık und Port Iasos Marina"],
+      ["Buchungshinweis", "Diese Website verkauft keine Zimmer; bitte direkt anfragen"]
+    ],
+    "sections": [
+      {
+        "h": "Welche Wohnlagen gibt es in Güllük?",
+        "p": [
+          "Rund um Hafen und Anleger wohnt man besonders praktisch ohne eigenes Auto, denn Restaurants, städtischer Teegarten, das saisonale Boot nach Iasos und der Donnerstagsmarkt sind zu Fuß erreichbar. Im Zentrum und am Ufer liegen unter anderem Güllük Yalı Boutique Otel, Hermias Butik Pansiyon, Güllük Uno Elegance Otel und B&B Cabana Life.",
+          "Nördlich schließt sich die Manastır-Küste am öffentlichen Strand an, wo laut Reiseführern 2024 auch das Roseira Mar-Inn eröffnet wurde. Südwestlich entlang der Sıralık Caddesi und Çamlık Caddesi liegen Urga Butik Otel, Roseira Beach Resort, Med-Inn Hotel sowie das Gästehaus der Egesu Güllük Marina."
+        ]
+      },
+      {
+        "h": "Gibt es große Ferienresorts in Güllük?",
+        "p": [
+          "Im Vergleich zur Halbinsel Bodrum ist Güllük deutlich kleinteiliger geblieben und stark vom Inlandstourismus sowie Ferienhäusern geprägt. Abgesehen von Anlagen wie dem Roseira Beach Resort oder dem Med-Inn Hotel mit eigenem Strandabschnitt sind große Ferienanlagen die Ausnahme.",
+          "Wer weitläufige Clubhotels, lange Sandstrände oder ausgeprägtes Nachtleben sucht, weicht meist weiter südlich Richtung Boğaziçi und Güvercinlik oder direkt auf die Halbinsel Bodrum aus."
+        ]
+      },
+      {
+        "h": "Nähe zum Flughafen und Übernachten gegenüber",
+        "p": [
+          "Da der Flughafen Milas-Bodrum nur rund 10 km entfernt liegt, eignet sich Güllük gut für eine erste Nacht nach spätem Flug oder vor einem frühen Rückflug. Das Zentrum von Bodrum ist etwa 42 km entfernt.",
+          "Auf der gegenüberliegenden Seite des Golfs bieten das Dorf Kıyıkışlacık und die Port Iasos Marina ein ruhigeres Umfeld nahe der antiken Stätte Iasos, wobei man dort außerhalb der Bootssaison meist auf ein Auto angewiesen ist."
+        ]
+      },
+      {
+        "h": "Direkt buchen und Saisonzeiten prüfen",
+        "p": [
+          "Güllük.net vermittelt selbst keine Zimmer. Da im Juli und August viele Sommergäste in den Ort kommen, empfiehlt sich in der Hochsaison eine frühzeitige Anfrage.",
+          "In den Wintermonaten schränken manche kleineren Häuser direkt am Strand ihren Betrieb ein; klären Sie Öffnungszeiten, Preise und Parkmöglichkeiten am besten direkt mit dem jeweiligen Betrieb."
+        ]
+      }
+    ],
+    "faq": [
+      ["Gibt es in Güllük viele All-inclusive-Hotels?", "Nein, große Clubanlagen sind selten. Es überwiegen kleine Boutique-Hotels, Pensionen und Ferienwohnungen."],
+      ["Wo übernachtet man am besten ohne Mietwagen?", "Rund um Hafen und Anleger, weil Restaurants, Läden, Buslinien und das saisonale Boot nach Iasos schnell zu Fuß erreichbar sind."],
+      ["Lohnt Güllük als Zwischenstopp vor dem Rückflug?", "Ja, mit rund 10 km (etwa 15 Fahrminuten) liegt der Ort deutlich näher am Flughafen Milas-Bodrum als Bodrum-Stadt."],
+      ["Kann man über Güllük.net Zimmer buchen?", "Nein. Wir verzeichnen nur ausgewählte Betriebe zur Orientierung; Buchung und Preise erfolgen direkt beim Anbieter."]
+    ]
+  },
+  "fr": {
+    "slug": "ou-dormir-a-gulluk",
+    "title": "Où dormir à Güllük : quartiers et hébergements",
+    "description": "Guide pour se loger à Güllük : port central, rive de Manastır, route de la marina et Kıyıkışlacık. Petits hôtels, proximité aéroport et contact direct.",
+    "answer": "Güllük compte très peu de grands complexes tout compris ; l’offre repose surtout sur de petits hôtels, hôtels-boutiques, pensions et appartements de vacances. Le secteur du port facilite les déplacements à pied, Manastır borde la plage publique et la route de la marina est plus calme. À environ 10 km de l’aéroport de Milas-Bodrum, le bourg est aussi pratique avant un vol matinal.",
+    "facts": [
+      ["Types d’hébergement", "Petits hôtels, hôtels-boutiques, pensions et résidences"],
+      ["Secteurs principaux", "Port et jetée, rive de Manastır, Sıralık Caddesi"],
+      ["Aéroport", "Environ 10 km (15 min) de l’aéroport de Milas-Bodrum"],
+      ["Rive opposée", "Village de Kıyıkışlacık et Port Iasos Marina"],
+      ["Réservation", "Ce site ne vend pas de chambres ; contactez les établissements"]
+    ],
+    "sections": [
+      {
+        "h": "Dans quels quartiers loger à Güllük ?",
+        "p": [
+          "Les environs du port et de la jetée conviennent bien sans voiture : restaurants, jardin de thé municipal, bateau saisonnier vers Iasos et marché du jeudi restent accessibles à pied. On trouve dans ce périmètre ou sur le front de mer des adresses comme Güllük Yalı Boutique Otel, Hermias Butik Pansiyon, Güllük Uno Elegance Otel ou B&B Cabana Life.",
+          "Au nord, la rive de Manastır longe la plage publique ; le guide mentionne l’ouverture du Roseira Mar-Inn en 2024 sur ce littoral. Vers le sud-ouest, le long de Sıralık Caddesi et Çamlık Caddesi, se trouvent Urga Butik Otel, Roseira Beach Resort, Med-Inn Hotel ainsi que la maison d’hôtes d’Egesu Güllük Marina."
+        ]
+      },
+      {
+        "h": "Trouve-t-on de grands complexes hôteliers ?",
+        "p": [
+          "À l’inverse de la péninsule de Bodrum, Güllük garde une taille modeste tournée vers le tourisme domestique et les résidences estivales. Hormis quelques établissements comme Roseira Beach Resort ou Med-Inn Hotel avec sa propre zone de plage, les grands complexes tout compris sont rares.",
+          "Les voyageurs qui recherchent de vastes resorts sur de longues plages de sable préfèrent généralement descendre vers Boğaziçi, Güvercinlik ou les stations de la péninsule de Bodrum."
+        ]
+      },
+      {
+        "h": "Pratique pour l’aéroport ou face à Iasos",
+        "p": [
+          "Situé à environ 10 km de l’aéroport de Milas-Bodrum (environ 15 minutes en voiture), Güllük constitue une étape commode après une arrivée tardive ou avant un départ matinal, alors que le centre de Bodrum se trouve à environ 42 km.",
+          "Sur l’autre rive du golfe, le village de Kıyıkışlacık et Port Iasos Marina offrent un cadre plus retiré au pied d’Iasos, plus simple à pratiquer avec une voiture hors saison estivale."
+        ]
+      },
+      {
+        "h": "Réserver en direct et vérifier la saison",
+        "p": [
+          "Güllük.net ne commercialise aucune chambre. En juillet et août, la fréquentation estivale rend les réservations anticipées utiles.",
+          "En hiver, certains petits établissements côtiers ferment ou réduisent leur activité ; vérifiez directement avec chaque hébergeur ses dates d’ouverture, ses tarifs et les conditions de stationnement."
+        ]
+      }
+    ],
+    "faq": [
+      ["Y a-t-il de grands hôtels tout compris à Güllük ?", "Très peu. L’hébergement se compose surtout de petits hôtels, pensions et locations estivales."],
+      ["Où loger sans voiture ?", "Près du port et de la jetée, afin de rejoindre à pied restaurants, arrêts de bus MUTTAŞ et bateau saisonnier pour Iasos."],
+      ["Güllük est-il adapté pour une nuit près de l’aéroport ?", "Oui, à environ 10 km de l’aéroport de Milas-Bodrum, il est nettement plus proche que le centre de Bodrum."],
+      ["Peut-on réserver sur Güllük.net ?", "Non, le site est purement informatif et invite à contacter directement chaque établissement."]
+    ]
+  },
+  "es": {
+    "slug": "donde-alojarse-en-gulluk",
+    "title": "Dónde alojarse en Güllük: zonas y opciones",
+    "description": "Guía de alojamiento en Güllük: entorno del puerto, costa de Manastır, zona de la marina y Kıyıkışlacık. Hoteles pequeños, aeropuerto y trato directo.",
+    "answer": "En Güllük apenas hay grandes complejos todo incluido; predominan hoteles pequeños, alojamientos boutique, pensiones y apartamentos de verano. El entorno del puerto facilita moverse a pie, Manastır queda junto a la playa pública y la zona de la marina es más tranquila. Además, estar a unos 10 km del aeropuerto de Milas-Bodrum resulta muy práctico para vuelos tempranos.",
+    "facts": [
+      ["Tipo de oferta", "Hoteles pequeños, hoteles boutique, pensiones y apartamentos"],
+      ["Zonas clave", "Puerto y muelle, orilla de Manastır, Sıralık Caddesi"],
+      ["Aeropuerto", "A unos 10 km (15 min) del aeropuerto de Milas-Bodrum"],
+      ["Orilla opuesta", "Pueblo de Kıyıkışlacık y Port Iasos Marina"],
+      ["Reserva", "Este sitio no vende habitaciones; contacte directamente"]
+    ],
+    "sections": [
+      {
+        "h": "¿En qué zonas de Güllük conviene alojarse?",
+        "p": [
+          "Los alrededores del puerto y del muelle son la opción más cómoda si se viaja sin coche, ya que los restaurantes, el jardín de té municipal, el barco estacional a Iasos y el mercado del jueves quedan a pocos minutos a pie. En esta zona céntrica o frente al agua se encuentran opciones como Güllük Yalı Boutique Otel, Hermias Butik Pansiyon, Güllük Uno Elegance Otel y B&B Cabana Life.",
+          "Hacia el norte, la costa de Manastır bordea la playa pública; según las guías locales, en 2024 abrió aquí Roseira Mar-Inn. Al suroeste, en Sıralık Caddesi y Çamlık Caddesi, se sitúan Urga Butik Otel, Roseira Beach Resort, Med-Inn Hotel y el alojamiento de Egesu Güllük Marina."
+        ]
+      },
+      {
+        "h": "¿Hay grandes resorts en Güllük?",
+        "p": [
+          "Frente al modelo de la península de Bodrum, Güllük conserva una escala reducida orientada al turismo nacional y las viviendas de veraneo. Salvo establecimientos como Roseira Beach Resort o Med-Inn Hotel con su propia zona de playa, es raro encontrar grandes complejos.",
+          "Quienes buscan grandes resorts o extensas playas de arena suelen dirigirse hacia Boğaziçi y Güvercinlik o continuar hacia los centros turísticos de la península de Bodrum."
+        ]
+      },
+      {
+        "h": "Cercanía al aeropuerto y la otra orilla",
+        "p": [
+          "Al situarse a unos 10 km del aeropuerto de Milas-Bodrum, Güllük funciona bien para pasar la primera noche tras un aterrizaje tardío o la última antes de un vuelo matinal, mientras que el centro de Bodrum queda a unos 42 km.",
+          "Al otro lado del golfo, Kıyıkışlacık y Port Iasos Marina ofrecen un entorno más apartado junto a las ruinas de Iasos, aunque fuera de la temporada de barco resulta más cómodo contar con coche."
+        ]
+      },
+      {
+        "h": "Contacto directo y temporada",
+        "p": [
+          "Güllük.net no gestiona reservas ni vende estancias. Durante julio y agosto aumenta mucho la ocupación por el regreso de veraneantes, por lo que conviene consultar disponibilidad con antelación.",
+          "En invierno algunos alojamientos pequeños junto al mar reducen plazas o cierran; confirme siempre fechas de apertura, tarifas y aparcamiento directamente con el establecimiento."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿Existen grandes hoteles todo incluido en Güllük?", "Muy pocos. Predominan hoteles pequeños, alojamientos boutique, pensiones y apartamentos turísticos."],
+      ["¿Cuál es la mejor zona sin coche?", "El entorno del puerto y del muelle, cerca a pie de los autobuses MUTTAŞ, restaurantes, tiendas y el barco estacional a Iasos."],
+      ["¿Sirve Güllük para dormir cerca del aeropuerto?", "Sí. Está a unos 10 km (unos 15 minutos por carretera) del aeropuerto de Milas-Bodrum, mucho más cerca que el centro de Bodrum."],
+      ["¿Se puede reservar habitación en Güllük.net?", "No. La guía solo ofrece información y recomienda contactar directamente con cada alojamiento."]
+    ]
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "id": "iasos",
+  "category": "places",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": ["public-transport-ferry", "hermias-legend", "history", "beaches-swimming"],
+  "places": ["iasos", "kiyikislacik", "zeytinlikuyu-plaji", "belediye-cay-bahcesi", "port-iasos-marina"],
+  "sources": [
+    ["Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)", "https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK"],
+    ["Iasos (Wikipedia)", "https://en.wikipedia.org/wiki/Iasos"],
+    ["0-4 Güllük–Kıyıkışlacık (MUTTAŞ)", "https://ulasim.muttas.com.tr/hat/0-4-gulluk-kiyikislacik-434"],
+    ["Güllük Gezilecek Yerler (BodrumGuru)", "https://bodrumguru.com/gulluk-rehberi/"]
+  ],
+  "tr": {
+    "slug": "iasos-antik-kenti",
+    "title": "Güllük'ten Iasos antik kentine gezi rehberi",
+    "description": "Güllük'ten Iasos'a (Kıyıkışlacık) tekneyle ya da karayoluyla gidiş, Bakanlığa göre ziyaret saatleri, görülecekler ve yakındaki Zeytinlikuyu plajı.",
+    "answer": "Iasos (Kıyıkışlacık), Güllük'ün karşı kıyısındaki antik kenttir. Sezonda MUTTAŞ 0-4 teknesiyle yaklaşık 30 dakikada, karayoluyla körfezi dolaşarak yaklaşık 35 km'de ulaşılır. Bakanlığın sitesine göre örenyeri her gün 08.30–17.00 arası açıktır; gitmeden doğrulayın.",
+    "facts": [
+      ["Yer", "Kıyıkışlacık, Milas"],
+      ["Tekneyle", "MUTTAŞ 0-4 ile yaklaşık 30 dk, yaz sezonunda"],
+      ["Karayoluyla", "Güllük'ten yaklaşık 35 km"],
+      ["Saatler", "Her gün 08.30–17.00, gişe 16.30'da kapanır (Bakanlığa göre)"],
+      ["Kazı", "İtalyan Arkeoloji Heyeti, 1960'tan beri"]
+    ],
+    "sections": [
+      {
+        "h": "Güllük'ten Iasos'a nasıl gidilir?",
+        "p": [
+          "En kolay yol yaz sezonunda deniz otobüsüdür. MUTTAŞ 0-4 teknesi, belediye çay bahçesinin yanındaki iskeleden Kıyıkışlacık Balıkçı Barınağı'na gider ve yolculuk yaklaşık 30 dakika sürer. Kış döneminde bu hat çalışmadığı için sefer gün ve saatlerini MUTTAŞ üzerinden yola çıkmadan kontrol edin.",
+          "Karayoluyla körfezi dolaşmanız gerekir; Güllük'ten yaklaşık 35 km tutar. Iasos, Milas merkezine yaklaşık 28 km uzaklıktadır (Wikipedia 31 km der). Antik kent Kıyıkışlacık köyüyle iç içedir; yakınındaki Gökliman Koyu'nda ise Port Iasos Marina bulunur."
+        ]
+      },
+      {
+        "h": "Iasos ne zaman ve hangi saatlerde açık?",
+        "p": [
+          "T.C. Kültür ve Turizm Bakanlığı'nın sitesine göre örenyeri her gün 08.30–17.00 arası açıktır ve bilet gişesi 16.30'da kapanır. Saatler ve giriş koşulları değişebileceği için gitmeden Bakanlığın sayfasını kontrol etmek gerekir."
+        ]
+      },
+      {
+        "h": "Iasos'un tarihi nedir?",
+        "p": [
+          "Iasos, üç yanı denizle çevrili, eskiden ada olan bir yarımada üzerindeki Karya-Grek kentidir. Yerleşim İÖ 3. bin yılın sonlarına uzanır ve Erken Tunç Çağı'ndan itibaren kesintisiz sürmüştür. Antik gelenek kenti Argos'tan gelen yerleşimcilere bağlar ve zenginliğini balıkçılığa borçlu sayar.",
+          "Kent Attika-Delos Deniz Birliği üyesiydi, İÖ 4. yüzyılda Hekatomnos satraplığına dahil oldu ve Büyük İskender tarafından alındı. Wikipedia'ya göre 15.–16. yüzyıl dolaylarında terk edildi. Kazılar 1960'tan beri İtalyan Arkeoloji Heyeti tarafından sürdürülüyor; Doro Levi 1960–72, Fede Berti 1984–2011 arasında çalıştı."
+        ]
+      },
+      {
+        "h": "Iasos'ta neler görülür?",
+        "p": [
+          "Bakanlığın listesine göre büyük sur duvarları, su kemerleri, kemerli bir kapıdan girilen ve sütunlu galerilerle çevrili Roma agorası, agoranın güneybatısındaki bouleuterion, tiyatro, Artemis Astias kutsal alanı ve Roma villaları öne çıkar. Strabon'un aktardığına göre tiyatroda resital veren bir müzisyen, balık pazarının çanı çalınca sağır yaşlı bir adam dışında herkesin kalkıp gittiğini görmüştür.",
+          "Sur dışındaki yapılardan 2. yüzyıla tarihlenen tapınak biçimli Roma anıt mezarı 'Balık Pazarı Açık Hava Müzesi' (1995'ten beri açık hava müzesi, içinde MÖ 196/195 tarihli Laodike steli) Bakanlık kayıtlarında ziyarete kapalı görünebildiğinden durumunu önceden kontrol edin. Kıyıkışlacık yolu kenarındaki iki katlı kubbeli Roma mezarı Baldaken Anıt Mezarı ('Saat Kulesi') ise kentin yaklaşık 1 km dışındadır."
+        ]
+      },
+      {
+        "h": "Yakında yüzmek için nereye gidilir?",
+        "p": [
+          "Kıyıkışlacık yakınında Zeytinlikuyu plajı bulunur. Tekne ve plaj sezonu mayıstan ekime sürer. Ziyareti Güllük'te Hermias ve yunus efsanesiyle birleştirmek de mümkündür; Iasos sikkelerinde yunuslu bir çocuk vardır."
+        ]
+      }
+    ],
+    "faq": [
+      ["Iasos Güllük'e ne kadar uzak?", "Karşı kıyıdadır. Sezonda tekneyle yaklaşık 30 dakika, körfezi dolaşan karayoluyla yaklaşık 35 km."],
+      ["Iasos kaçta açılıp kapanıyor?", "Bakanlığın sitesine göre her gün 08.30–17.00 arası açık, bilet gişesi 16.30'da kapanıyor. Balık Pazarı Açık Hava Müzesi dahil güncel erişimi gitmeden doğrulayın."],
+      ["Baldaken (Saat Kulesi) ve Balık Pazarı nerede?", "İkisi de antik kent surlarının dışındadır; Baldaken anıt mezarı Kıyıkışlacık yolunun yaklaşık 1 km dışında durur."],
+      ["Strabon'un balık pazarı anekdotu nedir?", "Tiyatroda çalan bir müzisyenin dinleyicileri, balık pazarının çanı çalınca salonu terk etmiş; yalnızca sağır yaşlı bir adam kalmış. Anekdot Iasoslular'ın balık sevgisini gösterir."]
+    ]
+  },
+  "en": {
+    "slug": "iasos-ancient-city",
+    "title": "Visiting Iasos ancient city from Güllük",
+    "description": "How to reach Iasos (Kıyıkışlacık) from Güllük by boat or road, opening hours per the Ministry, ruins, Baldaken tomb and Zeytinlikuyu beach.",
+    "answer": "Iasos (Kıyıkışlacık) is the ancient city across the gulf from Güllük. In season the MUTTAŞ 0-4 boat takes about 30 minutes; by road round the gulf it is about 35 km. According to the Ministry of Culture the site is open daily 08:30–17:00; verify before going.",
+    "facts": [
+      ["Location", "Kıyıkışlacık, Milas"],
+      ["By boat", "About 30 min on seasonal MUTTAŞ 0-4"],
+      ["By road", "About 35 km from Güllük"],
+      ["Hours", "Daily 08:30–17:00, ticket office closes 16:30 (per Ministry)"],
+      ["Excavation", "Italian Archaeological Mission, since 1960"]
+    ],
+    "sections": [
+      {
+        "h": "How do you get from Güllük to Iasos?",
+        "p": [
+          "The easiest way is the summer boat. MUTTAŞ Sea Bus 0-4 leaves from the pier next to the municipal tea garden for Kıyıkışlacık fishing harbour, taking about 30 minutes. Because it pauses in winter, check running days and times on MUTTAŞ before setting out.",
+          "By road you drive round the gulf, about 35 km from Güllük. Iasos is about 28 km from central Milas according to the Ministry (Wikipedia says about 31 km). The ruins sit beside Kıyıkışlacık village, with Port Iasos Marina nearby in Gökliman Cove."
+        ]
+      },
+      {
+        "h": "When is Iasos open?",
+        "p": [
+          "According to the Turkish Ministry of Culture and Tourism the site is open daily from 08:30 to 17:00, and the ticket office closes at 16:30. Hours and access can change; check the Ministry page before visiting."
+        ]
+      },
+      {
+        "h": "What is the history of Iasos?",
+        "p": [
+          "Iasos is a Carian-Greek city on a peninsula that was formerly an island, surrounded by sea on three sides. Settlement dates to the late 3rd millennium BC and continued from the Early Bronze Age onward. Ancient tradition says it was colonised from Argos and that its wealth came from fishing.",
+          "The city belonged to the Delian League, came under the Hecatomnid satrapy in the 4th century BC and was conquered by Alexander the Great. According to Wikipedia it was abandoned around the 15th–16th century. An Italian Archaeological Mission has excavated since 1960, led by Doro Levi in 1960–72 and Fede Berti in 1984–2011."
+        ]
+      },
+      {
+        "h": "What is there to see at Iasos?",
+        "p": [
+          "Inside the peninsula stand large city walls, aqueducts, a Roman agora entered through an arched gate and framed by colonnades, the bouleuterion south-west of the agora, the theatre, the sanctuary of Artemis Astias and Roman villas. Strabo relates that when the fish-market bell rang during a recital in the theatre, everyone walked out except one deaf old man.",
+          "Outside the walls sit two notable monuments: the 2nd-century AD temple-shaped Roman mausoleum known as the Fish Market Open Air Museum (established in 1995 and home to the 196/195 BC Laodice stele — check muze.gov.tr first as it has been listed closed to visitors), and the two-storey domed Roman Baldaken Tomb ('Clock Tower') beside the Kıyıkışlacık road about 1 km from the city."
+        ]
+      },
+      {
+        "h": "Where can you swim nearby?",
+        "p": [
+          "Zeytinlikuyu beach lies near Kıyıkışlacık. The boat and beach season runs from May to October. You can also pair the visit with the Hermias and dolphin legend in Güllük, since Iasos coins show a boy with a dolphin."
+        ]
+      }
+    ],
+    "faq": [
+      ["How far is Iasos from Güllük?", "It is across the gulf: about 30 minutes by boat in season, or about 35 km by road round the gulf."],
+      ["What are the opening hours of Iasos?", "The Ministry of Culture lists daily 08:30–17:00, with the ticket office closing at 16:30. Verify access — including for the Fish Market Open Air Museum — before you go."],
+      ["Where are the Baldaken tomb and Fish Market monument?", "Both sit outside the main city walls; the two-storey Baldaken tomb stands about 1 km out along the Kıyıkışlacık road."],
+      ["What is Strabo's fish-market anecdote?", "A musician performing in the theatre saw the audience leave when the fish-market bell rang, except one deaf old man. It illustrates the Iasians' love of fish."]
+    ]
+  },
+  "de": {
+    "slug": "iasos-antike-stadt",
+    "title": "Iasos besuchen: Antike Stadt gegenüber von Güllük",
+    "description": "Von Güllük per Boot oder Straße nach Iasos (Kıyıkışlacık): Zeiten laut Ministerium, Agora, Baldaken-Grab, Fischmarkt-Museum und Strand Zeytinlikuyu.",
+    "answer": "Iasos (Kıyıkışlacık) ist die antike Stadt am gegenüberliegenden Ufer von Güllük. In der Saison dauert die Überfahrt mit dem MUTTAŞ-Boot 0-4 etwa 30 Minuten; auf der Straße um die Bucht sind es rund 35 km. Laut Kulturministerium ist täglich von 08:30 bis 17:00 Uhr geöffnet – vorab prüfen.",
+    "facts": [
+      ["Lage", "Kıyıkışlacık, Milas"],
+      ["Per Boot", "Etwa 30 Min. mit dem Saisonboot MUTTAŞ 0-4"],
+      ["Per Straße", "Etwa 35 km ab Güllük"],
+      ["Zeiten", "Täglich 08:30–17:00, Kasse schließt 16:30 (laut Ministerium)"],
+      ["Grabungen", "Italienische Archäologische Mission, seit 1960"]
+    ],
+    "sections": [
+      {
+        "h": "Wie kommt man von Güllük nach Iasos?",
+        "p": [
+          "Am einfachsten geht es im Sommer per Boot. Das MUTTAŞ-Boot 0-4 legt am Anleger neben dem städtischen Teegarten nach Kıyıkışlacık ab; die Überfahrt dauert etwa 30 Minuten. Im Winter ruht der Betrieb, prüfen Sie Abfahrten daher vorab bei MUTTAŞ.",
+          "Auf dem Landweg fährt man rund 35 km um die Bucht herum. Von Milas sind es laut Ministerium rund 28 km (Wikipedia nennt etwa 31 km). Die Ruinen liegen direkt beim Fischerdorf Kıyıkışlacık, unweit der Port Iasos Marina in der Bucht Gökliman."
+        ]
+      },
+      {
+        "h": "Wann ist Iasos geöffnet?",
+        "p": [
+          "Nach Angaben des türkischen Kultur- und Tourismusministeriums ist die Stätte täglich von 08:30 bis 17:00 Uhr geöffnet, die Kasse schließt um 16:30 Uhr. Zeiten und Zugänglichkeit können sich ändern; prüfen Sie vor dem Besuch die offizielle Seite."
+        ]
+      },
+      {
+        "h": "Was ist die Geschichte von Iasos?",
+        "p": [
+          "Iasos ist eine karisch-griechische Stadt auf einer Halbinsel, die früher eine Insel war und auf drei Seiten vom Meer umgeben ist. Die Besiedlung reicht bis ins späte 3. Jahrtausend v. Chr. zurück. Nach antiker Überlieferung wurde die Stadt von Argos aus besiedelt, ihr Reichtum stammte aus der Fischerei.",
+          "Iasos gehörte zum Attisch-Delischen Seebund, kam im 4. Jahrhundert v. Chr. unter die Satrapie der Hekatomniden und wurde von Alexander dem Großen erobert. Laut Wikipedia wurde die Stadt um das 15./16. Jahrhundert verlassen. Seit 1960 gräbt eine Italienische Archäologische Mission (Doro Levi 1960–72, Fede Berti 1984–2011)."
+        ]
+      },
+      {
+        "h": "Was gibt es in Iasos zu sehen?",
+        "p": [
+          "Auf der Halbinsel stehen große Stadtmauern, Aquädukte, eine römische Agora mit Bogentor und Säulenhallen, das Bouleuterion südwestlich der Agora, das Theater, das Heiligtum der Artemis Astias und römische Villen. Strabon berichtet, dass bei einem Theaterkonzert alle Zuhörer bis auf einen tauben Alten gingen, sobald die Glocke des Fischmarkts läutete.",
+          "Außerhalb der Mauern liegen das tempelförmige römische Grabmal aus dem 2. Jh. n. Chr. („Fischmarkt-Freilichtmuseum“ mit der Laodike-Stele von 196/195 v. Chr. – auf muze.gov.tr teils als geschlossen gelistet, daher vorher prüfen) sowie rund 1 km stadtauswärts an der Straße nach Kıyıkışlacık das zweistöckige Baldaken-Grabmal („Uhrturm“)."
+        ]
+      },
+      {
+        "h": "Wo kann man in der Nähe baden?",
+        "p": [
+          "In der Nähe von Kıyıkışlacık liegt der Strand von Zeytinlikuyu. Boots- und Badesaison dauern von Mai bis Oktober. Den Besuch können Sie mit der Legende von Hermias und dem Delfin in Güllük verbinden, denn Münzen von Iasos zeigen einen Knaben mit Delfin."
+        ]
+      }
+    ],
+    "faq": [
+      ["Wie weit ist Iasos von Güllük entfernt?", "Es liegt auf der anderen Seite der Bucht: etwa 30 Minuten per Boot in der Saison oder etwa 35 km auf der Straße um die Bucht."],
+      ["Wie sind die Öffnungszeiten von Iasos?", "Das Kulturministerium nennt täglich 08:30–17:00 Uhr (Kasse bis 16:30 Uhr). Prüfen Sie den aktuellen Zugang – auch zum Fischmarkt-Museum – vorab."],
+      ["Wo stehen das Baldaken-Grabmal und der „Fischmarkt“?", "Beide befinden sich außerhalb der Hauptstadtmauern; das zweistöckige Baldaken-Grab steht etwa 1 km außerhalb an der Straße nach Kıyıkışlacık."],
+      ["Was ist Strabons Fischmarkt-Anekdote?", "Ein Musiker im Theater sah, wie das Publikum beim Läuten der Fischmarktglocke ging – bis auf einen tauben alten Mann. Sie zeigt die Fischliebe der Iasier."]
+    ]
+  },
+  "fr": {
+    "slug": "iasos-cite-antique",
+    "title": "Visiter Iasos, la cité antique en face de Güllük",
+    "description": "Rejoindre Iasos (Kıyıkışlacık) depuis Güllük en bateau ou route : horaires selon le ministère, agora, tombeau du baldaquin et plage de Zeytinlikuyu.",
+    "answer": "Iasos (Kıyıkışlacık) est la cité antique située en face de Güllük, de l'autre côté du golfe. En saison, le bateau MUTTAŞ 0-4 met environ 30 minutes ; par la route autour du golfe, il faut compter environ 35 km. Selon le ministère de la Culture, le site est ouvert tous les jours de 8 h 30 à 17 h : à vérifier avant de partir.",
+    "facts": [
+      ["Lieu", "Kıyıkışlacık, Milas"],
+      ["En bateau", "Environ 30 min avec le bateau saisonnier MUTTAŞ 0-4"],
+      ["Par la route", "Environ 35 km depuis Güllük"],
+      ["Horaires", "Tous les jours 8 h 30–17 h, caisse 16 h 30 (selon le ministère)"],
+      ["Fouilles", "Mission archéologique italienne, depuis 1960"]
+    ],
+    "sections": [
+      {
+        "h": "Comment aller de Güllük à Iasos ?",
+        "p": [
+          "Le plus simple est la navette maritime estivale. Le bateau MUTTAŞ 0-4 part de la jetée voisine du jardin de thé municipal pour le port de pêche de Kıyıkışlacık, en environ 30 minutes. Le service étant suspendu en hiver, vérifiez les jours de circulation sur MUTTAŞ avant de partir.",
+          "Par la route, il faut contourner le golfe sur environ 35 km depuis Güllük (environ 28 km depuis le centre de Milas selon le ministère, 31 km selon Wikipédia). Les ruines jouxtent le village de Kıyıkışlacık, près de Port Iasos Marina dans l'anse de Gökliman."
+        ]
+      },
+      {
+        "h": "Quand Iasos est-il ouvert ?",
+        "p": [
+          "D'après le ministère turc de la Culture et du Tourisme, le site est ouvert tous les jours de 8 h 30 à 17 h, et la caisse ferme à 16 h 30. Horaires et modalités pouvant évoluer, consultez la page officielle du ministère avant la visite."
+        ]
+      },
+      {
+        "h": "Quelle est l'histoire d'Iasos ?",
+        "p": [
+          "Iasos est une cité carienne et grecque bâtie sur une presqu'île, autrefois une île, entourée par la mer sur trois côtés. L'occupation remonte à la fin du IIIe millénaire av. J.-C. et se poursuit depuis l'âge du bronze ancien. La tradition antique en fait une colonie d'Argos dont la richesse venait de la pêche.",
+          "Membre de la Ligue de Délos, elle passa au IVe siècle av. J.-C. sous les Hécatomnides avant d'être conquise par Alexandre le Grand. Selon Wikipédia, le site fut abandonné vers les XVe–XVIe siècles. Une mission archéologique italienne y fouille depuis 1960 (Doro Levi 1960–1972, Fede Berti 1984–2011)."
+        ]
+      },
+      {
+        "h": "Que voir à Iasos ?",
+        "p": [
+          "Sur la presqu'île s'élèvent de grands remparts, des aqueducs, une agora romaine à porte voûtée entourée de portiques, le bouleutérion au sud-ouest de l'agora, le théâtre, le sanctuaire d'Artémis Astias et des villas romaines. Strabon rapporte que lors d'un récital au théâtre, tout le public partit au tintement de la cloche du marché aux poissons, sauf un vieillard sourd.",
+          "Hors les murs se dressent le mausolée romain en forme de temple du IIe siècle dit musée en plein air du Marché aux poissons (créé en 1995, avec la stèle de Laodice de 196/195 av. J.-C. — à vérifier sur muze.gov.tr car parfois signalé fermé) ainsi que le tombeau romain à coupole dit du baldaquin (« tour de l'horloge ») à environ 1 km sur la route de Kıyıkışlacık."
+        ]
+      },
+      {
+        "h": "Où se baigner à proximité ?",
+        "p": [
+          "La plage de Zeytinlikuyu se trouve près de Kıyıkışlacık. La saison des bateaux et des plages va de mai à octobre. Vous pouvez aussi associer la visite à la légende d'Hermias et du dauphin à Güllük : les monnaies d'Iasos montrent un garçon avec un dauphin."
+        ]
+      }
+    ],
+    "faq": [
+      ["À quelle distance d'Iasos se trouve Güllük ?", "Iasos est de l'autre côté du golfe : environ 30 minutes en bateau en saison, ou environ 35 km par la route autour du golfe."],
+      ["Quels sont les horaires d'Iasos ?", "Le ministère de la Culture indique tous les jours de 8 h 30 à 17 h, la caisse fermant à 16 h 30. Vérifiez aussi l'ouverture du musée du Marché aux poissons avant de partir."],
+      ["Où se trouvent le tombeau du baldaquin et le Marché aux poissons ?", "Tous deux hors de l'enceinte : le tombeau à deux niveaux borde la route de Kıyıkışlacık à environ 1 km du site."],
+      ["Quelle est l'anecdote de Strabon sur le marché aux poissons ?", "Un musicien jouant au théâtre a vu son public partir quand la cloche du marché aux poissons a sonné, sauf un vieil homme sourd. Elle illustre l'amour des habitants pour le poisson."]
+    ]
+  },
+  "es": {
+    "slug": "iasos-ciudad-antigua",
+    "title": "Visitar Iasos, la ciudad antigua frente a Güllük",
+    "description": "Ir a Iasos (Kıyıkışlacık) desde Güllük en barco o carretera: horario ministerial, ágora, sepulcro de baldaquino y playa de Zeytinlikuyu.",
+    "answer": "Iasos (Kıyıkışlacık) es la ciudad antigua situada frente a Güllük, al otro lado del golfo. En temporada, el barco MUTTAŞ 0-4 tarda unos 30 minutos; por carretera rodeando el golfo son unos 35 km. Según el Ministerio de Cultura abre a diario de 08:30 a 17:00; conviene verificarlo antes de ir.",
+    "facts": [
+      ["Ubicación", "Kıyıkışlacık, Milas"],
+      ["En barco", "Unos 30 min en el servicio estacional MUTTAŞ 0-4"],
+      ["Por carretera", "Unos 35 km desde Güllük"],
+      ["Horario", "A diario 08:30–17:00, taquilla hasta las 16:30 (Ministerio)"],
+      ["Excavaciones", "Misión Arqueológica Italiana, desde 1960"]
+    ],
+    "sections": [
+      {
+        "h": "¿Cómo se va de Güllük a Iasos?",
+        "p": [
+          "Lo más cómodo es el barco estival. La línea MUTTAŞ 0-4 zarpa del muelle junto al jardín de té municipal hacia el puerto pesquero de Kıyıkışlacık en unos 30 minutos. Como se suspende en invierno, compruebe días y salidas en MUTTAŞ antes de ir.",
+          "Por carretera hay que rodear el golfo, unos 35 km desde Güllük (unos 28 km desde Milas según el Ministerio y 31 km según Wikipedia). Las ruinas lindan con la aldea de Kıyıkışlacık, junto a Port Iasos Marina en la cala de Gökliman."
+        ]
+      },
+      {
+        "h": "¿Cuándo está abierto Iasos?",
+        "p": [
+          "Según el Ministerio turco de Cultura y Turismo, el yacimiento abre todos los días de 08:30 a 17:00 y la taquilla cierra a las 16:30. Horarios y condiciones pueden cambiar; consulte la ficha oficial antes de desplazarse."
+        ]
+      },
+      {
+        "h": "¿Cuál es la historia de Iasos?",
+        "p": [
+          "Iasos es una ciudad caria y griega situada en una península, antes isla, rodeada por el mar por tres lados. El asentamiento se remonta a finales del tercer milenio a. C. y la tradición antigua la hace colonia de Argos enriquecida con la pesca.",
+          "Perteneció a la Liga de Delos, pasó en el siglo IV a. C. a los hecatómnidas y fue tomada por Alejandro Magno. Según Wikipedia quedó abandonada hacia los siglos XV–XVI. Una misión italiana excava desde 1960 (Doro Levi 1960–1972; Fede Berti 1984–2011)."
+        ]
+      },
+      {
+        "h": "¿Qué se puede ver en Iasos?",
+        "p": [
+          "Dentro de la península destacan murallas, acueductos, el ágora romana con puerta de arco y pórticos, el buleuterio al suroeste del ágora, el teatro, el santuario de Artemisa Astias y villas romanas. Estrabón relata que en un recital en el teatro todo el público se marchó al sonar la campana del mercado de pescado, menos un anciano sordo.",
+          "Extramuros quedan el mausoleo romano en forma de templo del siglo II llamado Museo al Aire Libre del Mercado de Pescado (con la estela de Laódice de 196/195 a. C.; compruebe muze.gov.tr antes porque ha figurado cerrado al público) y el sepulcro romano abovedado de dos plantas o baldaquino («Torre del Reloj») a unos 1 km por la carretera de Kıyıkışlacık."
+        ]
+      },
+      {
+        "h": "¿Dónde bañarse cerca?",
+        "p": [
+          "La playa de Zeytinlikuyu está cerca de Kıyıkışlacık. La temporada de barcos y playas va de mayo a octubre. También puede combinar la visita con la leyenda de Hermias y el delfín en Güllük, ya que las monedas de Iasos muestran a un niño con un delfín."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿A qué distancia está Iasos de Güllük?", "Está al otro lado del golfo: unos 30 minutos en barco en temporada, o unos 35 km por carretera rodeando el golfo."],
+      ["¿Cuál es el horario de Iasos?", "El Ministerio de Cultura indica a diario de 08:30 a 17:00, con cierre de taquilla a las 16:30. Compruebe también el acceso al Mercado de Pescado antes de ir."],
+      ["¿Dónde quedan el sepulcro de baldaquino y el Mercado de Pescado?", "Ambos fuera del recinto amurallado; el sepulcro de dos pisos se sitúa a unos 1 km por la carretera de Kıyıkışlacık."],
+      ["¿Qué cuenta la anécdota de Estrabón sobre el mercado de pescado?", "Un músico que tocaba en el teatro vio marcharse al público cuando sonó la campana del mercado de pescado, salvo a un anciano sordo. Muestra el amor de los iasios por el pescado."]
+    ]
+  }
+}

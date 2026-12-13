@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://gulluk.net/sitemap.xml
+# llms.txt: https://gulluk.net/llms.txt

@@ -1,0 +1,289 @@
+{
+  "id": "milas-day-trips",
+  "category": "planning",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": ["lake-bafa-herakleia-becin", "gokceler-canyon-incirliin", "thursday-market-olive-oil", "iasos"],
+  "places": ["iasos", "gokceler-kanyonu-incirliin"],
+  "sources": [
+    ["Milas (Wikipedia)", "https://en.wikipedia.org/wiki/Milas"],
+    ["Medieval City of Beçin (UNESCO Tentative List)", "https://whc.unesco.org/en/tentativelists/5730/"],
+    ["Gökçeler Kanyonu ve İncirliin Mağarası (Milas Kaymakamlığı)", "https://www.milas.gov.tr/incirliin-magarasi"],
+    ["Labraunda (Wikipedia)", "https://en.wikipedia.org/wiki/Labraunda"]
+  ],
+  "tr": {
+    "slug": "milas-gunubirlik-geziler",
+    "title": "Güllük’ten Milas’a günübirlik geziler",
+    "description": "Güllük’ten Milas, Beçin Kalesi, Euromos, Labraunda, Gökçeler Kanyonu, Herakleia ve Iasos’a günübirlik geziler: mesafeler ve rota önerisi.",
+    "answer": "Güllük, Milas ilçesinin bir mahallesi olduğu için Milas kent merkezi, UNESCO Geçici Listesi’ndeki Beçin ve Hekatomnos alanları, Euromos, Labraunda ve Gökçeler Kanyonu günübirlik mesafededir. Milas merkez Güllük’e yaklaşık 24 km uzaktadır. Milas, Beçin ve Euromos tek günde kolayca birleştirilir.",
+    "facts": [
+      ["Güllük – Milas merkez", "yaklaşık 24 km"],
+      ["Milas – Beçin Kalesi", "yaklaşık 5 km (UNESCO Geçici Listesi)"],
+      ["Milas – Euromos", "yaklaşık 12 km, kuzeybatı"],
+      ["Milas – Labraunda", "yaklaşık 14 km, dağlık kesim"],
+      ["Gökçeler Kanyonu", "havalimanına ~10 km · İncirliin Mağarası"],
+      ["Güllük – Iasos", "karayoluyla ~35 km · sezonda tekneyle ~30 dk"]
+    ],
+    "sections": [
+      {
+        "h": "Milas kent merkezinde ne görülür?",
+        "p": [
+          "Milas, antik adıyla Mylasa, Karya’nın ilk başkentiydi ve Menteşe Beyliği’nin de ilk başkenti oldu. Güllük’ten yaklaşık 24 km uzaktaki kentte Roma dönemine ait Baltalıkapı’nın kilit taşında labrys (çift başlı balta) kabartması, 2. yüzyıldan kalma Gümüşkesen anıt mezarı ve UNESCO Geçici Listesi’ndeki Hekatomnos Anıt Mezarı (Uzunyuva) yer alır.",
+          "Camilerden Orhan Bey Camii 1330, Ulu Cami ise 1378 tarihlidir; Firuz Bey Camii de görülmeye değer. Milas’ın yün halıları ise çevredeki yaklaşık on iki köyde dokunuyor."
+        ]
+      },
+      {
+        "h": "Beçin Kalesi ve Euromos nasıl gezilir?",
+        "p": [
+          "Milas’a yaklaşık 5 km uzaklıktaki Beçin Ortaçağ Kenti ve Kalesi, Menteşe Beyliği’nin başkentiydi ve 2012’de UNESCO Dünya Mirası Geçici Listesi’ne alınmıştır; kent merkeziyle aynı yarım günde birleştirilebilir.",
+          "Euromos, Milas’ın yaklaşık 12 km kuzeybatısındadır. Hadrianus dönemine ait Zeus Lepsinos Tapınağı’nın 16 sütunu ayakta; Türkiye’nin en iyi korunmuş klasik tapınaklarından biri olarak anılıyor. Çevrede Karya kaya mezarları da vardır."
+        ]
+      },
+      {
+        "h": "Labraunda, Gökçeler Kanyonu ve Çomakdağ",
+        "p": [
+          "Labraunda, Milas’ın yaklaşık 14 km dışında, Ortaköy’ün 5 km batısında dağlık alandaki Zeus Labraundos kutsal alanıdır; Hekatomnos hanedanı terasları ve İsveç kazılarıyla tanınır. Dağlık kesimde kalan Çomakdağ Kızılağaç köyü (Milas’a ~35 km) ise taş evleri ve geleneksel ipek giysileriyle bilinir.",
+          "Daha yakın bir doğa rotası olarak Gökçeler Kanyonu ve içindeki İncirliin Mağarası (havalimanına ~10 km, ziyarete açık 155 metrelik yürüyüş parkuru) Uyku Vadisi yürüyüşüyle yarım günde gezilebilir."
+        ]
+      },
+      {
+        "h": "Herakleia (Bafa Gölü) ve Iasos nasıl ayrılır?",
+        "p": [
+          "Latmos’taki Herakleia (Kapıkırı) ve Bafa Gölü, Milas ile Söke arasında yer alır ve Güllük’ten daha uzak olduğundan ayrı bir günde gezilmek için uygundur. Iasos ise karşı kıyıda karayoluyla ~35 km, sezonda tekneyle ~30 dakikadır (Bakanlık sitesine göre 08.30–17.00 açık, kontrol edin)."
+        ]
+      },
+      {
+        "h": "Önerilen rota eşleştirmesi nedir?",
+        "p": [
+          "Bir gün: Milas merkez (Hekatomnos, Gümüşkesen, Baltalıkapı), Beçin ve Euromos. İkinci gün: Labraunda veya Gökçeler Kanyonu ve İncirliin Mağarası. Üçüncü gün: tekne veya araçla Iasos ya da Bafa Gölü ve Kapıkırı. Ziyaret saatlerini ve yol koşullarını gitmeden kontrol edin."
+        ]
+      }
+    ],
+    "faq": [
+      ["Güllük’ten Milas’a kaç km ve nasıl gidilir?", "Milas kent merkezi Güllük’e yaklaşık 24 km uzaktadır; MUTTAŞ 4-19 otobüsü ve dolmuşlar çalışır."],
+      ["Milas’ta UNESCO Geçici Listesi’ndeki yerler hangileri?", "Hisarbaşı’ndaki Hekatomnos Anıt Mezarı ve Kutsal Alanı ile 5 km güneydeki Beçin Ortaçağ Kenti 2012’den beri geçici listededir."],
+      ["Gökçeler Kanyonu ve İncirliin Mağarası yakın mı?", "Evet, Gökçeler köyü Milas-Bodrum Havalimanı’na yaklaşık 10 km mesafededir ve mağarada 155 metrelik gezilebilir parkur vardır."],
+      ["Giriş ücretleri ve saatleri nedir?", "Bu rehberde ücret verilmiyor. Her alanın ziyaret saatlerini ve giriş koşullarını gitmeden önce kontrol edin."]
+    ]
+  },
+  "en": {
+    "slug": "milas-day-trips-from-gulluk",
+    "title": "Day trips from Güllük around Milas",
+    "description": "Day trips from Güllük into Milas district: Milas town, Beçin, Euromos, Labraunda, Gökçeler Canyon, Lake Bafa and Iasos, with distances.",
+    "answer": "Güllük is a neighbourhood of Milas district, so Milas town, the UNESCO Tentative sites of Beçin and Hecatomnus, Euromos, Labraunda and Gökçeler Canyon are all within day-trip reach. Milas centre is about 24 km away. Milas town, Beçin Castle and Euromos combine smoothly in one day.",
+    "facts": [
+      ["Güllük to Milas centre", "about 24 km (MUTTAŞ bus 4-19)"],
+      ["Milas to Beçin Castle", "about 5 km (UNESCO Tentative List)"],
+      ["Milas to Euromos", "about 12 km, north-west"],
+      ["Milas to Labraunda", "about 14 km, in the mountains"],
+      ["Gökçeler Canyon", "~10 km from BJV · İncirliin Cave"],
+      ["Güllük to Iasos", "~35 km by road · ~30 min seasonal boat"]
+    ],
+    "sections": [
+      {
+        "h": "What is there to see in Milas town?",
+        "p": [
+          "Milas, ancient Mylasa, was the first capital of Caria and later of the Menteşe beylik. Roughly 24 km from Güllük, the town holds the Roman Baltalıkapı gate (carved with a double-headed axe, labrys), the 2nd-century Gümüşkesen tomb and the Mausoleum of Hecatomnus on Hisarbaşı Hill, on UNESCO's Tentative List since 2012.",
+          "Historic mosques include Orhan Bey (1330), Ulu Cami (1378) and Firuz Bey, while traditional Milas wool carpets are woven in around a dozen surrounding villages."
+        ]
+      },
+      {
+        "h": "How do Beçin Castle and Euromos fit in?",
+        "p": [
+          "About 5 km south of Milas, the medieval citadel and town of Beçin served as the capital of the Menteşe principality and is also on UNESCO's Tentative List. It pairs easily with Milas town in half a day.",
+          "Euromos lies roughly 12 km north-west of Milas. Sixteen columns of Hadrian's Temple of Zeus Lepsinos remain upright, making it one of Turkey's best preserved classical temples, alongside nearby Carian rock tombs."
+        ]
+      },
+      {
+        "h": "Labraunda, Gökçeler Canyon and Çomakdağ village",
+        "p": [
+          "In the hills roughly 14 km from Milas (5 km west of Ortaköy), Labraunda was the ancestral Hecatomnid sanctuary of Zeus Labraundos, excavated by Swedish teams since 1948. Further into the mountains, Çomakdağ Kızılağaç (~35 km from Milas) is noted for traditional stone houses and silk folk dress.",
+          "For a closer nature outing from Güllük, Gökçeler Canyon (Uyku Vadisi) and its protected İncirliin Cave — with a 155-metre visitor path — lie only about 10 km from Milas-Bodrum Airport."
+        ]
+      },
+      {
+        "h": "Planning Lake Bafa (Herakleia) and Iasos separately",
+        "p": [
+          "Heraclea by Latmus (Kapıkırı) and Lake Bafa sit further north between Milas and Söke and work best as a dedicated outing. Iasos lies opposite Güllük across the gulf (~35 km by road or ~30 min by summer boat; listed 08:30–17:00 daily on muze.gov.tr — verify before going)."
+        ]
+      },
+      {
+        "h": "What is a sensible multi-day pairing?",
+        "p": [
+          "Day one: Milas town (Hecatomnus, Gümüşkesen, Baltalıkapı), Beçin and Euromos. Day two: Labraunda, or Gökçeler Canyon and İncirliin Cave. Day three: Iasos across the gulf, or Lake Bafa and Kapıkırı. Check current hours, fares and road conditions locally before setting out."
+        ]
+      }
+    ],
+    "faq": [
+      ["How far is Milas from Güllük?", "Milas centre is about 24 km from Güllük, linked by MUTTAŞ Line 4-19 and dolmuş minibuses."],
+      ["Which Milas sites are on UNESCO’s Tentative List?", "The Mausoleum and Sacred Area of Hecatomnus in Milas and the Medieval City of Beçin, both listed since 2012."],
+      ["Can you visit Gökçeler Canyon from Güllük?", "Yes. Gökçeler village and İncirliin Cave lie around 10 km from Milas-Bodrum Airport, making a short half-day drive."],
+      ["What are the entry prices and hours?", "This guide gives no prices. Check each site’s visiting hours and entry conditions before you go."]
+    ]
+  },
+  "de": {
+    "slug": "milas-tagesausfluege-ab-gulluk",
+    "title": "Tagesausflüge von Güllük ins Umland von Milas",
+    "description": "Ausflüge ab Güllük im Kreis Milas: Stadt Milas, Beçin, Euromos, Labraunda, Gökçeler-Schlucht, Bafa-See und Iasos mit Entfernungen.",
+    "answer": "Güllük gehört zum Landkreis Milas, daher liegen Milas, die UNESCO-Tentativstätten Beçin und Hekatomnos, Euromos, Labraunda sowie die Gökçeler-Schlucht in bequemer Tagesausflugsdistanz. Das Zentrum von Milas ist etwa 24 km entfernt. Milas, Beçin und Euromos lassen sich gut an einem Tag kombinieren.",
+    "facts": [
+      ["Güllük – Zentrum Milas", "etwa 24 km (MUTTAŞ-Bus 4-19)"],
+      ["Milas – Burg Beçin", "etwa 5 km (UNESCO-Tentativliste)"],
+      ["Milas – Euromos", "etwa 12 km nordwestlich"],
+      ["Milas – Labraunda", "etwa 14 km, im Bergland"],
+      ["Gökçeler-Schlucht", "ca. 10 km vom Flughafen · İncirliin-Höhle"],
+      ["Güllük – Iasos", "ca. 35 km Straße · ca. 30 Min. Saisonboot"]
+    ],
+    "sections": [
+      {
+        "h": "Was gibt es in der Stadt Milas zu sehen?",
+        "p": [
+          "Milas, das antike Mylasa, war erste Hauptstadt Kariens und später der Menteşe. Rund 24 km von Güllük entfernt finden sich das römische Tor Baltalıkapı mit der Doppelaxt (Labrys), das Grabmal Gümüşkesen aus dem 2. Jahrhundert sowie das seit 2012 auf der UNESCO-Tentativliste geführte Mausoleum des Hekatomnos.",
+          "Unter den Moscheen stammen Orhan Bey von 1330 und die Ulu Cami von 1378; auch die Firuz-Bey-Moschee ist sehenswert. Milas-Wollteppiche werden in rund einem Dutzend Dörfern ringsum geknüpft."
+        ]
+      },
+      {
+        "h": "Wie passen Burg Beçin und Euromos dazu?",
+        "p": [
+          "Rund 5 km südlich von Milas liegt die mittelalterliche Stadt Beçin, ehemalige Hauptstadt der Menteşe und ebenfalls seit 2012 auf der UNESCO-Tentativliste. Sie lässt sich bequem am selben Halbtag mit Milas besichtigen.",
+          "Euromos liegt etwa 12 km nordwestlich von Milas. Vom Tempel des Zeus Lepsinos aus der Zeit Hadrians stehen noch 16 Säulen, begleitet von karischen Felsgräbern."
+        ]
+      },
+      {
+        "h": "Labraunda, Gökçeler-Schlucht und Çomakdağ",
+        "p": [
+          "Im Bergland rund 14 km außerhalb von Milas (5 km westlich von Ortaköy) liegt das Zeus-Heiligtum von Labraunda, das seit 1948 von schwedischen Teams erforscht wird. Weiter in den Bergen ist das Dorf Çomakdağ Kızılağaç (ca. 35 km ab Milas) für Steinhäuser und traditionelle Seidentrachten bekannt.",
+          "Näher an Güllük bieten die Gökçeler-Schlucht (Uyku Vadisi) und der 155 Meter lange Besucherweg in der İncirliin-Höhle nur rund 10 km vom Flughafen entfernt einen schattigen Halbtagesausflug."
+        ]
+      },
+      {
+        "h": "Bafa-See (Herakleia) und Iasos getrennt planen",
+        "p": [
+          "Herakleia am Latmos (Kapıkırı) und der Bafa-See liegen weiter nördlich zwischen Milas und Söke und lohnen einen eigenen Ausflugstag. Iasos gegenüber von Güllük erreicht man per Straße (~35 km) oder Saisonboot (~30 Min.; laut muze.gov.tr täglich 08:30–17:00 Uhr, vorab prüfen)."
+        ]
+      },
+      {
+        "h": "Welche Kombination ist sinnvoll?",
+        "p": [
+          "Tag eins: Stadt Milas, Burg Beçin und Euromos. Tag zwei: Labraunda oder Gökçeler-Schlucht mit İncirliin-Höhle. Tag drei: Iasos über den Golf oder der Bafa-See bei Kapıkırı. Öffnungszeiten und Verbindungen bitte stets vor Ort prüfen."
+        ]
+      }
+    ],
+    "faq": [
+      ["Wie weit ist Milas von Güllük entfernt?", "Etwa 24 km; die MUTTAŞ-Linie 4-19 und Dolmuş-Kleinbusse verkehren zwischen beiden Orten."],
+      ["Welche Orte in Milas stehen auf der UNESCO-Tentativliste?", "Das Mausoleum des Hekatomnos in Milas und die mittelalterliche Stadt Beçin, beide seit 2012."],
+      ["Lohnt ein Abstecher in die Gökçeler-Schlucht?", "Ja. Schlucht und İncirliin-Höhle liegen rund 10 km vom Flughafen Milas-Bodrum entfernt und eignen sich gut für einen halben Tag."],
+      ["Was kosten Eintritt und was sind die Öffnungszeiten?", "Dieser Ratgeber nennt keine Preise. Bitte prüfen Sie Besuchszeiten und Eintrittsbedingungen jeder Stätte vorab."]
+    ]
+  },
+  "fr": {
+    "slug": "milas-excursions-depuis-gulluk",
+    "title": "Excursions d’une journée depuis Güllük autour de Milas",
+    "description": "Excursions depuis Güllük autour de Milas : ville de Milas, Beçin, Euromos, Labraunda, canyon de Gökçeler, lac de Bafa et Iasos.",
+    "answer": "Güllük appartient au district de Milas : la ville de Milas, les sites indicatifs UNESCO de Beçin et d’Hécatomnos, Euromos, Labraunda et le canyon de Gökçeler sont donc à portée de journée. Le centre de Milas est à environ 24 km. Milas, Beçin et Euromos se combinent aisément en une journée.",
+    "facts": [
+      ["Güllük – centre de Milas", "environ 24 km (bus MUTTAŞ 4-19)"],
+      ["Milas – château de Beçin", "environ 5 km (liste indicative UNESCO)"],
+      ["Milas – Euromos", "environ 12 km au nord-ouest"],
+      ["Milas – Labraunda", "environ 14 km, en montagne"],
+      ["Canyon de Gökçeler", "~10 km de l’aéroport · grotte d’İncirliin"],
+      ["Güllük – Iasos", "~35 km par la route · ~30 min en bateau d’été"]
+    ],
+    "sections": [
+      {
+        "h": "Que voir dans la ville de Milas ?",
+        "p": [
+          "Milas, l’antique Mylasa, fut la première capitale de la Carie puis des Menteşe. À environ 24 km de Güllük, on y voit la porte romaine de Baltalıkapı (ornée d’une double hache, labrys), le tombeau de Gümüşkesen du IIe siècle ainsi que le mausolée d’Hécatomnos sur la colline d’Hisarbaşı, inscrit sur la liste indicative de l’UNESCO depuis 2012.",
+          "Les mosquées d’Orhan Bey (1330), la Ulu Cami (1378) et Firuz Bey marquent le centre, tandis que les tapis de laine de Milas sont tissés dans une douzaine de villages alentour."
+        ]
+      },
+      {
+        "h": "Comment intégrer Beçin et Euromos ?",
+        "p": [
+          "À environ 5 km au sud de Milas, la cité médiévale de Beçin fut la capitale de l’émirat des Menteşe et figure aussi sur la liste indicative UNESCO depuis 2012 ; elle s’associe facilement à la ville sur une demi-journée.",
+          "Euromos se trouve à environ 12 km au nord-ouest de Milas : seize colonnes du temple de Zeus Lepsinos de l’époque d’Hadrien y restent debout, près de tombes rupestres cariennes."
+        ]
+      },
+      {
+        "h": "Labraunda, canyon de Gökçeler et Çomakdağ",
+        "p": [
+          "Dans les montagnes à environ 14 km de Milas (5 km à l’ouest d’Ortaköy), Labraunda était le sanctuaire de Zeus Labraundos des Hécatomnides, fouillé par des équipes suédoises depuis 1948. Plus haut, le village de Çomakdağ Kızılağaç (~35 km de Milas) est connu pour ses maisons de pierre et ses costumes traditionnels en soie.",
+          "Plus près de Güllük, le canyon de Gökçeler (Uyku Vadisi) et le parcours protégé de 155 mètres dans la grotte d’İncirliin se trouvent à environ 10 km de l’aéroport."
+        ]
+      },
+      {
+        "h": "Lac de Bafa (Héraclée) et Iasos à part",
+        "p": [
+          "Héraclée du Latmos (Kapıkırı) et le lac de Bafa, plus au nord entre Milas et Söke, méritent une excursion dédiée. Iasos fait face à Güllük (~35 km par la route ou ~30 min en bateau en saison ; indiqué ouvert de 8 h 30 à 17 h sur muze.gov.tr, à confirmer)."
+        ]
+      },
+      {
+        "h": "Quelle combinaison est raisonnable ?",
+        "p": [
+          "Premier jour : ville de Milas, château de Beçin et Euromos. Deuxième jour : Labraunda, ou bien canyon de Gökçeler et grotte d’İncirliin. Troisième jour : Iasos en face ou lac de Bafa et Kapıkırı. Vérifiez horaires et conditions locales avant le départ."
+        ]
+      }
+    ],
+    "faq": [
+      ["À quelle distance Milas se trouve-t-elle de Güllük ?", "Le centre de Milas est à environ 24 km de Güllük, relié par la ligne MUTTAŞ 4-19 et des dolmuş."],
+      ["Quels sites de Milas sont sur la liste indicative UNESCO ?", "Le mausolée d’Hécatomnos à Milas et la cité médiévale de Beçin, tous deux inscrits depuis 2012."],
+      ["Le canyon de Gökçeler est-il facile d’accès depuis Güllük ?", "Oui, Gökçeler et la grotte d’İncirliin se situent à environ 10 km de l’aéroport de Milas-Bodrum, parfaits pour une demi-journée."],
+      ["Quels sont les tarifs et les horaires ?", "Ce guide n’indique aucun tarif. Vérifiez les horaires et les conditions d’entrée de chaque site avant d’y aller."]
+    ]
+  },
+  "es": {
+    "slug": "milas-excursiones-desde-gulluk",
+    "title": "Excursiones desde Güllük por los alrededores de Milas",
+    "description": "Excursiones desde Güllük por Milas: centro de Milas, Beçin, Euromos, Labraunda, cañón de Gökçeler, lago Bafa e Iasos, con distancias.",
+    "answer": "Güllük pertenece al distrito de Milas, por lo que la ciudad de Milas, los enclaves indicativos UNESCO de Beçin y Hecatomno, Euromos, Labraunda y el cañón de Gökçeler quedan a distancia de excursión de un día. El centro de Milas está a unos 24 km. Milas, Beçin y Euromos combinan bien en una jornada.",
+    "facts": [
+      ["Güllük – centro de Milas", "unos 24 km (autobús MUTTAŞ 4-19)"],
+      ["Milas – castillo de Beçin", "unos 5 km (Lista Indicativa UNESCO)"],
+      ["Milas – Euromos", "unos 12 km al noroeste"],
+      ["Milas – Labraunda", "unos 14 km, en la montaña"],
+      ["Cañón de Gökçeler", "~10 km del aeropuerto · cueva de İncirliin"],
+      ["Güllük – Iasos", "~35 km carretera · ~30 min barco en verano"]
+    ],
+    "sections": [
+      {
+        "h": "¿Qué se puede ver en la ciudad de Milas?",
+        "p": [
+          "Milas, la antigua Mylasa, fue la primera capital de Caria y después de Menteşe. A unos 24 km de Güllük conserva la puerta romana de Baltalıkapı (con el hacha doble labrys), la tumba de Gümüşkesen del siglo II y el Mausoleo de Hecatomno en Hisarbaşı, en la Lista Indicativa de la UNESCO desde 2012.",
+          "Entre sus mezquitas destacan Orhan Bey (1330), Ulu Cami (1378) y Firuz Bey, y en una docena de pueblos vecinos se siguen tejiendo alfombras de lana de Milas."
+        ]
+      },
+      {
+        "h": "¿Cómo encajan el castillo de Beçin y Euromos?",
+        "p": [
+          "A unos 5 km al sur de Milas, la ciudad medieval de Beçin fue capital de los beyes de Menteşe y figura también en la Lista Indicativa UNESCO desde 2012; combina sin prisa con Milas en media jornada.",
+          "Euromos queda a unos 12 km al noroeste de Milas. Dieciséis columnas del templo de Zeus Lepsinos de época de Adriano siguen en pie, junto a tumbas rupestres carias."
+        ]
+      },
+      {
+        "h": "Labraunda, cañón de Gökçeler y aldea de Çomakdağ",
+        "p": [
+          "En la montaña a unos 14 km de Milas (5 km al oeste de Ortaköy), Labraunda fue el santuario de Zeus Labraundos de los hecatómnidas, excavado por equipos suecos desde 1948. Más arriba, Çomakdağ Kızılağaç (~35 km desde Milas) es conocida por sus casas de piedra y trajes de seda.",
+          "Más cerca de Güllük, el cañón de Gökçeler (Uyku Vadisi) y el recorrido protegido de 155 metros en la cueva de İncirliin se encuentran a unos 10 km del aeropuerto."
+        ]
+      },
+      {
+        "h": "Lago Bafa (Heraclea) e Iasos por separado",
+        "p": [
+          "Heraclea del Latmos (Kapıkırı) y el lago Bafa quedan más al norte entre Milas y Söke y merecen una jornada propia. Iasos se halla frente a Güllük (~35 km por carretera o ~30 min en barco de verano; figura abierto 08:30–17:00 en muze.gov.tr, confírmelo)."
+        ]
+      },
+      {
+        "h": "¿Qué combinación resulta razonable?",
+        "p": [
+          "Primer día: centro de Milas, castillo de Beçin y Euromos. Segundo día: Labraunda, o bien cañón de Gökçeler y cueva de İncirliin. Tercer día: Iasos frente al golfo, o lago Bafa y Kapıkırı. Consulte horarios y transporte locales antes de salir."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿A cuántos kilómetros está Milas de Güllük?", "El centro de Milas está a unos 24 km de Güllük, comunicado por la línea MUTTAŞ 4-19 y minibuses dolmuş."],
+      ["¿Qué lugares de Milas están en la Lista Indicativa UNESCO?", "El Mausoleo de Hecatomno en Milas y la ciudad medieval de Beçin, inscritos desde 2012."],
+      ["¿Queda cerca el cañón de Gökçeler?", "Sí, la aldea de Gökçeler y la cueva de İncirliin están a unos 10 km del aeropuerto de Milas-Bodrum."],
+      ["¿Cuáles son los precios y horarios?", "Esta guía no indica precios. Consulte los horarios y las condiciones de entrada de cada lugar antes de ir."]
+    ]
+  }
+}
