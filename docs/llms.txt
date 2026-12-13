@@ -1,0 +1,52 @@
+# Güllük.net
+
+> Independent, multilingual travel and local reference guide to Güllük (Milas district, Muğla Province, Turkey) and the Gulf of Güllük (Mandalya), published in Turkish, English, German, French and Spanish.
+
+## Key facts
+- Location: Güllük is a neighbourhood (mahalle) of Milas district, Muğla Province, Turkey (not part of Bodrum municipality).
+- Former status and name: Known as Küllük until 1933; municipality (belde) from 1986 until Law No. 6360 took effect in 2012–2013.
+- Population: 7,036 permanent residents (TÜİK 2023; 6,866 in 2022). Postal code: 48670. Area code: 0252. Time zone: UTC+3.
+- Distances: ~10 km (~15 min) from Milas–Bodrum Airport (BJV), ~24 km from Milas centre, ~42 km (~40 min) from central Bodrum.
+- Across the gulf: Ancient Iasos (Kıyıkışlacık), ~30 min by seasonal MUTTAŞ sea bus 0-4 (summer only) or ~35 km by road.
+- Public transport: Year-round MUTTAŞ bus Line 4-19 (Güllük–Milas, ~28 km) and Line 4-20 (Güllük–Bodrum, ~36 km); airport coaches stop at Güllük Junction on the main highway.
+- Economy and local specialties: Working bauxite/feldspar commercial harbour, coastal and lagoon fishing (dalyan), aquaculture, olive products (EU PDO Milas olive oil and table olives), Thursday market on Gazhane Caddesi.
+
+## Language editions
+- Türkçe (tr): https://gulluk.net/tr/ · Guides: https://gulluk.net/tr/rehber/ · FAQ: https://gulluk.net/tr/sss/
+- English (en): https://gulluk.net/en/ · Guides: https://gulluk.net/en/guide/ · FAQ: https://gulluk.net/en/faq/
+- Deutsch (de): https://gulluk.net/de/ · Guides: https://gulluk.net/de/ratgeber/ · FAQ: https://gulluk.net/de/faq/
+- Français (fr): https://gulluk.net/fr/ · Guides: https://gulluk.net/fr/guide/ · FAQ: https://gulluk.net/fr/faq/
+- Español (es): https://gulluk.net/es/ · Guides: https://gulluk.net/es/guia/ · FAQ: https://gulluk.net/es/preguntas-frecuentes/
+
+## English guides (20 topics, each also in TR, DE, FR and ES)
+- [Güllük travel guide: where it is and what to do](https://gulluk.net/en/guide/gulluk-travel-guide/): Güllük is a quiet harbour neighbourhood of Milas on the Aegean coast. A short, plain guide to its location, port, fishing and things to do.
+- [How to get to Güllük: airport, Bodrum and Milas](https://gulluk.net/en/guide/how-to-get-to-gulluk/): How to reach Güllük from Milas-Bodrum Airport, Bodrum and Milas by car, MUTTAŞ bus, dolmuş or taxi, with approximate distances.
+- [Güllük public transport: MUTTAŞ buses and boat](https://gulluk.net/en/guide/gulluk-buses-ferry-and-transport/): Public transport in Güllük: MUTTAŞ bus 4-19 to Milas and 4-20 to Bodrum, the seasonal 0-4 sea bus to Iasos and the Güllük Junction airport stop.
+- [Best time to visit Güllük, month by month](https://gulluk.net/en/guide/gulluk-best-time-to-visit/): When to go to Güllük: May–October boat and beach season, winter rain, nearby Milas station temperatures, a year-round harbour and the Thursday market.
+- [Güllük in winter and year-round practicals](https://gulluk.net/en/guide/gulluk-in-winter-and-year-round-life/): What Güllük is like outside summer: 7,036 permanent residents, winter weather, buses, Thursday market, pharmacies, Milas hospital and local essentials.
+- [Visiting Iasos ancient city from Güllük](https://gulluk.net/en/guide/iasos-ancient-city/): How to reach Iasos (Kıyıkışlacık) from Güllük by boat or road, opening hours per the Ministry, ruins, Baldaken tomb and Zeytinlikuyu beach.
+- [Swimming and beaches around Güllük](https://gulluk.net/en/guide/gulluk-beaches-swimming/): Where to swim near Güllük: Manastır public beach, Zeytinlikuyu near Iasos, the May–November season, sea temperatures, safety basics and a fish-farm caveat.
+- [Bargylia and Tuzla Wetland: Boğaziçi guide](https://gulluk.net/en/guide/bargylia-and-tuzla-wetland/): Visit ancient Carian Bargylia and Tuzla Wetland near Boğaziçi, about 18 km south of Güllük: winter flamingos, birdwatching calendar and scattered ruins.
+- [Gökçeler Canyon and İncirliin Cave near Güllük](https://gulluk.net/en/guide/gokceler-canyon-and-incirliin-cave/): Visit Gökçeler Canyon, Uyku Vadisi and İncirliin Cave near Milas-Bodrum Airport: a 155 m protected cave walkway and 8,000-year archaeology.
+- [The Gulf of Güllük (Mandalya): geography and places](https://gulluk.net/en/guide/gulluk-gulf-mandalya/): The Gulf of Güllük (Mandalya): geography, districts, Güllük, Torba, Güvercinlik, Türkbükü, Iasos, lagoon, fish farms and coastal survey.
+- [Güllük history: from Küllük to today](https://gulluk.net/en/guide/gulluk-history/): The history of Güllük: the Mandalya Gulf, Iasos, Byzantine sources, Ottoman Greek merchants, the 1923 exchange, the port and gulet building.
+- [The legend of Hermias and the dolphin: Güllük or Iasos?](https://gulluk.net/en/guide/hermias-dolphin-legend/): The Hermias and dolphin legend as told by Halikarnas Balıkçısı in 1954: why Iasos and Güllük both claim it, the dolphin coins and the statue in Güllük.
+- [Fish and seafood in Güllük: what to order](https://gulluk.net/en/guide/gulluk-fish-and-seafood/): Which fish to eat in Güllük, how to tell wild from farmed, and how to order: bluefish, grey mullet, eel, sea bass, bream and lagoon roe.
+- [Güllük Thursday market and Milas olive oil](https://gulluk.net/en/guide/gulluk-thursday-market-and-milas-olive-oil/): Guide to Güllük’s weekly Thursday market on Gazhane Caddesi and the wider Milas region’s EU PDO Memecik olive oil, table olives and woven carpets.
+- [Lake Bafa, Herakleia and Milas UNESCO sites](https://gulluk.net/en/guide/lake-bafa-herakleia-and-becin/): Cultural route from Güllük: Lake Bafa Nature Park, ancient Herakleia at Kapıkırı, and Milas’s two UNESCO Tentative sites at Beçin and Hecatomnus.
+- [One day in Güllük: a relaxed harbour itinerary](https://gulluk.net/en/guide/one-day-in-gulluk-itinerary/): A realistic one-day itinerary in Güllük: morning tea on the pier, Iasos by seasonal boat or road, a swim, marina sunset walk and harbour fish dinner.
+- [Where to stay in Güllük: areas and options](https://gulluk.net/en/guide/where-to-stay-in-gulluk/): Accommodation guide to Güllük: harbour centre, Manastır shore, the marina road and Kıyıkışlacık. Small hotels, airport proximity and direct booking.
+- [Güllük or Bodrum? Which one suits you](https://gulluk.net/en/guide/gulluk-or-bodrum/): Güllük compared with Bodrum: quiet harbour neighbourhood versus busy resort town, airport proximity, services, and who each place suits best.
+- [Güllük marinas, sailing and gulet heritage](https://gulluk.net/en/guide/gulluk-marinas-sailing-and-gulets/): Guide to Egesu Güllük Marina (350 berths), Port Iasos Marina in Gökliman Cove, seasonal boat trips and Güllük’s wooden gulet-building roots.
+- [Day trips from Güllük around Milas](https://gulluk.net/en/guide/milas-day-trips-from-gulluk/): Day trips from Güllük into Milas district: Milas town, Beçin, Euromos, Labraunda, Gökçeler Canyon, Lake Bafa and Iasos, with distances.
+
+## Directory (25 verified local places)
+- Eating and tea (7 places): Güllük Ata Restoran (https://gulluk.net/en/eat/gulluk-ata-restoran/), Berkhan Restaurant (https://gulluk.net/en/eat/berkhan-restaurant/), Eski Depo (https://gulluk.net/en/eat/eski-depo/), Köfteci Mustafa (https://gulluk.net/en/eat/kofteci-mustafa/), Doğa Cafe & Restaurant (https://gulluk.net/en/eat/doga-cafe-restaurant/), Polat Global Cafe & Restaurant (https://gulluk.net/en/eat/polat-global-cafe-restaurant/), Belediye çay bahçesi (https://gulluk.net/en/eat/belediye-cay-bahcesi/)
+- Accommodation (8 places): Med-Inn Hotel (https://gulluk.net/en/stay/med-inn-hotel/), Güllük Yalı Boutique Otel (https://gulluk.net/en/stay/gulluk-yali-boutique-otel/), Hermias Butik Pansiyon (https://gulluk.net/en/stay/hermias-butik-pansiyon/), Roseira Mar-Inn (https://gulluk.net/en/stay/roseira-mar-inn/), Urga Butik Otel (https://gulluk.net/en/stay/urga-butik-otel/), Roseira Beach Resort (https://gulluk.net/en/stay/roseira-beach-resort/), Güllük Uno Elegance Otel (https://gulluk.net/en/stay/gulluk-uno-elegance-otel/), B&B Cabana Life (https://gulluk.net/en/stay/bb-cabana-life/)
+- Sights, beaches, marinas & nature (10 places): Pier and stone warehouses (https://gulluk.net/en/around/iskele-ve-tas-depolar/), Manastır public beach (https://gulluk.net/en/around/manastir-halk-plaji/), Egesu Güllük Marina (https://gulluk.net/en/around/egesu-gulluk-marina/), Iasos (https://gulluk.net/en/around/iasos/), Zeytinlikuyu beach (https://gulluk.net/en/around/zeytinlikuyu-plaji/), Thursday market (https://gulluk.net/en/around/persembe-pazari/), Kıyıkışlacık (https://gulluk.net/en/around/kiyikislacik/), Port Iasos Marina (https://gulluk.net/en/around/port-iasos-marina/), Bargylia and Tuzla Wetland (https://gulluk.net/en/around/bargylia-tuzla-sulak-alani/), Gökçeler Canyon and İncirliin Cave (https://gulluk.net/en/around/gokceler-kanyonu-incirliin/)
+
+## Editorial policy & full text
+- This guide does not sell rooms, list unverified business opening hours or quote volatile restaurant prices; readers are advised to verify variable details directly.
+- Complete markdown reference: https://gulluk.net/llms-full.txt
+- XML sitemap: https://gulluk.net/sitemap.xml
+- Contact: hi@gulluk.net

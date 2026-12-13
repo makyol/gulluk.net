@@ -1,0 +1,805 @@
+# Güllük.net — Full Reference Edition
+
+> Complete verified reference across all 20 guides and 25 local directory places for Güllük (Milas, Muğla, Turkey). Updated 2026-12-13.
+
+## Language homepages, hubs & FAQ pages
+- **Türkçe**: https://gulluk.net/tr/ | https://gulluk.net/tr/rehber/ | https://gulluk.net/tr/sss/ | https://gulluk.net/tr/business/
+- **English**: https://gulluk.net/en/ | https://gulluk.net/en/guide/ | https://gulluk.net/en/faq/ | https://gulluk.net/en/business/
+- **Deutsch**: https://gulluk.net/de/ | https://gulluk.net/de/ratgeber/ | https://gulluk.net/de/faq/ | https://gulluk.net/de/business/
+- **Français**: https://gulluk.net/fr/ | https://gulluk.net/fr/guide/ | https://gulluk.net/fr/faq/ | https://gulluk.net/fr/business/
+- **Español**: https://gulluk.net/es/ | https://gulluk.net/es/guia/ | https://gulluk.net/es/preguntas-frecuentes/ | https://gulluk.net/es/business/
+
+## Directory places (25 entries)
+
+### Eat
+- **Güllük Ata Restoran** (Güllük, Milas) — Manastır Caddesi · Fish and meze: https://gulluk.net/en/eat/gulluk-ata-restoran/
+- **Berkhan Restaurant** (Güllük, Milas) — At the harbor · Since 1994: https://gulluk.net/en/eat/berkhan-restaurant/
+- **Eski Depo** (Güllük, Milas) — İskele Caddesi · Fish in an old warehouse: https://gulluk.net/en/eat/eski-depo/
+- **Köfteci Mustafa** (Güllük, Milas): https://gulluk.net/en/eat/kofteci-mustafa/
+- **Doğa Cafe & Restaurant** (Güllük, Milas) — Adnan Menderes Caddesi · Home cooking, gözleme and breakfast · Adnan Menderes Caddesi 3/A · (37.237535, 27.597673): https://gulluk.net/en/eat/doga-cafe-restaurant/
+- **Polat Global Cafe & Restaurant** (Güllük, Milas) — By Manastır public beach · Manastır, 271. Sokak no:38 · (37.24093, 27.599523): https://gulluk.net/en/eat/polat-global-cafe-restaurant/
+- **Belediye çay bahçesi** (Güllük, Milas) — Tea on the pier · The boat leaves next door: https://gulluk.net/en/eat/belediye-cay-bahcesi/
+
+### Stay
+- **Med-Inn Hotel** (Güllük, Milas): https://gulluk.net/en/stay/med-inn-hotel/
+- **Güllük Yalı Boutique Otel** (Güllük, Milas): https://gulluk.net/en/stay/gulluk-yali-boutique-otel/
+- **Hermias Butik Pansiyon** (Güllük, Milas): https://gulluk.net/en/stay/hermias-butik-pansiyon/
+- **Roseira Mar-Inn** (Güllük, Milas) — Manastır shore · Listed as opened in 2024: https://gulluk.net/en/stay/roseira-mar-inn/
+- **Urga Butik Otel** (Güllük, Milas) — Sıralık Caddesi · By Egesu Marina · Sıralık Caddesi No:73: https://gulluk.net/en/stay/urga-butik-otel/
+- **Roseira Beach Resort** (Güllük, Milas) — Çamlık Caddesi · Resort hotel · Çamlık Caddesi No:15: https://gulluk.net/en/stay/roseira-beach-resort/
+- **Güllük Uno Elegance Otel** (Güllük, Milas) — 344. Sokak · Central Güllük · 344. Sokak No:2: https://gulluk.net/en/stay/gulluk-uno-elegance-otel/
+- **B&B Cabana Life** (Güllük, Milas) — Harbour area · Small boutique hotel: https://gulluk.net/en/stay/bb-cabana-life/
+
+### Explore
+- **Pier and stone warehouses** (Güllük, Milas) — Hermias-and-dolphin statue: https://gulluk.net/en/around/iskele-ve-tas-depolar/
+- **Manastır public beach** (Güllük, Milas): https://gulluk.net/en/around/manastir-halk-plaji/
+- **Egesu Güllük Marina** (Güllük, Milas) · (37.2308, 27.5858): https://gulluk.net/en/around/egesu-gulluk-marina/
+- **Iasos** (Kıyıkışlacık, Milas) — Kıyıkışlacık · (37.2778, 27.5864): https://gulluk.net/en/around/iasos/
+- **Zeytinlikuyu beach** (Kıyıkışlacık, Milas): https://gulluk.net/en/around/zeytinlikuyu-plaji/
+- **Thursday market** (Güllük, Milas) — Gazhane Caddesi: https://gulluk.net/en/around/persembe-pazari/
+- **Kıyıkışlacık** (Kıyıkışlacık, Milas) — Fishing village beside Iasos: https://gulluk.net/en/around/kiyikislacik/
+- **Port Iasos Marina** (Kıyıkışlacık, Milas) — Gökliman Cove, Kıyıkışlacık · 150 berths: https://gulluk.net/en/around/port-iasos-marina/
+- **Bargylia and Tuzla Wetland** (Boğaziçi, Milas) — Boğaziçi · Carian ruins and winter birds · (37.2, 27.5755): https://gulluk.net/en/around/bargylia-tuzla-sulak-alani/
+- **Gökçeler Canyon and İncirliin Cave** (Gökçeler, Milas) — Gökçeler · 155 m visitor cave trail and valley walk · (37.1897, 27.7619): https://gulluk.net/en/around/gokceler-kanyonu-incirliin/
+
+## Comprehensive Guides (20 guides in 5 languages)
+
+### Güllük travel guide: where it is and what to do
+- Category: essentials · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/gulluk-gezi-rehberi/ | en: https://gulluk.net/en/guide/gulluk-travel-guide/ | de: https://gulluk.net/de/ratgeber/gulluk-reisefuehrer/ | fr: https://gulluk.net/fr/guide/gulluk-guide-de-voyage/ | es: https://gulluk.net/es/guia/gulluk-guia-de-viaje/
+
+**Summary:** Güllük is a neighbourhood of Milas district in Muğla Province, on the east shore of the Güllük (Mandalya) Gulf, known for its port and fishing. It lies about 10 km from Milas-Bodrum Airport. Typical plans are a harbour walk, fish by the water, a swim, and a visit to Iasos across the gulf.
+
+**Key facts:**
+- Status: Neighbourhood of Milas (a municipality until 2012)
+- Population: 7,036 (TÜİK 2023)
+- Location: East shore of the Güllük Gulf, about 37.24° N, 27.60° E
+- Airport: Milas-Bodrum Airport, about 10 km
+- Market: Thursday market on Gazhane Caddesi
+
+#### What and where is Güllük?
+Güllük is a neighbourhood of Milas district in Muğla Province. It sits on the east shore of the Güllük Gulf, an Aegean inlet north of the Bodrum Peninsula that was known in antiquity and later as the Mandalya Gulf.
+Güllük was a municipality from 17 December 1986. Law No. 6360, adopted in 2012, ended that status and made it a neighbourhood of Milas. Its population was 7,036 according to TÜİK in 2023.
+
+#### What is it like?
+Turkish Wikipedia describes a quiet, small-town holiday area in contrast with the crowds of Bodrum. It is a growing destination, but it still feels like a working harbour: the pier, the stone warehouses and the fishing boats are part of daily life.
+In summer, people stroll along the shore, have tea on the pier and eat fish in the evening. The port keeps working outside the season too, so Güllük does not feel like a place that closes for winter.
+
+#### Why do the port and fishing matter?
+The harbour is busy mainly as a shipping point for bauxite and feldspar from the surrounding region. Fishing and tourism are the other main livelihoods. A lagoon fishery (dalyan) lies to the north, and bluefish, grey mullet, eel, sea bream and sea bass are among the fish named for the area.
+Many coves hold sea bream and sea bass farms. Those on the east side of the gulf are described by one source as an environmental concern.
+
+#### What can you do in Güllük?
+Start at the pier and the old stone warehouses, then follow the shore to Manastır public beach. A market is held on Thursdays on Gazhane Caddesi. Restaurants mostly serve fish and meze; it is sensible to ask the price before ordering.
+Across the gulf lies ancient Iasos, in the village of Kıyıkışlacık. In season the MUTTAŞ boat takes about 30 minutes; by road it is about 35 km. Check boat times and visiting details before you set out.
+
+#### When should you go?
+The boat and beach season runs from May to October, and the harbour works all year. Sea swimming is generally possible from about May to November. Summers are hot and dry; rain increases in winter.
+
+**FAQ:**
+- **Is Güllük part of Bodrum?** No. Güllük is a neighbourhood of Milas district in Muğla Province. Bodrum centre is about 42 km away.
+- **What is the population of Güllük?** 7,036 according to TÜİK for 2023; the 2022 figure was 6,866.
+- **Does Güllük have an airport?** No. The nearest is Milas-Bodrum Airport, about 10 km away. There is no railway either.
+- **What do people eat in Güllük?** Fish and meze: bluefish, grey mullet, eel, farmed sea bass and sea bream, and lagoon roe. Ask the price before ordering.
+
+**Sources:** [Güllük (Vikipedi)](https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas) · [Güllük (Wikipedia)](https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk) · [Güllük Gulf (Wikipedia)](https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk_Gulf)
+
+### How to get to Güllük: airport, Bodrum and Milas
+- Category: essentials · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/gulluke-nasil-gidilir/ | en: https://gulluk.net/en/guide/how-to-get-to-gulluk/ | de: https://gulluk.net/de/ratgeber/anreise-nach-gulluk/ | fr: https://gulluk.net/fr/guide/aller-a-gulluk/ | es: https://gulluk.net/es/guia/como-llegar-a-gulluk/
+
+**Summary:** The easiest way to reach Güllük is from Milas-Bodrum Airport, about 10 km and 15 minutes away. Bodrum centre is about 42 km (around 40 minutes) and Milas centre about 24 km. You can come by car, taxi, dolmuş or MUTTAŞ buses 4-19 and 4-20; Güllük has no airport or railway of its own.
+
+**Key facts:**
+- Milas-Bodrum Airport: about 10 km · about 15 min
+- Bodrum centre: about 42 km · about 40 min
+- Milas centre: about 24 km
+- Public transport: MUTTAŞ 4-19 (Milas), 4-20 (Bodrum) & dolmuşes
+- Airport and railway: None in Güllük
+
+#### How do you get from the airport to Güllük?
+Güllük is reached by an access road of about 8 km that leaves the Milas–Bodrum highway at the Milas-Bodrum Airport (BJV) junction. Sources give the distance from the airport as 9–10 km, and the drive takes about 15 minutes.
+HAVAŞ and MUTTAŞ airport coaches stay on the main highway and stop at Güllük Junction rather than driving into town. For arrivals with luggage, a direct taxi from the terminal is usually more convenient; confirm the fare before setting off.
+
+#### How do you get from Bodrum to Güllük?
+Güllük is about 42 km from Bodrum centre, a drive of roughly 40 minutes. MUTTAŞ bus Line 4-20 (~36 km) and dolmuş minibuses run between Bodrum and Güllük; buses accept credit cards, though timetables vary by season so check ulasim.muttas.com.tr on the day.
+By car, follow the Milas–Bodrum road and turn off towards Güllük at the airport junction.
+
+#### How do you get from Milas to Güllük?
+Güllük belongs administratively to Milas, and Milas centre is about 24 km away. MUTTAŞ Line 4-19 (~28 km via Koru and Baharlı junction) and local dolmuşes run year-round. Because Milas is closer to the airport than Bodrum is, some travellers landing late in peak season stay the night in Milas.
+
+#### Do you need a car in Güllük?
+The pier, tea garden, restaurants and the Thursday market on Gazhane Caddesi are within an area you can cover on foot. Iasos across the gulf is about 35 km by road, or about 30 minutes by the seasonal MUTTAŞ 0-4 sea bus.
+We do not list parking charges, taxi tariffs or fixed departure times here; verify them on the official MUTTAŞ portal or locally on arrival.
+
+**FAQ:**
+- **Which airport is closest to Güllük?** Milas-Bodrum Airport (BJV), about 10 km away, roughly 15 minutes by road.
+- **Do airport shuttle buses go into Güllük centre?** No. HAVAŞ and MUTTAŞ airport buses stop on the main highway at Güllük Junction, around 8 km outside the centre.
+- **Which MUTTAŞ buses serve Güllük?** Line 4-19 connects to Milas and Line 4-20 to Bodrum year-round; seasonal Sea Bus 0-4 runs to Kıyıkışlacık in summer.
+- **Does Güllük have a train station?** No. Güllük has no railway and no airport of its own.
+
+**Sources:** [Güllük (Vikipedi)](https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas) · [Milas–Bodrum Airport (Wikipedia)](https://en.wikipedia.org/wiki/Milas%E2%80%93Bodrum_Airport) · [4-19 Güllük–Milas (MUTTAŞ)](https://ulasim.muttas.com.tr/hat/4-19-gulluk-milas-161) · [4-20 Güllük–Bodrum (MUTTAŞ)](https://ulasim.muttas.com.tr/hat/4-20-gulluk-bodrum-164)
+
+### Güllük public transport: MUTTAŞ buses and boat
+- Category: essentials · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/gulluk-toplu-tasima-ve-vapur/ | en: https://gulluk.net/en/guide/gulluk-buses-ferry-and-transport/ | de: https://gulluk.net/de/ratgeber/busse-und-faehre-in-gulluk/ | fr: https://gulluk.net/fr/guide/bus-et-bateau-a-gulluk/ | es: https://gulluk.net/es/guia/autobuses-y-barco-en-gulluk/
+
+**Summary:** Public transport in Güllük is run by Muğla municipality's MUTTAŞ network: bus line 4-19 runs year-round to Milas (~28 km) and line 4-20 runs to Bodrum (~36 km), with credit card payment accepted on board. In summer, sea bus 0-4 crosses from Güllük pier to Kıyıkışlacık (Iasos) in about 30 minutes, while airport coaches stop at Güllük Junction on the main highway.
+
+**Key facts:**
+- Milas bus: MUTTAŞ Line 4-19 Güllük–Milas (~28 km, year-round)
+- Bodrum bus: MUTTAŞ Line 4-20 Güllük–Bodrum (~36 km, year-round)
+- Iasos boat: MUTTAŞ Sea Bus 0-4 Güllük–Kıyıkışlacık (summer only)
+- Airport coaches: HAVAŞ and MUTTAŞ stop at Güllük Junction on the main road
+- Payment & times: Credit cards accepted on buses; verify live times on MUTTAŞ
+
+#### Year-round MUTTAŞ buses to Milas and Bodrum
+Two regular municipal bus routes connect Güllük with nearby towns all year. Line 4-19 covers roughly 28 km via Koru and Baharlı junction into Milas central garage, while Line 4-20 links Güllük with Bodrum over an approximately 36 km route.
+MUTTAŞ lists both its own buses and supervised private public-transit vehicles (ÖTT) as wheelchair accessible and equipped for contactless credit-card payment on board. Because departure times vary between weekdays, weekends and seasons, always check the live schedule on ulasim.muttas.com.tr before heading to the stop.
+
+#### The seasonal 0-4 boat to Kıyıkışlacık (Iasos)
+During the summer season, MUTTAŞ Sea Bus Line 0-4 sails from Güllük pier beside the municipal tea garden to Kıyıkışlacık fishing harbour, steps from the ruins of Iasos, taking roughly 30 minutes across the gulf.
+Outside summer the maritime service suspends for winter and restarts with the new summer season. Services can also be cancelled in rough sea or wind, so check on the day before relying on the boat.
+
+#### Where do airport shuttles stop?
+HAVAŞ and MUTTAŞ airport coaches travelling between Milas-Bodrum Airport and Bodrum do not turn down the spur road into Güllük harbour. Instead, they stop at Güllük Junction (Güllük Kavşağı) on the Milas–Bodrum highway.
+Since Güllük town sits roughly 8 km off that junction, arriving passengers with luggage usually prefer a direct taxi from the terminal (~10 km total) or transfer at the junction onto local dolmuş minibuses.
+
+#### Practical notes before travelling without a car
+Güllük has no railway station, and buses to Milas and Bodrum do not run overnight. For late-night landings or dawn flights, plan a taxi or private transfer rather than counting on late buses.
+Check MUTTAŞ's official portal for holiday adjustments, real-time bus tracking and current fares.
+
+**FAQ:**
+- **Which buses connect Güllük to Milas and Bodrum?** MUTTAŞ Line 4-19 runs to Milas and Line 4-20 runs to Bodrum year-round, alongside local dolmuş minibuses.
+- **Does the Iasos boat operate in winter?** No. MUTTAŞ Sea Bus 0-4 pauses during winter and resumes in the summer season; in winter go around the gulf by road (~35 km).
+- **Can you pay by bank card on MUTTAŞ buses?** Yes. MUTTAŞ states that credit card payments are accepted on its buses in addition to Muğla Kart.
+- **Do HAVAŞ airport buses enter Güllük centre?** No. Airport buses stop on the main highway at Güllük Junction, about 8 km outside the town centre.
+
+**Sources:** [0-4 Güllük–Kıyıkışlacık (MUTTAŞ)](https://ulasim.muttas.com.tr/hat/0-4-gulluk-kiyikislacik-434) · [4-19 Güllük–Milas (MUTTAŞ)](https://ulasim.muttas.com.tr/hat/4-19-gulluk-milas-161) · [4-20 Güllük–Bodrum (MUTTAŞ)](https://ulasim.muttas.com.tr/hat/4-20-gulluk-bodrum-164) · [Milas–Bodrum Airport (Wikipedia)](https://en.wikipedia.org/wiki/Milas%E2%80%93Bodrum_Airport)
+
+### Best time to visit Güllük, month by month
+- Category: essentials · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/gulluk-ne-zaman-gidilir/ | en: https://gulluk.net/en/guide/gulluk-best-time-to-visit/ | de: https://gulluk.net/de/ratgeber/gulluk-beste-reisezeit/ | fr: https://gulluk.net/fr/guide/gulluk-quand-visiter/ | es: https://gulluk.net/es/guia/gulluk-cuando-visitar/
+
+**Summary:** May to October is the best period for the sea, beaches and the boat to Iasos. The harbour works all year; winter is wetter but quiet. The temperatures below come from the nearby Milas station, and the coast can be a little cooler in summer.
+
+**Key facts:**
+- Boat and beach season: May–October
+- Sea-swimming period: Roughly May–November (approximate)
+- July–August (Milas): Average daily highs of about 36.8 and 36.7 °C
+- Wettest period: December–February (January about 145 mm at Milas)
+- Thursday market: Gazhane Caddesi, on Thursdays; check hours locally
+
+#### What is the best month to visit Güllük?
+For a seaside trip, May to October works well: that is the boat and beach season. Sea swimming runs roughly from May to November, with sea temperatures staying above about 20 °C in those months (approximate figures).
+Güllük is a quiet small-town base compared with Bodrum. May, June and September are reasonable choices if you want to avoid the peak summer heat. We cannot offer a reliable measure of how busy each month is.
+
+#### What is the weather like month by month?
+These are mean daily maximums from the Milas weather station (1991–2020), a few kilometres inland from Güllük: January 15.0 °C, April 22.9, May 28.0, June 33.5, July 36.8, August 36.7, September 32.6, October 27.4, November 21.4, December 16.4. Because Milas is inland, the coast is usually a little cooler in summer; we do not put a number on it.
+The climate is hot-summer Mediterranean. July and August get almost no rain (roughly 3–4 mm), while December to February is the wettest period (about 145 mm in January at Milas).
+
+#### Is Güllük worth visiting in winter?
+The harbour works all year and fishing and port activity continue. In winter it rains more and the boat and beach season is over. If beaches and the Iasos boat are not your aim, it is a quiet time.
+Some businesses may be closed in the colder months; ask directly whether they are open.
+
+#### Planning around the Thursday market and Iasos
+The Thursday market is held on Gazhane Caddesi. If you want to see it, time your visit for a Thursday and check hours locally.
+In season the MUTTAŞ boat runs to Iasos (about 30 minutes). According to the Ministry of Culture, the site is open daily 08:30–17:00 with the ticket office closing at 16:30; verify before you go, and check boat times in advance too.
+
+**FAQ:**
+- **When is the sea season in Güllük?** The boat and beach season is May to October. Sea swimming runs roughly May to November.
+- **Are July and August very hot?** At the nearby Milas station the average daily high is about 36–37 °C. Being on the coast, Güllük can be a little cooler.
+- **Is Güllük closed in winter?** No, the harbour works all year. The beach and boat season is over and winter is rainy; ask whether specific businesses are open.
+- **Which day is the market?** Thursday, on Gazhane Caddesi. Check hours locally.
+
+**Sources:** [Milas (Wikipedia), climate table](https://en.wikipedia.org/wiki/Milas) · [Güllük (Wikipedia)](https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk) · [Güllük (Vikipedi)](https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas)
+
+### Güllük in winter and year-round practicals
+- Category: essentials · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/kisin-gulluk-ve-yil-boyu-yasam/ | en: https://gulluk.net/en/guide/gulluk-in-winter-and-year-round-life/ | de: https://gulluk.net/de/ratgeber/gulluk-im-winter-und-ganzjaehriges-leben/ | fr: https://gulluk.net/fr/guide/gulluk-en-hiver-et-vie-a-l-annee/ | es: https://gulluk.net/es/guia/gulluk-en-invierno-y-vida-todo-el-ano/
+
+**Summary:** Güllük is not a seasonal resort that shuts down completely: it has 7,036 permanent residents (TÜİK 2023) and a commercial port operating all year. In winter the 0-4 boat to Iasos suspends and some seasonal venues close, while MUTTAŞ buses 4-19 and 4-20 and the Thursday market continue. The emergency number is 112, and the nearest state hospital is in Milas (~24 km).
+
+**Key facts:**
+- Permanent population: 7,036 (TÜİK 2023) · postal code 48670 · area code 0252
+- Winter climate: Nearby Milas averages: Jan max ~15.0 °C, rain ~145 mm
+- Open year-round: Commercial port, Thursday market, MUTTAŞ 4-19 & 4-20 buses
+- Paused in winter: MUTTAŞ 0-4 sea bus to Iasos and summer beach operations
+- Medical & emergency: Emergency 112 · local pharmacies · Milas State Hospital (~24 km)
+
+#### What is Güllük like outside summer?
+Once summer-home owners leave in autumn, Güllük returns to a quiet neighbourhood pace anchored by roughly 7,036 year-round residents. The commercial port ships bauxite and feldspar throughout the winter and local fishing boats stay active.
+Some beachfront restaurants and smaller seasonal hotels close or shorten hours between November and April, so anyone travelling off-season should confirm opening status directly before booking.
+
+#### Winter weather and birdwatching
+According to 1991–2020 NOAA climate normals at the nearby inland Milas station, winter is mild and noticeably wetter than summer: January averages a daily high of 15.0 °C, a low of 5.2 °C and around 145 mm of rain, with December to February being the rainiest stretch.
+Cooler months coincide with the main migratory bird season just south of Güllük, where flamingos and pelicans gather at Tuzla Wetland near Boğaziçi.
+
+#### What stays open in winter: transport and market
+While MUTTAŞ Sea Bus 0-4 pauses for the winter period, bus Line 4-19 to Milas and Line 4-20 to Bodrum continue running on winter timetables, and the Thursday market on Gazhane Caddesi remains part of the weekly routine.
+Everyday groceries, bakeries and neighbourhood cafés serving local residents stay open through the year.
+
+#### Pharmacies, hospital access and basic details
+Güllük has local pharmacies with on-duty coverage published on the Muğla Chamber of Pharmacists roster; check current on-duty hours outside normal daytime trading.
+For hospital care, 75. Yıl Milas State Hospital sits in Milas roughly 24 km away. Turkey's national emergency number is 112, Güllük's postal code is 48670, the landline area code is 0252 and the time zone is UTC+3.
+
+**FAQ:**
+- **Does Güllük shut down completely in winter?** No. Over 7,000 permanent residents live there year-round, and the working harbour, Thursday market and MUTTAŞ buses keep operating.
+- **How cold and wet is winter in Güllük?** Using nearby Milas NOAA normals as a guide, January averages highs around 15.0 °C and lows around 5.2 °C, with winter being the main rainy season.
+- **Where are the nearest hospital and pharmacies?** Pharmacies operate in Güllük (with on-duty listings via Muğla Chamber of Pharmacists), while Milas State Hospital is about 24 km away. Dial 112 in emergencies.
+- **Can you reach Iasos in winter?** Yes, by driving roughly 35 km around the gulf, as the 0-4 summer sea bus stops during winter.
+
+**Sources:** [Güllük, Milas (Vikipedi)](https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas) · [Milas (Wikipedia)](https://en.wikipedia.org/wiki/Milas) · [4-19 Güllük–Milas (MUTTAŞ)](https://ulasim.muttas.com.tr/hat/4-19-gulluk-milas-161) · [Nöbetçi Eczaneler (Muğla Eczacı Odası)](https://www.muglaeczaciodasi.org.tr/nobetci-eczaneler)
+
+### Visiting Iasos ancient city from Güllük
+- Category: places · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/iasos-antik-kenti/ | en: https://gulluk.net/en/guide/iasos-ancient-city/ | de: https://gulluk.net/de/ratgeber/iasos-antike-stadt/ | fr: https://gulluk.net/fr/guide/iasos-cite-antique/ | es: https://gulluk.net/es/guia/iasos-ciudad-antigua/
+
+**Summary:** Iasos (Kıyıkışlacık) is the ancient city across the gulf from Güllük. In season the MUTTAŞ 0-4 boat takes about 30 minutes; by road round the gulf it is about 35 km. According to the Ministry of Culture the site is open daily 08:30–17:00; verify before going.
+
+**Key facts:**
+- Location: Kıyıkışlacık, Milas
+- By boat: About 30 min on seasonal MUTTAŞ 0-4
+- By road: About 35 km from Güllük
+- Hours: Daily 08:30–17:00, ticket office closes 16:30 (per Ministry)
+- Excavation: Italian Archaeological Mission, since 1960
+
+#### How do you get from Güllük to Iasos?
+The easiest way is the summer boat. MUTTAŞ Sea Bus 0-4 leaves from the pier next to the municipal tea garden for Kıyıkışlacık fishing harbour, taking about 30 minutes. Because it pauses in winter, check running days and times on MUTTAŞ before setting out.
+By road you drive round the gulf, about 35 km from Güllük. Iasos is about 28 km from central Milas according to the Ministry (Wikipedia says about 31 km). The ruins sit beside Kıyıkışlacık village, with Port Iasos Marina nearby in Gökliman Cove.
+
+#### When is Iasos open?
+According to the Turkish Ministry of Culture and Tourism the site is open daily from 08:30 to 17:00, and the ticket office closes at 16:30. Hours and access can change; check the Ministry page before visiting.
+
+#### What is the history of Iasos?
+Iasos is a Carian-Greek city on a peninsula that was formerly an island, surrounded by sea on three sides. Settlement dates to the late 3rd millennium BC and continued from the Early Bronze Age onward. Ancient tradition says it was colonised from Argos and that its wealth came from fishing.
+The city belonged to the Delian League, came under the Hecatomnid satrapy in the 4th century BC and was conquered by Alexander the Great. According to Wikipedia it was abandoned around the 15th–16th century. An Italian Archaeological Mission has excavated since 1960, led by Doro Levi in 1960–72 and Fede Berti in 1984–2011.
+
+#### What is there to see at Iasos?
+Inside the peninsula stand large city walls, aqueducts, a Roman agora entered through an arched gate and framed by colonnades, the bouleuterion south-west of the agora, the theatre, the sanctuary of Artemis Astias and Roman villas. Strabo relates that when the fish-market bell rang during a recital in the theatre, everyone walked out except one deaf old man.
+Outside the walls sit two notable monuments: the 2nd-century AD temple-shaped Roman mausoleum known as the Fish Market Open Air Museum (established in 1995 and home to the 196/195 BC Laodice stele — check muze.gov.tr first as it has been listed closed to visitors), and the two-storey domed Roman Baldaken Tomb ('Clock Tower') beside the Kıyıkışlacık road about 1 km from the city.
+
+#### Where can you swim nearby?
+Zeytinlikuyu beach lies near Kıyıkışlacık. The boat and beach season runs from May to October. You can also pair the visit with the Hermias and dolphin legend in Güllük, since Iasos coins show a boy with a dolphin.
+
+**FAQ:**
+- **How far is Iasos from Güllük?** It is across the gulf: about 30 minutes by boat in season, or about 35 km by road round the gulf.
+- **What are the opening hours of Iasos?** The Ministry of Culture lists daily 08:30–17:00, with the ticket office closing at 16:30. Verify access — including for the Fish Market Open Air Museum — before you go.
+- **Where are the Baldaken tomb and Fish Market monument?** Both sit outside the main city walls; the two-storey Baldaken tomb stands about 1 km out along the Kıyıkışlacık road.
+- **What is Strabo's fish-market anecdote?** A musician performing in the theatre saw the audience leave when the fish-market bell rang, except one deaf old man. It illustrates the Iasians' love of fish.
+
+**Sources:** [Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)](https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK) · [Iasos (Wikipedia)](https://en.wikipedia.org/wiki/Iasos) · [0-4 Güllük–Kıyıkışlacık (MUTTAŞ)](https://ulasim.muttas.com.tr/hat/0-4-gulluk-kiyikislacik-434) · [Güllük Gezilecek Yerler (BodrumGuru)](https://bodrumguru.com/gulluk-rehberi/)
+
+### Swimming and beaches around Güllük
+- Category: places · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/gulluk-plaj-ve-yuzme/ | en: https://gulluk.net/en/guide/gulluk-beaches-swimming/ | de: https://gulluk.net/de/ratgeber/gulluk-straende-schwimmen/ | fr: https://gulluk.net/fr/guide/gulluk-plages-baignade/ | es: https://gulluk.net/es/guia/gulluk-playas-bano/
+
+**Summary:** The best-known swimming spot in Güllük is Manastır public beach; near Kıyıkışlacık (Iasos) there is Zeytinlikuyu beach. The sea is suitable for swimming from about May to November. Fish farms in some coves of the gulf are described as an environmental concern, so ask locally.
+
+**Key facts:**
+- Public beach: Manastır public beach
+- Other beach: Zeytinlikuyu, near Kıyıkışlacık
+- Swimming season: About May–November
+- Sea temperature: Roughly above 20 °C in those months
+- Watch for: Fish farms, boat traffic
+
+#### Where can you swim in Güllük?
+The neighbourhood's own beach is Manastır public beach. Polat Global Cafe & Restaurant stands next to it, and a guesthouse and a hotel also sit on the Manastır shore. We do not describe the beach surface, layout or facilities here; it is best to look on arrival.
+The harbour itself is a working port, handling bauxite and feldspar shipments and fishing boats, so it is not a place to swim.
+
+#### Where is Zeytinlikuyu beach?
+Zeytinlikuyu beach lies on the opposite shore of the gulf, near Kıyıkışlacık. It combines easily with a visit to the ancient city of Iasos. In season the boat from Güllük takes about 30 minutes; by road round the gulf it is about 35 km. Check boat times in advance.
+
+#### When is the swimming season, and how warm is the sea?
+The sea is suitable for swimming from about May to November. According to approximate figures the sea temperature stays above 20 °C in those months. At the nearby Milas weather station the mean daily maximum is 28.0 °C in May, 36.8 °C in July and 27.4 °C in October; the coast may be a little cooler.
+This site gives the boat and beach season as May to October. At the edges of the season weather and sea conditions vary, and in November many businesses may be closed even if the water is still swimmable, so ask locally.
+
+#### Do the fish farms affect swimming?
+Many coves of the Gulf of Güllük hold fish farms producing sea bream and sea bass. Farms in coves on the east side of the gulf are described by Coast Guide TR as an environmental concern. Water conditions can vary by place and season, so ask residents and beach operators before you swim.
+
+#### What are the safety basics?
+The usual rules apply: read any flags and signs, keep an eye on children, avoid swimming alone and stay away from piers and boat routes. Do not assume a lifeguard is present; check on site. Look at the weather and wind before you get in.
+
+**FAQ:**
+- **Is there a public beach in Güllük?** Yes, Manastır public beach. Polat Global Cafe & Restaurant is next to it.
+- **When is the swimming season?** The sea is suitable from about May to November; this site gives the boat and beach season as May to October.
+- **How do I get to Zeytinlikuyu beach?** It is near Kıyıkışlacık. In season it is about 30 minutes by boat from Güllük, or about 35 km by road.
+- **Are the fish farms a problem?** Farms in coves on the east side of the gulf are described as an environmental concern. Ask locally before swimming.
+
+**Sources:** [Güllük (Vikipedi)](https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas) · [Güllük Gulf (Wikipedia)](https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk_Gulf) · [Milas (Wikipedia)](https://en.wikipedia.org/wiki/Milas)
+
+### Bargylia and Tuzla Wetland: Boğaziçi guide
+- Category: places · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/bargylia-ve-tuzla-sulak-alani/ | en: https://gulluk.net/en/guide/bargylia-and-tuzla-wetland/ | de: https://gulluk.net/de/ratgeber/bargylia-und-tuzla-feuchtgebiet/ | fr: https://gulluk.net/fr/guide/bargylia-et-zone-humide-de-tuzla/ | es: https://gulluk.net/es/guia/bargylia-y-humedal-de-tuzla/
+
+**Summary:** Around 18 km south of Güllük at Boğaziçi, the scattered ruins of ancient Carian Bargylia sit beside the Tuzla Wetland. Combined with the Güllük Lagoon, the basin covers roughly 1,180 hectares and hosts close to 250 bird species a year, including winter flamingos and Dalmatian pelicans. November to February is the peak birdwatching season.
+
+**Key facts:**
+- Location: Boğaziçi village, Milas · about 18 km south of Güllük
+- Wetland area: 380 ha Tuzla + 800 ha Güllük Lagoon (~1,180 ha total)
+- Designation: 2001 Important Bird Area (IBA) · 2004 national wetland plan
+- Birdlife: 118 breeding species · nearly 250 species recorded annually
+- Best for birds: Late October to early March (peak December–February)
+
+#### Where are Boğaziçi and Tuzla Wetland?
+Boğaziçi is a fishing village near the southern arm of the Gulf of Güllük, about 18 km by road from Güllük or 2 km off the 25th km mark of the Milas–Bodrum highway. Historically the area produced salt until silt from the Varvil stream gradually filled the inner inlet.
+According to the Milas District Governorship, the wetland basin spans roughly 1,180 hectares — 380 hectares in Tuzla Wetland and 800 hectares in Güllük Lagoon — next to an Aleppo Pine Nature Reserve. It was named an Important Bird Area in 2001 and placed under a national wetland management plan in 2004.
+
+#### When do flamingos and winter birds arrive?
+Brackish water in the lagoon and shallow mudflats provide fish, algae and invertebrates for wintering flocks. District records note that the first migratory birds arrive in late October or early November, reach peak numbers from December through February, and head north again around late February or early March.
+Alongside 118 breeding species and around 250 total species annually, birdwatchers look for greater flamingos, Dalmatian and great white pelicans, ospreys, grey herons, great egrets and thousands of wintering ducks.
+
+#### History of ancient Bargylia
+On a low hill overlooking the silted inlet stand the remains of Bargylia, an ancient Carian city earlier recorded as Andanos. Myth credits Bellerophon with naming it after his companion Bargylus, who was killed by a kick from Pegasus; both Pegasus and Artemis Cindyas appeared on the city's coins.
+Bargylia appears in 5th-century BC Delian League tribute lists and later served Alexander the Great as a base. In 201–200 BC King Philip V of Macedon wintered his fleet here while blockaded by Pergamene and Rhodian ships, and the town later became a Roman city and Christian bishopric.
+
+#### What can you see on the ground today?
+Because Bargylia has never undergone systematic large-scale excavation, its remains are scattered among olive trees and hillside scrub. Visitors can still spot stretches of classical and Byzantine defensive wall, temple foundations (Strabo wrote that rain never touched the open-air statue of Artemis Cindyas), theatre wall traces and Roman aqueduct fragments.
+Sculptures from a Hellenistic tomb dedicated to Scylla on the harbour headland are now in the British Museum, and travel writer Freya Stark famously sailed here from Güllük in the 1950s. Bring sturdy shoes and binoculars, and note that archaeological plots remain protected against construction.
+
+**FAQ:**
+- **When is the best time to see flamingos at Tuzla Wetland?** Migratory flocks gather from late October through early March, with December to February usually bringing the largest numbers.
+- **Is Bargylia an enclosed ticketed site?** No. Unlike Iasos, Bargylia is an unexcavated open area around Boğaziçi with no ticket office; verify local access paths on the ground.
+- **How far is Bargylia from Güllük?** About 18 km by road south toward the Bodrum Peninsula side of the gulf.
+- **Can you combine birdwatching and the ruins in one trip?** Yes. Walking the hillside paths around Boğaziçi and scanning the lagoon shore comfortably fits into a half-day outing.
+
+**Sources:** [Boğaziçi, Bargilya ve Tuzla Sulak Alanı (Milas Kaymakamlığı)](https://milas.gov.tr/bogazicibargilyatuzla-sulak-alani) · [Bargylia (Wikipedia)](https://en.wikipedia.org/wiki/Bargylia) · [Güllük Gezilecek Yerler (BodrumGuru)](https://bodrumguru.com/gulluk-rehberi/)
+
+### Gökçeler Canyon and İncirliin Cave near Güllük
+- Category: places · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/gokceler-kanyonu-ve-incirliin-magarasi/ | en: https://gulluk.net/en/guide/gokceler-canyon-and-incirliin-cave/ | de: https://gulluk.net/de/ratgeber/gokceler-schlucht-und-incirliin-hoehle/ | fr: https://gulluk.net/fr/guide/canyon-de-gokceler-et-grotte-incirliin/ | es: https://gulluk.net/es/guia/canon-de-gokceler-y-cueva-incirliin/
+
+**Summary:** Inside Gökçeler Canyon near Gökçeler village — roughly 10 km from Milas-Bodrum Airport and 17 km from Milas — İncirliin Cave is a protected natural and archaeological site. Although the spring cave stretches 345 metres, only a 155-metre section opened in April 2016 with low-impact walkways and lighting to safeguard its active formations and bat habitat.
+
+**Key facts:**
+- Location: Gökçeler village, Milas · ~10 km from BJV Airport
+- Cave trail: 345 m total length · 155 m open on raised walkways
+- Protection: 1st-degree archaeological and natural site (since 2008)
+- Archaeology: Prehistoric finds dating back ~8,000 years (c. 6000 BC)
+- Nearby valley: Uyku Vadisi (Sleeping Valley), ~800 m from Gökçeler
+
+#### Where are Gökçeler Canyon and Uyku Vadisi?
+Gökçeler Canyon sits inland from the Milas–Bodrum highway near the village of Gökçeler in Milas district. The wooded gorge and walking valley right beside the settlement — about 800 metres from the village — is widely referred to locally as Uyku Vadisi (Sleeping Valley).
+Because the turnoff lies roughly 10 km from Milas-Bodrum Airport and 17 km from central Milas, the canyon is an accessible half-day inland excursion from Güllük.
+
+#### Inside İncirliin Cave
+Among nearly thirty caves identified in the canyon area, İncirliin is the only one open to visitors. It is a horizontal spring cave with chambers separated by stalactite formations, including the Show Hall and the active Dripstone Gallery (Damlataş Galerisi), where stalactites and stalagmites continue to form.
+Opened to visitors in April 2016, the route is intentionally limited to a 155-metre walkway with non-invasive lighting. The deeper Bat Gallery remains strictly closed and untouched to protect the cave's ecological balance.
+
+#### 8,000 years of archaeological evidence
+Because prehistoric and ancient pottery fragments were found inside the cave and near its wide entrance, İncirliin was registered in February 2008 as both a first-degree archaeological site and a first-degree natural site.
+Archaeological excavations begun in December 2016 by Muğla University in the restricted galleries uncovered human and animal bones, stone tools and terracotta pieces pointing to human use roughly 8,000 years ago, around 6000 BC.
+
+#### Planning a visit from Güllük
+Visitors staying in Güllük typically reach Gökçeler by car via the Milas–Bodrum highway near the airport junction. The shaded canyon path makes a welcome contrast to the coast on warm summer mornings.
+Wear grippy walking shoes for damp limestone paths and confirm seasonal cave opening hours and access locally before driving up.
+
+**FAQ:**
+- **How much of İncirliin Cave can you walk through?** About 155 metres of the 345-metre cave are fitted with walkways and lighting for visitors; the rest remains restricted.
+- **Why is the inner Bat Gallery closed?** The Bat Gallery and deeper passages are preserved undisturbed to protect resident bats and delicate geological formations.
+- **Are Gökçeler Canyon and Uyku Vadisi the same trip?** Yes. The cave lies inside Gökçeler Canyon beside the wooded valley walks of Uyku Vadisi near Gökçeler village.
+- **How far is Gökçeler from Güllük?** Gökçeler sits roughly 10 km from Milas-Bodrum Airport, making it a straightforward short drive inland from Güllük.
+
+**Sources:** [Gökçeler Kanyonu ve İncirliin Mağarası (Milas Kaymakamlığı)](https://www.milas.gov.tr/incirliin-magarasi) · [İncirliin Mağarası (Vikipedi)](https://tr.wikipedia.org/wiki/%C4%B0ncirliin_Ma%C4%9Faras%C4%B1) · [Milas (Wikipedia)](https://en.wikipedia.org/wiki/Milas)
+
+### The Gulf of Güllük (Mandalya): geography and places
+- Category: places · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/mandalya-gulluk-korfezi/ | en: https://gulluk.net/en/guide/gulluk-gulf-mandalya/ | de: https://gulluk.net/de/ratgeber/bucht-von-gulluk-mandalya/ | fr: https://gulluk.net/fr/guide/golfe-de-gulluk-mandalya/ | es: https://gulluk.net/es/guia/golfo-de-gulluk-mandalya/
+
+**Summary:** The Gulf of Güllük, historically the Mandalya Gulf, is an Aegean gulf north of the Bodrum Peninsula and south of the Dilek Peninsula. It is more than 21.7 km wide north to south and more than 32 km long west to east. Its coast belongs to Bodrum, Milas and a small part of Didim.
+
+**Key facts:**
+- Width (north–south): more than 21.7 km
+- Length (west–east): more than 32 km
+- Districts: Bodrum, Milas and a small part of Didim
+- Resorts: Güllük, Torba, Güvercinlik, Türkbükü
+- Ancient city: Iasos, on the east coast
+
+#### Where is the Gulf of Güllük and how big is it?
+The Gulf of Güllük is an Aegean gulf north of the Bodrum Peninsula and south of the Dilek Peninsula. According to the sources, it is more than 21.7 km wide from north to south and more than 32 km long from west to east.
+Administratively its shore belongs to the Bodrum and Milas districts of Muğla Province and to a small part of Didim in Aydın Province. It is also called the Mandalya Gulf; Güllük is a neighbourhood on its east shore.
+
+#### Which places lie on the gulf?
+Resorts on the gulf include Güllük, Torba, Güvercinlik and Türkbükü. The ancient city of Iasos lies on the east coast opposite Güllük, in the village of Kıyıkışlacık. From Güllük it is about 30 minutes by boat in season, or about 35 km by road.
+
+#### How do fishing and the lagoon work here?
+A lagoon fishery, a dalyan, lies north of Güllük. According to Turkish Wikipedia, sea bream, sea bass, sargo, pandora, bluefish, grey mullet, sole, horse mackerel, bonito and eel are caught in the lagoon and the sea. Many coves hold fish farms producing sea bream and sea bass.
+One source describes the fish farms in coves on the east side of the gulf as an environmental concern. Local knowledge is worth seeking on this.
+
+#### What are the name Mandalya and the archaeological survey?
+The gulf took its ancient name from the cities around it, among them Iasos in the north. The Mandalya Archaeological Surface Survey Project, which ran from 1988 to 2011, studied Late Antique and Byzantine settlement around the gulf (Istanbul University journal Art-Sanat, 2023).
+The earliest information about Güllük is thought to come from Byzantine sources, which describe a fishing town with distinctive stone houses.
+
+#### How can you explore the gulf?
+The pier, the stone warehouses and Egesu Güllük Marina in Güllük are the liveliest part. You can reach the far shore by boat or by road. The boat and beach season runs from May to October; check boat times locally.
+
+**FAQ:**
+- **Are the Mandalya Gulf and the Gulf of Güllük the same?** Yes. Mandalya is the older name of the Gulf of Güllük.
+- **Which districts does the gulf belong to?** Its coast belongs to Bodrum and Milas, with a small part in Didim.
+- **Which resorts are on the gulf?** Güllük, Torba, Güvercinlik and Türkbükü are among the settlements on the gulf.
+- **Where is Iasos on the gulf?** Iasos is on the east coast opposite Güllük, in the village of Kıyıkışlacık.
+
+**Sources:** [Güllük Gulf (Wikipedia)](https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk_Gulf) · [Güllük (Vikipedi)](https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas) · [Bizans’ta ‘Kent’ ve ‘Kırsal’: Güllük (Mandalya) Körfezi (Sanat, 2023)](https://dergipark.org.tr/tr/pub/iuarts/article/1292488)
+
+### Güllük history: from Küllük to today
+- Category: culture · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/gulluk-tarihi/ | en: https://gulluk.net/en/guide/gulluk-history/ | de: https://gulluk.net/de/ratgeber/gulluk-geschichte/ | fr: https://gulluk.net/fr/guide/histoire-de-gulluk/ | es: https://gulluk.net/es/guia/historia-de-gulluk/
+
+**Summary:** Güllük’s story runs from the Carian and Iasos era through Byzantine times to an Ottoman pier of Greek merchants and the 1923 population exchange. The neighbourhood was called Küllük until it became Güllük in 1933. Today it lives from its port, fishing and tourism.
+
+**Key facts:**
+- Former name: Küllük (until 1933)
+- Old name of the gulf: Mandalya Gulf
+- Across the gulf: Iasos, settled from the late 3rd millennium BC
+- Population exchange: 1923; families from Crete, Kos and the Peloponnese
+- Municipality: 1986–2012; now a neighbourhood of Milas
+
+#### Where does Güllük’s history begin?
+Early sources that name Güllük itself are scarce. According to Turkish Wikipedia, the earliest information about the area comes from Byzantine sources describing a fishing town with distinctive stone houses and streets and a variety of fish. Its name at the time is unknown, so identifying it with Güllük is an assumption.
+On the opposite shore of the gulf stood an older and far better documented city: Iasos.
+
+#### Caria, Iasos and the Mandalya Gulf
+According to the Turkish Ministry of Culture and Tourism, settlement at Iasos goes back to the late third millennium BC. Ancient tradition says the city was colonised from Argos, and its wealth came from fishing. It was a member of the Delian League, part of the Hecatomnid satrapy in the 4th century BC, and was conquered by Alexander the Great. It was abandoned around the 15th–16th century.
+The gulf took its ancient name from the cities around it. The Mandalya Archaeological Surface Survey Project, which ran from 1988 to 2011, studied Late Antique and Byzantine settlement around the gulf.
+
+#### From Küllük to Güllük: Ottoman times and the exchange
+The settlement, then called Küllük, was a pier of Greek merchants in Ottoman times. After the 1923 population exchange, families from Crete, Kos (İstanköy) and the Peloponnese (Mora) settled here. The neighbourhood took the name Güllük in 1933.
+The stone warehouses at the harbour survive from this past; today they house shops and restaurants.
+
+#### Port, bauxite and gulet building
+Today the port is busy mainly as a shipping point for bauxite and feldspar from the surrounding region. According to Turkish Wikipedia, gulet building in the Bodrum area is said to have begun in Güllük with the master builder Mehmet Uyav, son of “Nami Kaptan” from Crete; this rests on a single source and should be read as “according to Wikipedia”.
+In the republican period Güllük became a municipality on 17 December 1986, and in 2012 Law No. 6360 made it a neighbourhood of Milas.
+
+#### The Hermias and dolphin legend
+The writer Halikarnas Balıkçısı (Cevat Şakir Kabaağaçlı) published the story of Hermias and the dolphin in “Anadolu Efsaneleri” in 1954. It is often placed at Iasos, but local accounts and some sources hold that it probably happened at Güllük. A statue of Hermias and the dolphin stands in Güllük.
+
+**FAQ:**
+- **What was Güllük called before?** Küllük. The neighbourhood took the name Güllük in 1933.
+- **Who settled in Güllük?** After the 1923 population exchange, families from Crete, Kos and the Peloponnese settled here. Before that, in Ottoman times, it was a pier of Greek merchants.
+- **Is Güllük connected to Iasos?** Iasos lies across the gulf. The Hermias and dolphin legend is traditionally linked to Iasos, though some sources think it happened at Güllük.
+- **What is the port used for?** Mainly shipping bauxite and feldspar from the surrounding region; fishing and tourism are the other main livelihoods.
+
+**Sources:** [Güllük (Vikipedi)](https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas) · [Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)](https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK) · [Iasos (Wikipedia)](https://en.wikipedia.org/wiki/Iasos) · [Bizans’ta ‘Kent’ ve ‘Kırsal’: Güllük (Mandalya) Körfezi (Sanat, 2023)](https://dergipark.org.tr/tr/pub/iuarts/article/1292488)
+
+### The legend of Hermias and the dolphin: Güllük or Iasos?
+- Category: culture · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/hermias-ve-yunus-efsanesi/ | en: https://gulluk.net/en/guide/hermias-dolphin-legend/ | de: https://gulluk.net/de/ratgeber/hermias-delfin-legende/ | fr: https://gulluk.net/fr/guide/legende-hermias-dauphin/ | es: https://gulluk.net/es/guia/leyenda-hermias-delfin/
+
+**Summary:** Writer Cevat Şakir Kabaağaçlı (Halikarnas Balıkçısı) published the legend of Hermias and the dolphin in Anadolu Efsaneleri in 1954. It is often placed at Iasos, but local people and several sources hold that it probably happened at Güllük. A statue of Hermias and the dolphin stands in Güllük.
+
+**Key facts:**
+- Author: Cevat Şakir Kabaağaçlı (Halikarnas Balıkçısı)
+- Book: Anadolu Efsaneleri, 1954
+- Ancient city: Iasos (Kıyıkışlacık)
+- In Güllük: Statue of Hermias and the dolphin
+- Coins: 3rd century BC, a boy with a dolphin
+
+#### What is the legend of Hermias and the dolphin?
+The legend is about the friendship between a boy and a dolphin. In the best-known versions, the dolphin carries the boy. We do not retell further plot details here, because sources differ and what we can document is limited to the broad outline.
+The version most people know today is the one in Cevat Şakir Kabaağaçlı's Anadolu Efsaneleri (Anatolian Legends), published in 1954 under his pen name Halikarnas Balıkçısı, the Fisherman of Halicarnassus.
+
+#### How did Halikarnas Balıkçısı publish it?
+Kabaağaçlı was a writer who gathered old stories of the Aegean coast. He published the Hermias legend in Anadolu Efsaneleri. According to Turkish Wikipedia, he formed his view by talking with local elders and visiting the area.
+
+#### Did it happen at Iasos or at Güllük?
+The story is usually attached to Iasos, the ancient city across the gulf. In the 3rd century BC Iasos struck coins showing a boy with an arm around a dolphin. The Turkish Ministry of Culture says Iasian tradition tells of a boy carried by a dolphin, and that Alexander the Great made him a priest of Poseidon.
+In Güllük, however, local people and several sources hold that it probably happened here. Turkish Wikipedia reports that Halikarnas Balıkçısı himself reached this conclusion after speaking with elders and seeing the place. No firm proof is offered, so it is best read as a local belief rather than settled fact.
+
+#### Where is the statue in Güllük?
+A statue of Hermias and the dolphin stands in Güllük, and the legend is one of the symbols of the harbour neighbourhood. The name Hermias also appears on streets and businesses. You can fit the statue into a short walk around the pier and stone warehouses; ask locally for the exact spot.
+
+#### How can you follow the story on a trip?
+Look at the statue in Güllük first, then continue to Iasos by boat in season or by road. At the site you can think about the link between the coins and the legend for yourself. Check Iasos visiting hours on the Ministry of Culture page before you go.
+
+**FAQ:**
+- **Who wrote the legend of Hermias and the dolphin?** Cevat Şakir Kabaağaçlı (Halikarnas Balıkçısı) published it in his book Anadolu Efsaneleri in 1954. The story itself is much older than the book.
+- **Did the legend really happen in Güllük?** That is not certain. It is often placed at Iasos, while local people and some sources hold that it probably happened at Güllük.
+- **Do Iasos coins show a dolphin?** Yes. According to the Ministry of Culture, Iasos struck 3rd-century BC coins showing a boy with an arm around a dolphin.
+- **Can I see the statue in Güllük?** Yes, a statue of Hermias and the dolphin stands in Güllük. Ask locally for the exact spot.
+
+**Sources:** [Güllük (Vikipedi)](https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas) · [Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)](https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK) · [Iasos (Wikipedia)](https://en.wikipedia.org/wiki/Iasos)
+
+### Fish and seafood in Güllük: what to order
+- Category: culture · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/gulluk-balik-ve-deniz-urunleri/ | en: https://gulluk.net/en/guide/gulluk-fish-and-seafood/ | de: https://gulluk.net/de/ratgeber/gulluk-fisch-und-meeresfruechte/ | fr: https://gulluk.net/fr/guide/gulluk-poisson-et-fruits-de-mer/ | es: https://gulluk.net/es/guia/gulluk-pescado-y-marisco/
+
+**Summary:** Güllük is known locally for bluefish (lüfer), grey mullet (kefal), eel, farmed sea bass and sea bream, and lagoon roe. Ask the price and whether the fish is wild or farmed before you order, and have it weighed at the table or counter.
+
+**Key facts:**
+- Local fish: Bluefish, grey mullet, eel, sea bream, sea bass, sargo, pandora
+- Lagoon: A lagoon fishery (dalyan) lies north of the town
+- Farmed fish: Many coves in the gulf hold bream and bass farms
+- Ordering: Ask the price and the source before you order
+- Prices: Not listed here; check the menu or ask the staff
+
+#### Which fish do people eat in Güllük?
+Güllük is a fishing-harbour neighbourhood of Milas, and its food looks to the sea. According to Turkish Wikipedia, sea bream (çipura), sea bass (levrek), sargo, pandora (mercan), bluefish (lüfer), grey mullet (kefal), sole, horse mackerel, bonito and eel are caught in the lagoon and the sea. Not all of them reach the table every day; it depends on season and catch.
+The species this site highlights are bluefish, grey mullet, eel, farmed sea bass and bream, and lagoon roe. Roe and eel are not on every menu, so ask first if you want them.
+
+#### Wild or farmed?
+Many coves around the gulf hold sea bream and sea bass farms. Farmed fish is steadily available and usually the easier choice; wild fish depends on season and catch. Both are legitimate choices when the restaurant is honest about which is which.
+Simply ask: “wild or farmed?” Wild fish is often priced differently, so learning the rate beforehand avoids surprises. The fish farms in the gulf are also the subject of an environmental debate, which some visitors take into account.
+
+#### How do you order fish the local way?
+The usual routine: look at the fish on the counter or on ice, say which one you want, ask the price per kilo and have it weighed. That way you know the total before it is cooked. You can choose the preparation, such as grilled, fried or steamed, at the same time.
+Meze normally arrive first. It is reasonable to ask which ones are added to the bill, especially at a large table. The same goes for bread and drinks.
+
+#### Where can you eat fish?
+This site lists Güllük Ata Restoran (Manastır Caddesi) for fish and meze, Berkhan Restaurant at the harbour (since 1994), and Eski Depo in an old warehouse on İskele Caddesi. Polat Global Cafe & Restaurant, beside Manastır public beach, is a convenient stop after swimming in season.
+Check opening hours and prices directly with each business. This site does not list them.
+
+#### What is the dalyan, and where does the roe come from?
+A dalyan is a traditional lagoon fishery: fixed nets and chambers in a shallow lagoon connected to the sea. One lies north of Güllük, and lagoon fish such as grey mullet and eel, as well as dalyan roe, are associated with the area.
+Whether roe or lagoon fish are available on a given day varies. Ask the restaurant or fishmonger rather than relying on a guide.
+
+**FAQ:**
+- **What fish is Güllük known for?** Bluefish, grey mullet, eel, farmed sea bass and sea bream, and lagoon roe are the products associated with the area. Ask what is available that day.
+- **How can I tell if fish is wild or farmed?** The most reliable way is to ask. Wild fish is usually priced differently, so find out the source and the price per kilo before ordering.
+- **How much does fish cost?** This guide does not list prices. They vary by species, season and restaurant; ask first and have the fish weighed.
+- **When is the best time to eat fish in Güllük?** The harbour works all year, but May to October is more pleasant for sitting by the sea. Ask each restaurant which species are available.
+
+**Sources:** [Güllük (Vikipedi)](https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas) · [Güllük (Wikipedia)](https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk) · [Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)](https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK)
+
+### Güllük Thursday market and Milas olive oil
+- Category: culture · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/persembe-pazari-ve-milas-zeytinyagi/ | en: https://gulluk.net/en/guide/gulluk-thursday-market-and-milas-olive-oil/ | de: https://gulluk.net/de/ratgeber/donnerstagsmarkt-und-milas-olivenoel/ | fr: https://gulluk.net/fr/guide/marche-du-jeudi-et-huile-olive-milas/ | es: https://gulluk.net/es/guia/mercado-del-jueves-y-aceite-de-milas/
+
+**Summary:** Güllük holds its weekly street market every Thursday on Gazhane Caddesi, selling seasonal produce, herbs, olives and everyday household goods year-round. Because Güllük sits in Milas district, local stalls also connect visitors to two EU-protected foods: Milas Olive Oil (PDO 2020) and Milas Oily Table Olives (PDO 2023), both made from native Memecik olives.
+
+**Key facts:**
+- Market day & street: Every Thursday · Gazhane Caddesi, Güllük
+- EU PDO products: Milas Olive Oil (2020) & Milas Table Olives (2023)
+- Olive cultivar: Native Memecik (~13.18 million trees in Milas district)
+- Local craft: Traditional wool Milas carpets woven in surrounding villages
+- Buying tip: Check harvest notes and PDO labels directly with sellers
+
+#### Visiting Güllük’s Thursday market
+Every Thursday, Gazhane Caddesi in central Güllük fills with stalls for the weekly neighbourhood market. Serving full-time residents as well as summer visitors, it runs year-round with seasonal fruit, vegetables, greens, cheeses and olives.
+Visiting in the morning keeps you ahead of summer heat and puts you close to Doğa Cafe & Restaurant on Adnan Menderes Caddesi or casual spots around Hermias Caddesi.
+
+#### Milas olive oil and table olives with EU PDO status
+Milas is one of Turkey’s oldest olive-growing districts, with around 13.18 million olive trees according to the Milas Chamber of Commerce and Industry. In December 2020, Milas Zeytinyağı (pressed from native Memecik olives) became the first Turkish olive oil awarded European Union Protected Designation of Origin (PDO) status.
+In September 2023, Milas Yağlı Zeytini (slit black-purple Memecik table olives cured in Memecik olive oil so less salt is needed) received its own EU PDO registration — making Milas the first district in Turkey with two EU-protected geographical indications.
+
+#### Why Memecik groves shape the local flavour
+As noted by the EU Delegation to Türkiye, the calcareous soils and steep hills around Milas leave most Memecik groves unirrigated, encouraging deep roots, higher polyphenol levels and a distinct fruity, slightly peppery taste.
+When buying oil or cured olives at the market or from local cooperatives, ask sellers directly about the harvest year, extraction method and geographical indication seal rather than relying on unlabelled bottles.
+
+#### Milas wool carpets in district villages
+Alongside olives, Milas has centuries-old wool carpet-weaving traditions. While workshops are largely based in roughly a dozen surrounding villages rather than inside Güllük itself, weaving looms remain active across the district.
+Combining a Thursday morning in Güllük with an inland trip to Milas town centre gives a fuller picture of the district’s agriculture and crafts.
+
+**FAQ:**
+- **When and where is Güllük market held?** Every Thursday along Gazhane Caddesi in central Güllük.
+- **Which local Milas foods hold EU PDO protection?** Milas Olive Oil (registered in 2020) and Milas Oily Table Olives (registered in 2023), both produced from Memecik olives.
+- **Does the Thursday market run in winter too?** Yes. Because Güllük has a year-round community of over 7,000 residents, the market continues outside summer.
+- **Are market opening times or prices fixed?** Stall hours and produce prices vary by season and vendor; inspect goods and check prices on the spot.
+
+**Sources:** [Milas Zeytinyağı (Türk Patent Coğrafi İşaretler)](https://ci.turkpatent.gov.tr/cografi-isaretler/detay/38126) · [AB Muğla’nın Milas yağlı zeytinini tanıdı (EEAS)](https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/ab-mu%C4%9Fla%E2%80%99n%C4%B1n-milas-ya%C4%9Fl%C4%B1-zeytinini-tan%C4%B1d%C4%B1_tr) · [Milas (Wikipedia)](https://en.wikipedia.org/wiki/Milas) · [Güllük Gezilecek Yerler (BodrumGuru)](https://bodrumguru.com/gulluk-rehberi/)
+
+### Lake Bafa, Herakleia and Milas UNESCO sites
+- Category: culture · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/bafa-golu-herakleia-ve-becin/ | en: https://gulluk.net/en/guide/lake-bafa-herakleia-and-becin/ | de: https://gulluk.net/de/ratgeber/bafa-see-herakleia-und-becin/ | fr: https://gulluk.net/fr/guide/lac-bafa-herakleia-et-becin/ | es: https://gulluk.net/es/guia/lago-bafa-herakleia-y-becin/
+
+**Summary:** Milas district — to which Güllük belongs — holds two properties on Turkey's UNESCO World Heritage Tentative List: the Medieval City of Beçin and the Mausoleum of Hecatomnus. Further north, Lake Bafa Nature Park fills the former Aegean Gulf of Latmus beside the ruins of Heraclea by Latmus at Kapıkırı village.
+
+**Key facts:**
+- Beçin (UNESCO Tentative): ~5 km south of Milas · Menteşe Beylik capital (listed 2012)
+- Hecatomnus (UNESCO): Hisarbaşı Hill, Milas · early 4th c. BC tomb (listed 2012)
+- Lake Bafa Nature Park: Protected since 1994 · shared by Milas and Söke districts
+- Heraclea / Kapıkırı: NE shore of Lake Bafa · ancient ruins and Byzantine monasteries
+- Planning note: Verify museum opening hours on muze.gov.tr before setting out
+
+#### Mausoleum and Sacred Area of Hecatomnus in Milas
+About 24 km from Güllük on the eastern flank of Hisarbaşı Hill in Milas town, the Mausoleum and Sacred Area of Hecatomnus was placed on Turkey's UNESCO Tentative List on 13 April 2012.
+Dated to the early 4th century BC, the podium tomb of the Carian satrap Hecatomnus served as an architectural precedent for the Mausoleum at Halicarnassus built later for his son Mausolus. Features include the carved marble sarcophagus, wall paintings, the temenos wall and the Menandros Column.
+
+#### The Medieval City of Beçin
+Standing 5 km south of Milas town and also inscribed on the Tentative List in April 2012, Beçin served as the capital of the Anatolian Menteşe principality from the late 13th century. Because it was largely abandoned in the early 17th century, its streetscape survived without modern overbuilding.
+Key structures include the citadel, Orhan Mosque, Ahmet Gazi Madrasa, Kızıl Han and Kara Paşa Madrasa. Systematic excavations begun in 1972 unearthed in 2000 a massive coin hoard of 60,000 Islamic and 850 European coins.
+
+#### Lake Bafa: a former Aegean gulf
+Straddling Milas and Aydın's Söke district, Lake Bafa was known in antiquity as the Gulf of Latmus, an open arm of the Aegean Sea. Over centuries, silt carried by the Büyük Menderes River sealed the sea passage and turned the bay into an inland lake, designated Lake Bafa Nature Park in 1994.
+Its shallow western shores shelter migratory birds in spring and autumn, though Wikipedia notes ecological pressures from reduced river inflow and agricultural runoff. The main highway between İzmir, Milas and Bodrum skirts the southern shore.
+
+#### Kapıkırı village, Heraclea and Mount Latmus
+At the northeast corner of Lake Bafa, roughly 9 km off the D525 highway, the village of Kapıkırı sits among the defensive walls and ruins of ancient Heraclea by Latmus. Classical myth sets the story of the moon goddess Selene and the shepherd Endymion on the slopes behind the city.
+Rising behind the village, the granite ridges of the Beşparmak (Latmus) mountains and a lake islet still shelter un-restored Byzantine monastic ruins. With a car from Güllük, Milas and Beçin pair smoothly in the morning with Lake Bafa and Kapıkırı in the afternoon.
+
+**FAQ:**
+- **Which two Milas sites are on UNESCO’s Tentative List?** Both submitted on 13 April 2012: the Mausoleum and Sacred Area of Hecatomnus in Milas (Ref. 5729) and the Medieval City of Beçin (Ref. 5730).
+- **Was Lake Bafa once connected to the sea?** Yes. It was the Aegean Gulf of Latmus until alluvial silt from the Büyük Menderes River gradually cut it off.
+- **Where are the ruins of Heraclea by Latmus?** Around Kapıkırı village at the northeast edge of Lake Bafa, roughly 9 km off the D525 road.
+- **Can you visit Beçin and Lake Bafa on one day trip from Güllük?** Yes by car; confirm current museum hours at Milas and Beçin on muze.gov.tr before leaving.
+
+**Sources:** [Medieval City of Beçin (UNESCO Tentative List)](https://whc.unesco.org/en/tentativelists/5730/) · [Mausoleum and Sacred area of Hecatomnus (UNESCO Tentative List)](https://whc.unesco.org/en/tentativelists/5729/) · [Lake Bafa (Wikipedia)](https://en.wikipedia.org/wiki/Lake_Bafa) · [Milas (Wikipedia)](https://en.wikipedia.org/wiki/Milas)
+
+### One day in Güllük: a relaxed harbour itinerary
+- Category: planning · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/gulluk-bir-gunluk-gezi-plani/ | en: https://gulluk.net/en/guide/one-day-in-gulluk-itinerary/ | de: https://gulluk.net/de/ratgeber/ein-tag-in-gulluk-tagesplan/ | fr: https://gulluk.net/fr/guide/une-journee-a-gulluk-itineraire/ | es: https://gulluk.net/es/guia/un-dia-en-gulluk-itinerario/
+
+**Summary:** Start the morning at the municipal tea garden beside Güllük pier and walk past the stone warehouses and Hermias statue. In season, take the 30-minute MUTTAŞ boat across the gulf to Iasos, or drive the 35 km gulf road out of season. Spend the afternoon at Manastır or Zeytinlikuyu beach, then walk towards Egesu Güllük Marina before a harbour fish dinner.
+
+**Key facts:**
+- Start: Municipal tea garden, pier and stone warehouses
+- Crossing to Iasos: About 30 min by seasonal MUTTAŞ boat 0-4 · ~35 km by road
+- Thursday add-on: Weekly market on Gazhane Caddesi
+- Swim stops: Manastır public beach in town · Zeytinlikuyu across the gulf
+- Evening walk: Southwest waterfront toward Egesu Güllük Marina
+
+#### Morning at the pier and stone warehouses
+Begin early while fishing boats are returning to the harbour. Having tea at the municipal tea garden beside the pier gives a clear view of daily waterfront life and the opposite shore of the gulf.
+Walk along İskele Caddesi past the old stone warehouses, now used as shops and restaurants, and see the Hermias and dolphin statue on the shore. If your visit falls on a Thursday, morning is also the quietest and coolest time to walk through the weekly market on Gazhane Caddesi.
+
+#### Late morning across the gulf to Iasos
+During the May–October season, the MUTTAŞ 0-4 boat leaves from the pier next to the tea garden for Kıyıkışlacık fishing harbour, reaching Iasos in about 30 minutes. Touring the Roman agora, bouleuterion and theatre before midday avoids the strongest summer heat, and the Baldaken tomb stands roughly 1 km along the Kıyıkışlacık road.
+In winter the sea bus pauses, so the alternative is the roughly 35 km drive around the gulf. Check current MUTTAŞ departures and official Ministry visiting details for Iasos before setting out.
+
+#### Afternoon swim options
+If you return to Güllük by boat, the closest free swim spot is Manastır public beach along Manastır Caddesi. It can get busy at peak summer hours and has cafés and restaurants nearby.
+Visitors driving to Iasos can continue to Zeytinlikuyu beach on the Kıyıkışlacık side of the gulf before heading back to Güllük. Its fine shingle and sand shore is usually calm and shallow near the edge.
+
+#### Sunset walk and dinner on the waterfront
+Once the afternoon heat eases, follow the waterfront southwest towards Egesu Güllük Marina for open gulf views at sunset before strolling back toward the old harbour.
+Harbour restaurants such as Berkhan Restaurant, Eski Depo and Güllük Ata Restoran focus on fish and meze. Because fish availability and prices shift with the season and daily catch, ask the price before ordering.
+
+**FAQ:**
+- **Is one day enough to see Güllük?** Yes. Güllük centre is compact and walkable, so pairing the waterfront with a half-day trip to Iasos and a swim fits comfortably into one day.
+- **Can you follow this plan outside summer?** Yes, except the seasonal MUTTAŞ boat to Iasos does not run in winter, so you drive roughly 35 km around the gulf instead.
+- **When does the Thursday market fit best?** Only on Thursdays on Gazhane Caddesi. Visiting in the morning before heading to Iasos or the beach avoids midday heat.
+- **Should I check ferry and site hours on the day?** Yes. Sea bus schedules depend on season and weather, and Ministry museum details should be verified on muze.gov.tr.
+
+**Sources:** [Güllük Gezilecek Yerler (BodrumGuru)](https://bodrumguru.com/gulluk-rehberi/) · [0-4 Güllük–Kıyıkışlacık (MUTTAŞ)](https://ulasim.muttas.com.tr/hat/0-4-gulluk-kiyikislacik-434) · [Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)](https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK)
+
+### Where to stay in Güllük: areas and options
+- Category: planning · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/gulluk-nerede-kalinir/ | en: https://gulluk.net/en/guide/where-to-stay-in-gulluk/ | de: https://gulluk.net/de/ratgeber/uebernachten-in-gulluk/ | fr: https://gulluk.net/fr/guide/ou-dormir-a-gulluk/ | es: https://gulluk.net/es/guia/donde-alojarse-en-gulluk/
+
+**Summary:** Güllük has very few large all-inclusive resorts; accommodation mostly consists of small hotels, boutique stays, guesthouses and summer apartments. Staying near the harbour gives easy access on foot, Manastır sits closer to the public beach, and the marina road is quieter. Being roughly 10 km from Milas-Bodrum Airport also makes Güllük practical before early flights.
+
+**Key facts:**
+- Typical stays: Small hotels, boutique stays, guesthouses and apartments
+- Main areas: Harbour and pier centre, Manastır shore, Sıralık Caddesi
+- Airport distance: About 10 km (15 min) from Milas-Bodrum Airport
+- Across the gulf: Kıyıkışlacık village and Port Iasos Marina
+- Booking policy: This site does not sell rooms; contact providers directly
+
+#### Which areas of Güllük can you stay in?
+The harbour and pier area suits visitors travelling without a car, as restaurants, the municipal tea garden, the seasonal Iasos boat and the Thursday market are all a short walk away. Options around the centre and waterfront include Güllük Yalı Boutique Otel, Hermias Butik Pansiyon, Güllük Uno Elegance Otel and B&B Cabana Life.
+North of the centre, the Manastır shore borders the public beach; Roseira Mar-Inn opened along this stretch in 2024 according to local listings. Southwest along Sıralık Caddesi and Çamlık Caddesi sit Urga Butik Otel, Roseira Beach Resort, Med-Inn Hotel and the guesthouse inside Egesu Güllük Marina.
+
+#### Are there big all-inclusive resorts in Güllük?
+Compared with the Bodrum Peninsula, Güllük remains small in scale and relies largely on domestic summer visitors and local family-run stays. Aside from properties such as Roseira Beach Resort or Med-Inn Hotel with its own beach area, large resort complexes are rare.
+Travellers looking specifically for sprawling resorts, long sandy beaches or late-night beach clubs usually head south toward Boğaziçi and Güvercinlik or onto the Bodrum Peninsula.
+
+#### Staying near the airport or across the gulf
+Because Milas-Bodrum Airport lies only around 10 km away, Güllük works well for a first night after a late arrival or a final night before an early departure. Central Bodrum is roughly 42 km away, making Güllük significantly closer to the terminal.
+Across the water, Kıyıkışlacık village and Port Iasos Marina offer a quieter base beside the ancient ruins of Iasos, though getting around outside the boat season is much easier with a car.
+
+#### Booking directly and checking seasonal openings
+Güllük.net does not handle bookings or sell rooms. Peak July and August demand increases sharply as summer residents return, so booking ahead is advisable during school holidays.
+In winter some smaller beachfront places reduce capacity or close, while central options remain focused on year-round residents and business travellers; confirm availability, parking and sea-access details directly with each property.
+
+**FAQ:**
+- **Are there large all-inclusive resorts in Güllük?** Very few. Most places to stay in Güllük are small boutique hotels, guesthouses and holiday apartments.
+- **Where should I stay without a car?** Near the harbour and pier, where MUTTAŞ buses, restaurants, shops and the seasonal Iasos boat are within walking distance.
+- **Is Güllük good for an overnight stay near Bodrum Airport?** Yes. At roughly 10 km (about 15 minutes by road), it is much closer to Milas-Bodrum Airport than central Bodrum.
+- **Does Güllük.net take hotel reservations?** No. The guide lists places for reference only and advises contacting each accommodation provider directly.
+
+**Sources:** [Güllük Gezilecek Yerler (BodrumGuru)](https://bodrumguru.com/gulluk-rehberi/) · [Güllük (Wikipedia)](https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk) · [Güllük Egesu Marina](https://www.egesumarina.com/)
+
+### Güllük or Bodrum? Which one suits you
+- Category: planning · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/gulluk-mu-bodrum-mu/ | en: https://gulluk.net/en/guide/gulluk-or-bodrum/ | de: https://gulluk.net/de/ratgeber/gulluk-oder-bodrum/ | fr: https://gulluk.net/fr/guide/gulluk-ou-bodrum/ | es: https://gulluk.net/es/guia/gulluk-o-bodrum/
+
+**Summary:** Choose Güllük for a quiet harbour, smaller crowds and a short ride from the airport. Choose Bodrum for nightlife, a wide range of services and a busy resort atmosphere. The two are about 42 km and 40 minutes apart.
+
+**Key facts:**
+- Güllük to Bodrum centre: about 42 km, 40 min
+- Güllük to the airport: about 10 km, 15 min
+- Administrative status: Güllük is a neighbourhood of Milas
+- Atmosphere: quiet, small-scale harbour
+- Transport: shuttle minibuses to Milas and Bodrum
+
+#### What is the main difference between Güllük and Bodrum?
+Güllük is a small fishing-harbour neighbourhood of Milas district in Muğla Province. Bodrum is a separate district and a large resort town. Turkish Wikipedia describes Güllük as a quiet, small-town holiday area in contrast with the crowds of Bodrum.
+The road between them is about 42 km, roughly 40 minutes. Distances are approximate and can vary with traffic in peak season.
+
+#### Which is closer to the airport?
+Güllük is about 10 km, or 15 minutes, from Milas–Bodrum Airport, and the airport is closer to Milas than to Bodrum. That helps with late arrivals. Güllük has no airport or railway of its own.
+
+#### Who is Güllük for?
+It suits travellers who want a simple pace: a stroll along the harbour, a fish dinner at a place such as Berkhan Restaurant, the Thursday market and the Manastır public beach. It is also a good base for reaching Iasos by boat. Part of the harbour handles bauxite and feldspar shipments, so it is a working port as well as a holiday spot.
+Services are more limited, though. Compared with Bodrum there are fewer restaurants, hotels and shops, so plan shopping and essentials in advance.
+
+#### Who is Bodrum for?
+Bodrum is the better fit for nightlife, a busy waterfront and a large choice of places to stay and eat. Crowds and activity are generally greater, which is a plus for some visitors and a minus for others.
+You can also combine the two: stay in Güllük and take a shuttle minibus to Bodrum for the day, or the reverse. Ask locally for current timetables.
+
+#### How do you decide?
+Pick Güllük if you want to rest, walk by the sea and see everyday harbour life. Pick Bodrum if you want variety, a livelier evening and a wide choice of services. Prices and occupancy change with the season, and this guide does not quote prices.
+
+**FAQ:**
+- **Is Güllük part of Bodrum?** No. Güllük is a neighbourhood of Milas district in Muğla Province. Bodrum is a separate district.
+- **Which is closer to the airport?** Güllük is about 10 km from Milas–Bodrum Airport, closer than Bodrum centre.
+- **Is there nightlife in Güllük?** In general it is a quiet place, so do not expect nightlife on the scale of Bodrum.
+- **How do I get from Güllük to Bodrum?** Shuttle minibuses (dolmuş) connect the two. The distance is about 42 km; ask locally for timetables.
+
+**Sources:** [Güllük (Vikipedi)](https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas) · [Güllük (Wikipedia)](https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk) · [Milas (Wikipedia)](https://en.wikipedia.org/wiki/Milas)
+
+### Güllük marinas, sailing and gulet heritage
+- Category: planning · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/gulluk-marinalar-yelken-ve-gulet/ | en: https://gulluk.net/en/guide/gulluk-marinas-sailing-and-gulets/ | de: https://gulluk.net/de/ratgeber/gulluk-marinas-segeln-und-gulets/ | fr: https://gulluk.net/fr/guide/gulluk-marinas-voile-et-gulets/ | es: https://gulluk.net/es/guia/gulluk-marinas-vela-y-goletas/
+
+**Summary:** Two marinas serve the Gulf of Güllük: 350-berth Egesu Güllük Marina at the edge of town and 150-berth Port Iasos Marina across the water in Gökliman Cove, Kıyıkışlacık. Both sit within easy reach of Milas-Bodrum Airport. According to Turkish Wikipedia, wooden gulet building in the Bodrum area began in Güllük.
+
+**Key facts:**
+- Egesu Güllük Marina: Sıralık Caddesi · 350-berth capacity · 37°13’51”N, 27°35’09”E
+- Port Iasos Marina: Gökliman Cove, Kıyıkışlacık · opened 2013 · 150 yachts
+- Airport access: Egesu Marina is roughly 10 km from Milas-Bodrum Airport
+- Gulet roots: Mehmet Uyav, son of Nami Kaptan from Crete (Turkish Wikipedia)
+- Day boats: Summer trips from Güllük harbour to gulf coves and islands
+
+#### Egesu Güllük Marina at the edge of town
+Egesu Güllük Marina sits on Sıralık Caddesi at the southwest end of Güllük (37°13'51"N, 27°35'09"E). Roughly 10 km from Milas-Bodrum Airport, it describes itself as the closest marina to the terminal and offers capacity for 350 boats.
+Shore facilities listed by the marina include a restaurant and bar, swimming pool, fitness room, workspace and a marina-view yacht club hotel. Together with neighbouring Urga Butik Otel along Sıralık Caddesi, the waterfront makes an easy evening walk from central Güllük.
+
+#### Port Iasos Marina across the gulf
+Across the water on the northwest edge of the bay, Port Iasos Marina opened in 2013 inside Gökliman Cove near Kıyıkışlacık. With 150 yacht berths in a sheltered wooded inlet, it suits boaters looking for a quieter mooring away from busy resort harbours.
+Both marinas highlight proximity to Aegean bays around Bodrum and Didim — including Türkbükü, Torba, Güvercinlik and Gündoğan — as well as short passages toward the Greek islands of Leros, Kalymnos and Farmakonisi.
+
+#### Güllük’s place in wooden gulet building
+According to Turkish Wikipedia, the craft of building the region's traditional wooden gulets began in Güllük with master boatbuilder Mehmet Uyav, son of Nami Kaptan from Crete. He is credited as the teacher of the early Bodrum masters before the family carried the trade on to İçmeler, Gümbet, Ortakent, Yalıkavak and Tavşanburnu.
+Güllük also stays busy with working sea traffic: outside the marina and fishing pier, the commercial port operates year-round exporting regional bauxite and feldspar, so recreational vessels watch commercial shipping lanes.
+
+#### Summer excursion boats from the harbour
+Between May and October, day-trip boats depart from Güllük pier into the coves and islands of the Mandalya Gulf. Local guides note itineraries visiting spots such as Tavşan, Büyük Ada, Domuz, Yılan, Metelik and Salih islands.
+Exact routes, boarding times and fares depend on the boat and sea conditions, so confirm arrangements directly at the harbour desks.
+
+**FAQ:**
+- **How many marinas are in the Güllük Gulf?** Two: 350-berth Egesu Güllük Marina in Güllük itself and 150-berth Port Iasos Marina in Gökliman Cove at Kıyıkışlacık.
+- **How close is Egesu Güllük Marina to the airport?** About 10 km from Milas-Bodrum Airport, making crew changeovers straightforward.
+- **Can you take day boat trips from Güllük?** Yes, during the May–October season day boats visit gulf islands and coves; check schedules and routes directly at the pier.
+- **Does commercial shipping use Güllük too?** Yes. The commercial port ships regional bauxite and feldspar year-round alongside fishing boats and leisure yachts.
+
+**Sources:** [Güllük Egesu Marina](https://www.egesumarina.com/) · [Iasos Port Marina](https://www.portiasos.com/) · [Güllük, Milas (Vikipedi)](https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas) · [Güllük Gezilecek Yerler (BodrumGuru)](https://bodrumguru.com/gulluk-rehberi/)
+
+### Day trips from Güllük around Milas
+- Category: planning · Updated: 2026-12-13
+- URLs: tr: https://gulluk.net/tr/rehber/milas-gunubirlik-geziler/ | en: https://gulluk.net/en/guide/milas-day-trips-from-gulluk/ | de: https://gulluk.net/de/ratgeber/milas-tagesausfluege-ab-gulluk/ | fr: https://gulluk.net/fr/guide/milas-excursions-depuis-gulluk/ | es: https://gulluk.net/es/guia/milas-excursiones-desde-gulluk/
+
+**Summary:** Güllük is a neighbourhood of Milas district, so Milas town, the UNESCO Tentative sites of Beçin and Hecatomnus, Euromos, Labraunda and Gökçeler Canyon are all within day-trip reach. Milas centre is about 24 km away. Milas town, Beçin Castle and Euromos combine smoothly in one day.
+
+**Key facts:**
+- Güllük to Milas centre: about 24 km (MUTTAŞ bus 4-19)
+- Milas to Beçin Castle: about 5 km (UNESCO Tentative List)
+- Milas to Euromos: about 12 km, north-west
+- Milas to Labraunda: about 14 km, in the mountains
+- Gökçeler Canyon: ~10 km from BJV · İncirliin Cave
+- Güllük to Iasos: ~35 km by road · ~30 min seasonal boat
+
+#### What is there to see in Milas town?
+Milas, ancient Mylasa, was the first capital of Caria and later of the Menteşe beylik. Roughly 24 km from Güllük, the town holds the Roman Baltalıkapı gate (carved with a double-headed axe, labrys), the 2nd-century Gümüşkesen tomb and the Mausoleum of Hecatomnus on Hisarbaşı Hill, on UNESCO's Tentative List since 2012.
+Historic mosques include Orhan Bey (1330), Ulu Cami (1378) and Firuz Bey, while traditional Milas wool carpets are woven in around a dozen surrounding villages.
+
+#### How do Beçin Castle and Euromos fit in?
+About 5 km south of Milas, the medieval citadel and town of Beçin served as the capital of the Menteşe principality and is also on UNESCO's Tentative List. It pairs easily with Milas town in half a day.
+Euromos lies roughly 12 km north-west of Milas. Sixteen columns of Hadrian's Temple of Zeus Lepsinos remain upright, making it one of Turkey's best preserved classical temples, alongside nearby Carian rock tombs.
+
+#### Labraunda, Gökçeler Canyon and Çomakdağ village
+In the hills roughly 14 km from Milas (5 km west of Ortaköy), Labraunda was the ancestral Hecatomnid sanctuary of Zeus Labraundos, excavated by Swedish teams since 1948. Further into the mountains, Çomakdağ Kızılağaç (~35 km from Milas) is noted for traditional stone houses and silk folk dress.
+For a closer nature outing from Güllük, Gökçeler Canyon (Uyku Vadisi) and its protected İncirliin Cave — with a 155-metre visitor path — lie only about 10 km from Milas-Bodrum Airport.
+
+#### Planning Lake Bafa (Herakleia) and Iasos separately
+Heraclea by Latmus (Kapıkırı) and Lake Bafa sit further north between Milas and Söke and work best as a dedicated outing. Iasos lies opposite Güllük across the gulf (~35 km by road or ~30 min by summer boat; listed 08:30–17:00 daily on muze.gov.tr — verify before going).
+
+#### What is a sensible multi-day pairing?
+Day one: Milas town (Hecatomnus, Gümüşkesen, Baltalıkapı), Beçin and Euromos. Day two: Labraunda, or Gökçeler Canyon and İncirliin Cave. Day three: Iasos across the gulf, or Lake Bafa and Kapıkırı. Check current hours, fares and road conditions locally before setting out.
+
+**FAQ:**
+- **How far is Milas from Güllük?** Milas centre is about 24 km from Güllük, linked by MUTTAŞ Line 4-19 and dolmuş minibuses.
+- **Which Milas sites are on UNESCO’s Tentative List?** The Mausoleum and Sacred Area of Hecatomnus in Milas and the Medieval City of Beçin, both listed since 2012.
+- **Can you visit Gökçeler Canyon from Güllük?** Yes. Gökçeler village and İncirliin Cave lie around 10 km from Milas-Bodrum Airport, making a short half-day drive.
+- **What are the entry prices and hours?** This guide gives no prices. Check each site’s visiting hours and entry conditions before you go.
+
+**Sources:** [Milas (Wikipedia)](https://en.wikipedia.org/wiki/Milas) · [Medieval City of Beçin (UNESCO Tentative List)](https://whc.unesco.org/en/tentativelists/5730/) · [Gökçeler Kanyonu ve İncirliin Mağarası (Milas Kaymakamlığı)](https://www.milas.gov.tr/incirliin-magarasi) · [Labraunda (Wikipedia)](https://en.wikipedia.org/wiki/Labraunda)

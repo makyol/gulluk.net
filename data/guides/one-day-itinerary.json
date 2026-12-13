@@ -1,0 +1,417 @@
+{
+  "id": "one-day-itinerary",
+  "category": "planning",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "overview",
+    "iasos",
+    "beaches-swimming",
+    "seafood"
+  ],
+  "places": [
+    "belediye-cay-bahcesi",
+    "iskele-ve-tas-depolar",
+    "persembe-pazari",
+    "iasos",
+    "manastir-halk-plaji",
+    "zeytinlikuyu-plaji",
+    "egesu-gulluk-marina",
+    "berkhan-restaurant",
+    "eski-depo"
+  ],
+  "sources": [
+    [
+      "Güllük Gezilecek Yerler (BodrumGuru)",
+      "https://bodrumguru.com/gulluk-rehberi/"
+    ],
+    [
+      "0-4 Güllük–Kıyıkışlacık (MUTTAŞ)",
+      "https://ulasim.muttas.com.tr/hat/0-4-gulluk-kiyikislacik-434"
+    ],
+    [
+      "Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)",
+      "https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK"
+    ]
+  ],
+  "tr": {
+    "slug": "gulluk-bir-gunluk-gezi-plani",
+    "title": "Güllük’te bir gün: sabah çayından gün batımına",
+    "description": "Güllük’te bir günlük sakin gezi planı: iskele, taş depolar, Iasos’a tekne veya araçla geçiş, deniz molası, marina yürüyüşü ve akşam balığı.",
+    "answer": "Güllük’te bir gün, sabah iskeledeki belediye çay bahçesinde başlar; sezondaysanız MUTTAŞ teknesiyle yarım saatte karşı kıyıdaki Iasos’a geçilebilir. Öğleden sonra Manastır Halk Plajı’nda veya araçla gidildiyse Zeytinlikuyu Plajı’nda yüzülür. Gün batımında Egesu Güllük Marina yürüyüşü ve liman çevresinde balık yemeğiyle gün tamamlanır.",
+    "facts": [
+      [
+        "Başlangıç",
+        "Belediye çay bahçesi, iskele ve taş depolar"
+      ],
+      [
+        "Iasos geçişi",
+        "Sezonda MUTTAŞ 0-4 teknesiyle ~30 dk · karadan ~35 km"
+      ],
+      [
+        "Perşembe eki",
+        "Gazhane Caddesi’nde Perşembe pazarı"
+      ],
+      [
+        "Yüzme durağı",
+        "Merkezde Manastır Halk Plajı · karşı kıyıda Zeytinlikuyu"
+      ],
+      [
+        "Akşam yürüyüşü",
+        "Güneybatıda Egesu Güllük Marina ve kordon"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Sabah iskelede nasıl başlanır?",
+        "p": [
+          "Güne erken saatlerde, limandaki balıkçı teknelerinin döndüğü iskele çevresinde başlamak en rahatıdır. Belediye çay bahçesinde çay içerken hem liman trafiğini hem de körfezin öte yakasındaki kıyıyı izleyebilirsiniz.",
+          "Hemen ardından İskele Caddesi boyunca uzanan eski taş depoları ve sahildeki Hermias ve yunus heykelini yürüyerek görebilirsiniz. Geziniz perşembe gününe denk geliyorsa Gazhane Caddesi’nde kurulan semt pazarına uğramak için sabah saatleri daha serin ve sakindir."
+        ]
+      },
+      {
+        "h": "Öğleden önce Iasos’a nasıl geçilir?",
+        "p": [
+          "Mayıs–ekim tekne sezonunda, belediye çay bahçesinin yanındaki iskeleden kalkan MUTTAŞ 0-4 deniz otobüsü Kıyıkışlacık Balıkçı Barınağı’na yaklaşık 30 dakikada ulaşır. Güneş yükselmeden Iasos’un agorası, bouleuterion yapısı ve tiyatrosu yürüyerek gezilebilir; Kıyıkışlacık yolu üzerindeki Baldaken anıt mezarı da yakındadır.",
+          "Kış döneminde deniz otobüsü seferleri durdurulduğundan körfezi karadan yaklaşık 35 km dolaşmak gerekir. Hem tekne saatlerini MUTTAŞ’tan hem de örenyeri ziyaret koşullarını Bakanlık sayfasından yola çıkmadan kontrol edin."
+        ]
+      },
+      {
+        "h": "Öğleden sonra nerede yüzülür?",
+        "p": [
+          "Tekneyle Güllük’e döndüyseniz merkeze en yakın ücretsiz seçenek Manastır Caddesi üzerindeki Manastır Halk Plajı’dır. Yaz ortasında kalabalıklaşabilir; çevresinde kafe ve lokantalar bulunur.",
+          "Kıyıkışlacık tarafına araçla geçtiyseniz Iasos sonrasında Zeytinlikuyu Plajı’na uğramak pratiktir. İnce çakıl ve kum karışımı kıyısı daha sakin bir öğleden sonra molası sunar."
+        ]
+      },
+      {
+        "h": "Akşamüstü yürüyüşü ve balık yemeği",
+        "p": [
+          "Günün sıcağı düştüğünde limandan güneybatı yönüne doğru yürüyerek Egesu Güllük Marina’ya ulaşabilirsiniz. Gün batımı körfez girişine doğru izlenir; ardından merkeze yürüyerek dönebilirsiniz.",
+          "Akşam yemeği için Berkhan Restaurant, Eski Depo veya Güllük Ata Restoran gibi liman çevresindeki yerler öne çıkar. Güllük’te balık fiyatları günün avına ve mevsime göre değişebildiğinden sipariş vermeden önce fiyatı sormak yerinde olur."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Güllük bir günde gezilir mi?",
+        "Evet. Merkez yürüyerek kısa sürede gezilir; Iasos geçişi ve deniz molasıyla birlikte rahat bir tam gün planı çıkar."
+      ],
+      [
+        "Tekne yoksa Iasos’a gidilebilir mi?",
+        "Evet. Sezon dışında veya araçla gelenler körfezin etrafından yaklaşık 35 km kara yoluyla Kıyıkışlacık’a ulaşabilir."
+      ],
+      [
+        "Perşembe pazarı plana nasıl eklenir?",
+        "Sadece perşembe günleri Gazhane Caddesi’nde kurulur. Sabah kahvaltısı veya çay sonrası uğrayıp ardından Iasos veya sahil planına geçmek kolaydır."
+      ],
+      [
+        "Saat ve fiyat bilgileri neden yazmıyor?",
+        "Sefer saatleri, örenyeri koşulları ve restoran fiyatları sezona göre değişir; gitmeden resmi sayfalardan ve kapıdan kontrol edilmesi gerekir."
+      ]
+    ]
+  },
+  "en": {
+    "slug": "one-day-in-gulluk-itinerary",
+    "title": "One day in Güllük: a relaxed harbour itinerary",
+    "description": "A realistic one-day itinerary in Güllük: morning tea on the pier, Iasos by seasonal boat or road, a swim, marina sunset walk and harbour fish dinner.",
+    "answer": "Start the morning at the municipal tea garden beside Güllük pier and walk past the stone warehouses and Hermias statue. In season, take the 30-minute MUTTAŞ boat across the gulf to Iasos, or drive the 35 km gulf road out of season. Spend the afternoon at Manastır or Zeytinlikuyu beach, then walk towards Egesu Güllük Marina before a harbour fish dinner.",
+    "facts": [
+      [
+        "Start",
+        "Municipal tea garden, pier and stone warehouses"
+      ],
+      [
+        "Crossing to Iasos",
+        "About 30 min by seasonal MUTTAŞ boat 0-4 · ~35 km by road"
+      ],
+      [
+        "Thursday add-on",
+        "Weekly market on Gazhane Caddesi"
+      ],
+      [
+        "Swim stops",
+        "Manastır public beach in town · Zeytinlikuyu across the gulf"
+      ],
+      [
+        "Evening walk",
+        "Southwest waterfront toward Egesu Güllük Marina"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Morning at the pier and stone warehouses",
+        "p": [
+          "Begin early while fishing boats are returning to the harbour. Having tea at the municipal tea garden beside the pier gives a clear view of daily waterfront life and the opposite shore of the gulf.",
+          "Walk along İskele Caddesi past the old stone warehouses, now used as shops and restaurants, and see the Hermias and dolphin statue on the shore. If your visit falls on a Thursday, morning is also the quietest and coolest time to walk through the weekly market on Gazhane Caddesi."
+        ]
+      },
+      {
+        "h": "Late morning across the gulf to Iasos",
+        "p": [
+          "During the May–October season, the MUTTAŞ 0-4 boat leaves from the pier next to the tea garden for Kıyıkışlacık fishing harbour, reaching Iasos in about 30 minutes. Touring the Roman agora, bouleuterion and theatre before midday avoids the strongest summer heat, and the Baldaken tomb stands roughly 1 km along the Kıyıkışlacık road.",
+          "In winter the sea bus pauses, so the alternative is the roughly 35 km drive around the gulf. Check current MUTTAŞ departures and official Ministry visiting details for Iasos before setting out."
+        ]
+      },
+      {
+        "h": "Afternoon swim options",
+        "p": [
+          "If you return to Güllük by boat, the closest free swim spot is Manastır public beach along Manastır Caddesi. It can get busy at peak summer hours and has cafés and restaurants nearby.",
+          "Visitors driving to Iasos can continue to Zeytinlikuyu beach on the Kıyıkışlacık side of the gulf before heading back to Güllük. Its fine shingle and sand shore is usually calm and shallow near the edge."
+        ]
+      },
+      {
+        "h": "Sunset walk and dinner on the waterfront",
+        "p": [
+          "Once the afternoon heat eases, follow the waterfront southwest towards Egesu Güllük Marina for open gulf views at sunset before strolling back toward the old harbour.",
+          "Harbour restaurants such as Berkhan Restaurant, Eski Depo and Güllük Ata Restoran focus on fish and meze. Because fish availability and prices shift with the season and daily catch, ask the price before ordering."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Is one day enough to see Güllük?",
+        "Yes. Güllük centre is compact and walkable, so pairing the waterfront with a half-day trip to Iasos and a swim fits comfortably into one day."
+      ],
+      [
+        "Can you follow this plan outside summer?",
+        "Yes, except the seasonal MUTTAŞ boat to Iasos does not run in winter, so you drive roughly 35 km around the gulf instead."
+      ],
+      [
+        "When does the Thursday market fit best?",
+        "Only on Thursdays on Gazhane Caddesi. Visiting in the morning before heading to Iasos or the beach avoids midday heat."
+      ],
+      [
+        "Should I check ferry and site hours on the day?",
+        "Yes. Sea bus schedules depend on season and weather, and Ministry museum details should be verified on muze.gov.tr."
+      ]
+    ]
+  },
+  "de": {
+    "slug": "ein-tag-in-gulluk-tagesplan",
+    "title": "Ein Tag in Güllük: entspannter Tagesplan",
+    "description": "Ein ruhiger Tagesplan für Güllük: Morgentee am Anleger, Überfahrt oder Fahrt nach Iasos, Badehalt, Spaziergang zur Marina und Abendessen am Hafen.",
+    "answer": "Ein Tag in Güllük beginnt morgens am städtischen Teegarten neben dem Anleger, vorbei an den steinernen Lagerhäusern und der Hermias-Statue. In der Saison fährt das MUTTAŞ-Boot in rund 30 Minuten nach Iasos; außerhalb der Saison nimmt man die etwa 35 km lange Straße um den Golf. Nach einem Bad am Strand von Manastır oder Zeytinlikuyu folgt der Abendspaziergang Richtung Egesu Marina und ein Fischessen am Hafen.",
+    "facts": [
+      [
+        "Auftakt",
+        "Städtischer Teegarten, Anleger und steinerne Lagerhäuser"
+      ],
+      [
+        "Nach Iasos",
+        "Etwa 30 Min. mit MUTTAŞ-Boot 0-4 in der Saison · ~35 km Straße"
+      ],
+      [
+        "Donnerstags",
+        "Wochenmarkt in der Gazhane Caddesi"
+      ],
+      [
+        "Badehalte",
+        "Öffentlicher Strand Manastır · Zeytinlikuyu auf der Gegenseite"
+      ],
+      [
+        "Abendrunde",
+        "Uferweg nach Südwesten zur Egesu Güllük Marina"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Morgens am Anleger und den Lagerhäusern",
+        "p": [
+          "Am ruhigsten beginnt der Tag früh am Anleger, wenn die Fischerboote einlaufen. Im städtischen Teegarten sitzt man direkt am Wasser und blickt hinüber zur Halbinsel von Iasos.",
+          "Anschließend lohnt ein kurzer Weg entlang der İskele Caddesi zu den alten steinernen Lagerhäusern und zur Statue von Hermias und dem Delfin. Fällt der Besuch auf einen Donnerstag, passt ein Abstecher zum Wochenmarkt in der Gazhane Caddesi am besten in den kühleren Vormittag."
+        ]
+      },
+      {
+        "h": "Vormittags hinüber nach Iasos",
+        "p": [
+          "Zwischen Mai und Oktober legt das Boot der Linie 0-4 von MUTTAŞ gleich neben dem Teegarten ab und erreicht den kleinen Hafen von Kıyıkışlacık nach rund 30 Minuten. Wer Agora, Bouleuterion und Theater am späten Vormittag besichtigt, umgeht die größte Mittagshitze; rund einen Kilometer außerhalb liegt zudem das Baldaken-Grabmal an der Straße.",
+          "Im Winter ruht die Fährlinie, sodass man rund 35 km um den Golf herumfährt. Prüfen Sie vor dem Aufbruch sowohl den aktuellen MUTTAŞ-Fahrplan als auch die Hinweise auf muze.gov.tr."
+        ]
+      },
+      {
+        "h": "Nachmittags baden am Golf",
+        "p": [
+          "Wer mit dem Boot nach Güllük zurückkehrt, findet am öffentlichen Strand von Manastır entlang der Manastır Caddesi die nächste kostenlose Bademöglichkeit. In der Hochsaison wird es dort lebhafter; Cafés und Restaurants liegen direkt dahinter.",
+          "Wer mit dem Auto in Kıyıkışlacık unterwegs ist, kann nach der Besichtigung von Iasos noch zum Strand von Zeytinlikuyu fahren. Das Ufer aus feinem Kies und Sand fällt flach ab und liegt meist ruhig."
+        ]
+      },
+      {
+        "h": "Sonnenuntergang und Abendessen am Hafen",
+        "p": [
+          "Wenn die Nachmittagshitze nachlässt, führt ein Spaziergang am Wasser entlang nach Südwesten bis zur Egesu Güllük Marina. Von dort sieht man die Sonne über der Bucht sinken, bevor es zurück ins Zentrum geht.",
+          "Restaurants am Hafen wie das Berkhan Restaurant, Eski Depo oder Güllük Ata Restoran setzen auf Fisch und Meze. Da Auswahl und Preise je nach Fang schwanken, sollte man vor der Bestellung nach dem Preis fragen."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Reicht ein Tag für Güllük aus?",
+        "Ja. Das Zentrum lässt sich bequem zu Fuß erkunden, sodass sich der Hafen, ein Ausflug nach Iasos und eine Badepause gut an einem Tag verbinden lassen."
+      ],
+      [
+        "Funktioniert der Ablauf auch im Winter?",
+        "Ja, allerdings verkehrt das Boot nach Iasos nur in der Sommersaison. Im Winter fährt man die rund 35 km lange Straße um die Bucht."
+      ],
+      [
+        "Wann lohnt der Donnerstagsmarkt im Tagesplan?",
+        "Er findet nur donnerstags in der Gazhane Caddesi statt und lässt sich am besten am frühen Vormittag vor der Fahrt nach Iasos einbauen."
+      ],
+      [
+        "Wo prüfe ich Abfahrten und Öffnungszeiten?",
+        "Schiffsabfahrten veröffentlicht MUTTAŞ online, und die Besucherhinweise für Iasos stehen auf muze.gov.tr; Restaurants nennen Preise direkt vor Ort."
+      ]
+    ]
+  },
+  "fr": {
+    "slug": "une-journee-a-gulluk-itineraire",
+    "title": "Une journée à Güllük : itinéraire calme",
+    "description": "Journée calme à Güllük : thé sur la jetée, Iasos en bateau ou par la route, baignade, marche à la marina et dîner de poisson sur le port.",
+    "answer": "Commencez la matinée au jardin de thé municipal près de la jetée, puis longez les entrepôts de pierre et la statue d’Hermias. En saison, prenez le bateau MUTTAŞ (environ 30 minutes) vers Iasos ou contournez le golfe par la route (environ 35 km) hors saison. Passez l’après-midi à la plage de Manastır ou de Zeytinlikuyu avant une marche vers Egesu Marina et un dîner sur le port.",
+    "facts": [
+      [
+        "Départ",
+        "Jardin de thé municipal, jetée et entrepôts de pierre"
+      ],
+      [
+        "Aller à Iasos",
+        "Environ 30 min en bateau MUTTAŞ 0-4 en saison · ~35 km par la route"
+      ],
+      [
+        "Option du jeudi",
+        "Marché hebdomadaire sur Gazhane Caddesi"
+      ],
+      [
+        "Baignade",
+        "Plage publique de Manastır · Zeytinlikuyu en face"
+      ],
+      [
+        "Fin de journée",
+        "Front de mer sud-ouest vers Egesu Güllük Marina"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Matinée sur la jetée et près des entrepôts",
+        "p": [
+          "Il est agréable de commencer tôt, lorsque les barques de pêche rentrent au port. Prendre un thé au jardin de thé municipal permet d’observer l’activité du quai tout en voyant la côte d’Iasos en face.",
+          "Poursuivez à pied le long d’İskele Caddesi devant les anciens entrepôts de pierre, transformés en cafés et restaurants, jusqu’à la statue d’Hermias et du dauphin. Si vous êtes sur place un jeudi, profitez de la fraîcheur matinale pour parcourir le marché de Gazhane Caddesi."
+        ]
+      },
+      {
+        "h": "Traversée vers Iasos en fin de matinée",
+        "p": [
+          "De mai à octobre, le bateau MUTTAŞ 0-4 part juste à côté du jardin de thé pour le petit port de Kıyıkışlacık, en une trentaine de minutes. Visiter l’agora romaine, le bouleutérion et le théâtre avant midi évite les heures les plus chaudes ; le tombeau dit du baldaquin se trouve aussi à environ 1 km sur la route de Kıyıkışlacık.",
+          "En hiver, la liaison maritime est interrompue et l’on rejoint le site par la route qui fait le tour du golfe sur environ 35 km. Vérifiez les horaires sur le site de MUTTAŞ et les conditions d’accès sur muze.gov.tr avant de partir."
+        ]
+      },
+      {
+        "h": "Pause baignade dans l’après-midi",
+        "p": [
+          "Au retour en bateau à Güllük, la plage publique de Manastır, le long de Manastır Caddesi, est l’accès gratuit le plus proche du centre. Elle peut être animée au cœur de l’été et dispose de cafés à proximité.",
+          "Si vous avez rejoint Kıyıkışlacık en voiture, poursuivez après la visite d’Iasos vers la plage de Zeytinlikuyu. Son rivage mêlant sable et fins galets offre généralement une eau calme et peu profonde près du bord."
+        ]
+      },
+      {
+        "h": "Coucher de soleil à la marina et dîner sur le port",
+        "p": [
+          "Quand la chaleur retombe, marchez vers le sud-ouest en direction d’Egesu Güllük Marina pour profiter de la lumière du soir sur l’entrée du golfe avant de revenir vers le vieux port.",
+          "Des adresses comme Berkhan Restaurant, Eski Depo ou Güllük Ata Restoran servent poissons et mezze près de l’eau. Comme l’arrivage et les tarifs changent selon le jour, demandez toujours le prix avant de commander."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Une journée suffit-elle pour découvrir Güllük ?",
+        "Oui. Le centre se parcourt facilement à pied, ce qui laisse le temps de visiter Iasos, de se baigner et de dîner sur le port dans la même journée."
+      ],
+      [
+        "Peut-on suivre cet itinéraire hors saison ?",
+        "Oui, en remplaçant le bateau saisonnier vers Iasos par le trajet routier d’environ 35 km autour du golfe."
+      ],
+      [
+        "À quel moment intégrer le marché du jeudi ?",
+        "Il se tient uniquement le jeudi sur Gazhane Caddesi ; le matin avant la visite d’Iasos ou la plage reste le moment le plus commode."
+      ],
+      [
+        "Où vérifier horaires et prix ?",
+        "Consultez MUTTAŞ pour la traversée, muze.gov.tr pour Iasos, et demandez directement sur place dans les restaurants."
+      ]
+    ]
+  },
+  "es": {
+    "slug": "un-dia-en-gulluk-itinerario",
+    "title": "Un día en Güllük: ruta tranquila por el puerto",
+    "description": "Itinerario de un día en Güllük: té matinal en el muelle, cruce a Iasos en barco o por carretera, baño, paseo hasta la marina y cena de pescado.",
+    "answer": "Empiece la mañana en el jardín de té municipal junto al muelle y pasee frente a los almacenes de piedra y la estatua de Hermias. En temporada, cruce el golfo en el barco de MUTTAŞ hasta Iasos (unos 30 minutos) o rodéelo por carretera (unos 35 km) fuera de temporada. Dedique la tarde a la playa de Manastır o Zeytinlikuyu y termine con un paseo hacia Egesu Marina y una cena en el puerto.",
+    "facts": [
+      [
+        "Inicio",
+        "Jardín de té municipal, muelle y almacenes de piedra"
+      ],
+      [
+        "Cruce a Iasos",
+        "Unos 30 min en barco MUTTAŞ 0-4 en temporada · ~35 km por carretera"
+      ],
+      [
+        "Extra de jueves",
+        "Mercado semanal en Gazhane Caddesi"
+      ],
+      [
+        "Baño",
+        "Playa pública de Manastır · Zeytinlikuyu al otro lado"
+      ],
+      [
+        "Atardecer",
+        "Paseo hacia el suroeste hasta Egesu Güllük Marina"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Mañana en el muelle y los almacenes de piedra",
+        "p": [
+          "Conviene empezar temprano, cuando las barcas regresan al puerto. Tomar un té en el jardín municipal junto al muelle permite ver la actividad portuaria con la península de Iasos al fondo.",
+          "Después, recorra a pie İskele Caddesi junto a los antiguos almacenes de piedra, hoy convertidos en tiendas y restaurantes, y acerquése a la estatua de Hermias y el delfín. Si su visita coincide en jueves, primera hora de la mañana es también el mejor momento para recorrer el mercado de Gazhane Caddesi."
+        ]
+      },
+      {
+        "h": "A media mañana hacia Iasos",
+        "p": [
+          "De mayo a octubre, el barco 0-4 de MUTTAŞ sale junto al jardín de té y llega al refugio pesquero de Kıyıkışlacık en unos 30 minutos. Recorrer el ágora romana, el buleuterio y el teatro antes del mediodía evita el calor más fuerte; a unos 1 km por la carretera de Kıyıkışlacık se encuentra además el sepulcro de baldaquino.",
+          "En invierno el servicio marítimo se suspende y la alternativa es conducir unos 35 km bordeando el golfo. Conviene revisar antes las salidas en MUTTAŞ y la ficha del yacimiento en muze.gov.tr."
+        ]
+      },
+      {
+        "h": "Baño por la tarde",
+        "p": [
+          "Si regresa en barco a Güllük, la opción gratuita más cercana al centro es la playa pública de Manastır, en Manastır Caddesi. En pleno verano suele estar animada y cuenta con cafeterías y restaurantes cerca.",
+          "Quienes vayan en coche hacia Kıyıkışlacık pueden acercarse después de Iasos a la playa de Zeytinlikuyu. Su orilla de grava fina y arena suele tener aguas tranquilas y poco profundas junto a la entrada."
+        ]
+      },
+      {
+        "h": "Paseo al atardecer y cena frente al mar",
+        "p": [
+          "Cuando baja el calor, camine hacia el suroeste bordeando el agua hasta Egesu Güllük Marina para contemplar la puesta de sol sobre el golfo antes de volver sin prisa hacia el muelle.",
+          "Restaurantes del puerto como Berkhan Restaurant, Eski Depo o Güllük Ata Restoran se centran en pescado y mezze. Como la oferta y las tarifas varían según la pesca del día, pregunte siempre el precio antes de pedir."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "¿Basta un día para conocer Güllük?",
+        "Sí. El centro se recorre fácilmente a pie y permite combinar el puerto, la excursión a Iasos y un baño en una sola jornada."
+      ],
+      [
+        "¿Se puede hacer este recorrido fuera de verano?",
+        "Sí, salvo que el barco a Iasos no opera en invierno y hay que ir por la carretera de unos 35 km que rodea el golfo."
+      ],
+      [
+        "¿Cómo encajar el mercado del jueves?",
+        "Solo se celebra los jueves en Gazhane Caddesi; visitarlo por la mañana antes de ir a Iasos o a la playa es lo más práctico."
+      ],
+      [
+        "¿Dónde confirmar horarios y precios?",
+        "Consulte MUTTAŞ para el barco, muze.gov.tr para el recinto arqueológico y pregunte los precios directamente en cada restaurante."
+      ]
+    ]
+  }
+}

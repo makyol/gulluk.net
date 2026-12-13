@@ -1,0 +1,259 @@
+{
+  "id": "public-transport-ferry",
+  "category": "essentials",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": ["getting-there", "iasos", "when-to-visit", "overview"],
+  "places": ["belediye-cay-bahcesi", "iasos", "kiyikislacik"],
+  "sources": [
+    ["0-4 Güllük–Kıyıkışlacık (MUTTAŞ)", "https://ulasim.muttas.com.tr/hat/0-4-gulluk-kiyikislacik-434"],
+    ["4-19 Güllük–Milas (MUTTAŞ)", "https://ulasim.muttas.com.tr/hat/4-19-gulluk-milas-161"],
+    ["4-20 Güllük–Bodrum (MUTTAŞ)", "https://ulasim.muttas.com.tr/hat/4-20-gulluk-bodrum-164"],
+    ["Milas–Bodrum Airport (Wikipedia)", "https://en.wikipedia.org/wiki/Milas%E2%80%93Bodrum_Airport"]
+  ],
+  "tr": {
+    "slug": "gulluk-toplu-tasima-ve-vapur",
+    "title": "Güllük toplu taşıma: MUTTAŞ otobüsleri ve tekne",
+    "description": "Güllük’te toplu taşıma: MUTTAŞ 4-19 Milas ve 4-20 Bodrum otobüs hatları, yazlık 0-4 Kıyıkışlacık deniz otobüsü ve Güllük Kavşağı havalimanı bağlantısı.",
+    "answer": "Güllük’te toplu taşıma Muğla Büyükşehir Belediyesi’nin MUTTAŞ hatlarıyla sağlanır: 4-19 hattı Güllük’ü Milas’a (~28 km), 4-20 hattı ise Bodrum’a (~36 km) yıl boyu bağlar ve araçlarda kredi kartıyla ödeme kabul edilir. Yaz sezonunda 0-4 deniz otobüsü iskeleden Kıyıkışlacık’a (Iasos) geçer; havalimanı servisleri ise ana yol üzerindeki Güllük Kavşağı’nda durur.",
+    "facts": [
+      ["Milas otobüsü", "MUTTAŞ 4-19 Güllük–Milas (~28 km, yıl boyu)"],
+      ["Bodrum otobüsü", "MUTTAŞ 4-20 Güllük–Bodrum (~36 km, yıl boyu)"],
+      ["Iasos deniz otobüsü", "MUTTAŞ 0-4 Güllük–Kıyıkışlacık (yalnızca yaz sezonu)"],
+      ["Havalimanı servisi", "HAVAŞ ve MUTTAŞ ana yoldaki Güllük Kavşağı’nda durur"],
+      ["Ödeme ve tarife", "Otobüslerde kredi kartı geçer; güncel saat için muttas.com.tr"]
+    ],
+    "sections": [
+      {
+        "h": "MUTTAŞ 4-19 Milas ve 4-20 Bodrum hatları nasıl işler?",
+        "p": [
+          "Güllük ile ilçe merkezi Milas arasında MUTTAŞ’ın 4-19 numaralı otobüs hattı (~28 km) Koru ve Baharlı kavşağı üzerinden Milas Semt Garajı’na kadar çalışır. Bodrum yönüne ise 4-20 numaralı Güllük–Bodrum hattı (~36 km) sefer yapar.",
+          "MUTTAŞ hat sayfalarında hem belediye araçlarının hem de belediye denetimindeki özel toplu taşıma (ÖTT) araçlarının engelli erişimine uygun olduğu ve tüm araçlarda kredi kartıyla ödeme yapılabildiği belirtilir. Kış ve yaz sefer saatleri değişebileceğinden hareket saatlerini yola çıkmadan ulasim.muttas.com.tr üzerinden kontrol etmek gerekir."
+        ]
+      },
+      {
+        "h": "0-4 Güllük–Kıyıkışlacık deniz otobüsü ne zaman çalışır?",
+        "p": [
+          "Sezonda MUTTAŞ’ın 0-4 numaralı deniz otobüsü hattı Güllük İskelesi’nden (belediye çay bahçesinin yanından) Kıyıkışlacık Balıkçı Barınağı’na, yani Iasos Antik Kenti’nin hemen yanına yaklaşık 30 dakikada ulaşır.",
+          "Kış döneminde bu deniz otobüsü hattına ara verilir ve seferler yaz sezonunda yeniden duyurulur; ayrıca olumsuz hava koşullarında seferler iptal edilebileceğinden aynı gün kontrol şarttır."
+        ]
+      },
+      {
+        "h": "Milas-Bodrum Havalimanı servisleri Güllük’e girer mi?",
+        "p": [
+          "HAVAŞ ve MUTTAŞ’ın havalimanı otobüsleri doğrudan Güllük merkezine girmez; Milas-Bodrum karayolu üzerindeki ana aktarma noktası olan Güllük Kavşağı’nda yolcu indirip bindirir.",
+          "Kavşaktan Güllük merkeze uzanan sapak yaklaşık 8 kilometre olduğundan havalimanından doğrudan merkeze geçeceklerin taksi veya kavşaktan geçen minibüs/dolmuş bağlantısını hesaba katması gerekir."
+        ]
+      },
+      {
+        "h": "Yolculuk öncesi pratik kontrol listesi",
+        "p": [
+          "Güllük’te demiryolu yoktur ve şehir içi otobüslerin son sefer saatleri akşam erken sayılabilecek saatlerde bitebilir. Gece veya erken sabah uçuşlarında taksi seçeneğini önceden değerlendirmek güvenli olur.",
+          "Seferlerin anlık durumunu, resmi tatil düzenlemelerini ve güncel ücret tarifelerini her zaman MUTTAŞ’ın resmi ulaşım portalından doğrulayın."
+        ]
+      }
+    ],
+    "faq": [
+      ["Güllük’ten Milas ve Bodrum’a hangi otobüsler gider?", "MUTTAŞ 4-19 hattı Milas’a, 4-20 hattı ise Bodrum’a yıl boyunca düzenli sefer yapar; ayrıca dolmuşlar çalışır."],
+      ["Iasos teknesi kışın çalışıyor mu?", "Hayır. MUTTAŞ 0-4 Güllük–Kıyıkışlacık deniz otobüsü kış döneminde durdurulur ve yalnızca yaz sezonunda işler."],
+      ["MUTTAŞ otobüslerinde nakit dışında ödeme var mı?", "Resmi MUTTAŞ sayfalarına göre araçlarda kredi kartıyla ödeme yapılabilmektedir; Muğla Kart seçenekleri de mevcuttur."],
+      ["HAVAŞ Güllük merkezine kadar geliyor mu?", "Hayır, HAVAŞ otobüsleri ana yol üzerindeki Güllük Kavşağı’nda durur; merkez sapaktan yaklaşık 8 km içeridedir."]
+    ]
+  },
+  "en": {
+    "slug": "gulluk-buses-ferry-and-transport",
+    "title": "Güllük public transport: MUTTAŞ buses and boat",
+    "description": "Public transport in Güllük: MUTTAŞ bus 4-19 to Milas and 4-20 to Bodrum, the seasonal 0-4 sea bus to Iasos and the Güllük Junction airport stop.",
+    "answer": "Public transport in Güllük is run by Muğla municipality's MUTTAŞ network: bus line 4-19 runs year-round to Milas (~28 km) and line 4-20 runs to Bodrum (~36 km), with credit card payment accepted on board. In summer, sea bus 0-4 crosses from Güllük pier to Kıyıkışlacık (Iasos) in about 30 minutes, while airport coaches stop at Güllük Junction on the main highway.",
+    "facts": [
+      ["Milas bus", "MUTTAŞ Line 4-19 Güllük–Milas (~28 km, year-round)"],
+      ["Bodrum bus", "MUTTAŞ Line 4-20 Güllük–Bodrum (~36 km, year-round)"],
+      ["Iasos boat", "MUTTAŞ Sea Bus 0-4 Güllük–Kıyıkışlacık (summer only)"],
+      ["Airport coaches", "HAVAŞ and MUTTAŞ stop at Güllük Junction on the main road"],
+      ["Payment & times", "Credit cards accepted on buses; verify live times on MUTTAŞ"]
+    ],
+    "sections": [
+      {
+        "h": "Year-round MUTTAŞ buses to Milas and Bodrum",
+        "p": [
+          "Two regular municipal bus routes connect Güllük with nearby towns all year. Line 4-19 covers roughly 28 km via Koru and Baharlı junction into Milas central garage, while Line 4-20 links Güllük with Bodrum over an approximately 36 km route.",
+          "MUTTAŞ lists both its own buses and supervised private public-transit vehicles (ÖTT) as wheelchair accessible and equipped for contactless credit-card payment on board. Because departure times vary between weekdays, weekends and seasons, always check the live schedule on ulasim.muttas.com.tr before heading to the stop."
+        ]
+      },
+      {
+        "h": "The seasonal 0-4 boat to Kıyıkışlacık (Iasos)",
+        "p": [
+          "During the summer season, MUTTAŞ Sea Bus Line 0-4 sails from Güllük pier beside the municipal tea garden to Kıyıkışlacık fishing harbour, steps from the ruins of Iasos, taking roughly 30 minutes across the gulf.",
+          "Outside summer the maritime service suspends for winter and restarts with the new summer season. Services can also be cancelled in rough sea or wind, so check on the day before relying on the boat."
+        ]
+      },
+      {
+        "h": "Where do airport shuttles stop?",
+        "p": [
+          "HAVAŞ and MUTTAŞ airport coaches travelling between Milas-Bodrum Airport and Bodrum do not turn down the spur road into Güllük harbour. Instead, they stop at Güllük Junction (Güllük Kavşağı) on the Milas–Bodrum highway.",
+          "Since Güllük town sits roughly 8 km off that junction, arriving passengers with luggage usually prefer a direct taxi from the terminal (~10 km total) or transfer at the junction onto local dolmuş minibuses."
+        ]
+      },
+      {
+        "h": "Practical notes before travelling without a car",
+        "p": [
+          "Güllük has no railway station, and buses to Milas and Bodrum do not run overnight. For late-night landings or dawn flights, plan a taxi or private transfer rather than counting on late buses.",
+          "Check MUTTAŞ's official portal for holiday adjustments, real-time bus tracking and current fares."
+        ]
+      }
+    ],
+    "faq": [
+      ["Which buses connect Güllük to Milas and Bodrum?", "MUTTAŞ Line 4-19 runs to Milas and Line 4-20 runs to Bodrum year-round, alongside local dolmuş minibuses."],
+      ["Does the Iasos boat operate in winter?", "No. MUTTAŞ Sea Bus 0-4 pauses during winter and resumes in the summer season; in winter go around the gulf by road (~35 km)."],
+      ["Can you pay by bank card on MUTTAŞ buses?", "Yes. MUTTAŞ states that credit card payments are accepted on its buses in addition to Muğla Kart."],
+      ["Do HAVAŞ airport buses enter Güllük centre?", "No. Airport buses stop on the main highway at Güllük Junction, about 8 km outside the town centre."]
+    ]
+  },
+  "de": {
+    "slug": "busse-und-faehre-in-gulluk",
+    "title": "Öffentlicher Nahverkehr in Güllük: Bus und Boot",
+    "description": "Busse und Boot in Güllük: MUTTAŞ-Linien 4-19 nach Milas und 4-20 nach Bodrum, saisonales Boot 0-4 nach Iasos sowie Flughafenstopp Güllük Kavşağı.",
+    "answer": "Den öffentlichen Nahverkehr in Güllük betreibt MUTTAŞ: Linie 4-19 fährt ganzjährig nach Milas (ca. 28 km) und Linie 4-20 nach Bodrum (ca. 36 km), jeweils mit Kreditkartenzahlung an Bord. Im Sommer verkehrt zudem das Boot 0-4 vom Anleger in rund 30 Minuten nach Kıyıkışlacık (Iasos). Flughafenbusse halten nur an der Kreuzung Güllük Kavşağı.",
+    "facts": [
+      ["Bus nach Milas", "MUTTAŞ-Linie 4-19 Güllük–Milas (ca. 28 km, ganzjährig)"],
+      ["Bus nach Bodrum", "MUTTAŞ-Linie 4-20 Güllük–Bodrum (ca. 36 km, ganzjährig)"],
+      ["Boot nach Iasos", "MUTTAŞ-Linie 0-4 Güllük–Kıyıkışlacık (nur Sommersaison)"],
+      ["Flughafenbusse", "HAVAŞ und MUTTAŞ halten an der Fernstraße bei Güllük Kavşağı"],
+      ["Zahlung & Zeiten", "Kartenzahlung im Bus möglich · Fahrplan bei MUTTAŞ prüfen"]
+    ],
+    "sections": [
+      {
+        "h": "Ganzjährige MUTTAŞ-Busse nach Milas und Bodrum",
+        "p": [
+          "Zwei reguläre Linien verbinden Güllük das ganze Jahr über mit den Nachbarstädten: Linie 4-19 fährt über Koru und Baharlı etwa 28 km bis ins Zentrum von Milas, Linie 4-20 legt rund 36 km bis nach Bodrum zurück.",
+          "Laut MUTTAŞ sind die eigenen Busse sowie die unter Aufsicht fahrenden privaten Linienfahrzeuge (ÖTT) barrierefrei zugänglich und akzeptieren Kreditkarten direkt im Fahrzeug. Da Abfahrten je nach Wochentag und Saison variieren, empfiehlt sich vorab ein Blick auf ulasim.muttas.com.tr."
+        ]
+      },
+      {
+        "h": "Das saisonale Boot 0-4 nach Kıyıkışlacık (Iasos)",
+        "p": [
+          "In der Sommersaison legt der Seebus der Linie 0-4 neben dem städtischen Teegarten ab und erreicht den kleinen Fischereihafen von Kıyıkışlacık direkt bei Iasos in rund 30 Minuten.",
+          "In den Wintermonaten ruht diese Verbindung bis zum Beginn der nächsten Sommersaison. Zudem können Fahrten bei starkem Wind ausfallen, weshalb eine tagesaktuelle Prüfung sinnvoll ist."
+        ]
+      },
+      {
+        "h": "Wo halten die Flughafenbusse?",
+        "p": [
+          "Die Flughafenbusse von HAVAŞ und MUTTAŞ zwischen dem Flughafen Milas-Bodrum und Bodrum fahren nicht in den Ort Güllük hinein, sondern halten an der Abzweigung Güllük Kavşağı an der Hauptstraße.",
+          "Da das Ortszentrum etwa 8 km von dieser Kreuzung entfernt liegt, wählen Reisende mit Gepäck vom Terminal (insgesamt ca. 10 km) oft direkt ein Taxi oder steigen an der Abzweigung auf einen lokalen Dolmuş um."
+        ]
+      },
+      {
+        "h": "Hinweise für die Planung ohne Mietwagen",
+        "p": [
+          "Güllük hat keinen Bahnanschluss, und öffentliche Busse verkehren nicht rund um die Uhr in der Nacht. Bei späten Landungen oder sehr frühen Abflügen ist ein Taxi die verlässlichste Wahl.",
+          "Aktuelle Fahrpläne, Feiertagsregelungen und Tarife stehen jederzeit auf dem offiziellen Portal von MUTTAŞ."
+        ]
+      }
+    ],
+    "faq": [
+      ["Welche Busse fahren von Güllük nach Milas und Bodrum?", "Ganzjährig die MUTTAŞ-Linie 4-19 nach Milas und die Linie 4-20 nach Bodrum sowie ergänzende Dolmuş-Kleinbusse."],
+      ["Fährt das Boot nach Iasos auch im Winter?", "Nein. Die Seebus-Linie 0-4 pausiert im Winter; dann nutzt man die rund 35 km lange Straße um die Bucht."],
+      ["Kann man in MUTTAŞ-Bussen mit Karte zahlen?", "Ja, laut MUTTAŞ ist neben der Muğla Kart auch die Zahlung per Kreditkarte in allen Fahrzeugen möglich."],
+      ["Fährt der HAVAŞ-Flughafenbus bis in den Hafen von Güllük?", "Nein, er hält nur an der Hauptstraßen-Kreuzung Güllük Kavşağı rund 8 km außerhalb des Ortskerns."]
+    ]
+  },
+  "fr": {
+    "slug": "bus-et-bateau-a-gulluk",
+    "title": "Transports en commun à Güllük : bus MUTTAŞ et bateau",
+    "description": "Transports publics à Güllük : lignes de bus MUTTAŞ 4-19 (Milas) et 4-20 (Bodrum), navette maritime 0-4 vers Iasos et arrêt aéroport Güllük Kavşağı.",
+    "answer": "Le réseau municipal MUTTAŞ assure les transports publics à Güllük : la ligne 4-19 relie Milas (~28 km) et la ligne 4-20 rejoint Bodrum (~36 km) toute l’année, avec paiement par carte bancaire à bord. En été, le bateau 0-4 traverse vers Kıyıkışlacık (Iasos) en ~30 minutes, tandis que les navettes d’aéroport s’arrêtent au carrefour de Güllük sur la grand-route.",
+    "facts": [
+      ["Bus vers Milas", "Ligne MUTTAŞ 4-19 Güllük–Milas (~28 km, toute l’année)"],
+      ["Bus vers Bodrum", "Ligne MUTTAŞ 4-20 Güllük–Bodrum (~36 km, toute l’année)"],
+      ["Bateau vers Iasos", "Ligne maritime MUTTAŞ 0-4 Güllük–Kıyıkışlacık (été seulement)"],
+      ["Navettes aéroport", "HAVAŞ et MUTTAŞ s’arrêtent au carrefour Güllük Kavşağı"],
+      ["Paiement & horaires", "Carte bancaire acceptée à bord ; vérifier sur MUTTAŞ"]
+    ],
+    "sections": [
+      {
+        "h": "Lignes de bus MUTTAŞ vers Milas et Bodrum",
+        "p": [
+          "Deux lignes régulières fonctionnent toute l’année : la ligne 4-19 parcourt environ 28 km via Koru et le carrefour de Baharlı jusqu’au centre de Milas, tandis que la ligne 4-20 relie Güllük à Bodrum sur un trajet d’environ 36 km.",
+          "MUTTAŞ indique que ses véhicules ainsi que les minibus agréés associés (ÖTT) sont accessibles aux personnes à mobilité réduite et acceptent le paiement par carte bancaire à bord. Les horaires variant selon les jours et la saison, consultez ulasim.muttas.com.tr avant votre départ."
+        ]
+      },
+      {
+        "h": "La navette maritime saisonnière 0-4 vers Kıyıkışlacık",
+        "p": [
+          "En saison estivale, la ligne maritime MUTTAŞ 0-4 part de la jetée voisine du jardin de thé municipal pour rejoindre le port de pêche de Kıyıkışlacık, au pied d’Iasos, en environ 30 minutes.",
+          "Ce service est interrompu en hiver jusqu’à l’ouverture de la saison estivale suivante, et reste soumis aux conditions météorologiques."
+        ]
+      },
+      {
+        "h": "Où s’arrêtent les bus de l’aéroport ?",
+        "p": [
+          "Les autocars HAVAŞ et MUTTAŞ reliant l’aéroport de Milas-Bodrum à Bodrum restent sur la route principale et ne descendent pas jusqu’au port de Güllük : ils marquent l’arrêt à l’embranchement de Güllük Kavşağı.",
+          "Le centre-ville se trouvant à environ 8 km de cette bifurcation, les voyageurs chargés de bagages optent souvent pour un taxi direct depuis le terminal (~10 km au total) ou pour une correspondance en dolmuş au carrefour."
+        ]
+      },
+      {
+        "h": "Conseils pratiques sans voiture",
+        "p": [
+          "Il n’existe pas de gare ferroviaire à Güllük et les bus ne circulent pas en pleine nuit. Pour un vol très matinal ou une arrivée tardive, prévoyez un taxi.",
+          "Vérifiez toujours les tarifs en vigueur et les ajustements des jours fériés directement sur le portail MUTTAŞ."
+        ]
+      }
+    ],
+    "faq": [
+      ["Quels bus relient Güllük à Milas et Bodrum ?", "La ligne MUTTAŞ 4-19 dessert Milas et la ligne 4-20 dessert Bodrum toute l’année, en complément des dolmuş."],
+      ["Le bateau vers Iasos circule-t-il en hiver ?", "Non. La ligne maritime 0-4 est suspendue en hiver ; l’alternative consiste à contourner le golfe par la route (~35 km)."],
+      ["Peut-on payer par carte dans les bus MUTTAŞ ?", "Oui, MUTTAŞ indique que le paiement par carte bancaire est accepté à bord en plus de la carte Muğla Kart."],
+      ["Les navettes HAVAŞ entrent-elles dans le centre de Güllük ?", "Non, elles s’arrêtent à l’intersection Güllük Kavşağı sur l’axe principal, à environ 8 km du port."]
+    ]
+  },
+  "es": {
+    "slug": "autobuses-y-barco-en-gulluk",
+    "title": "Transporte público en Güllük: autobuses y barco",
+    "description": "Transporte público en Güllük: líneas MUTTAŞ 4-19 a Milas y 4-20 a Bodrum, barco estacional 0-4 a Iasos y parada del aeropuerto en Güllük Kavşağı.",
+    "answer": "El transporte público de Güllük depende de la red municipal MUTTAŞ: la línea 4-19 conecta todo el año con Milas (~28 km) y la 4-20 con Bodrum (~36 km), aceptando tarjeta bancaria a bordo. En verano opera el barco 0-4 desde el muelle hasta Kıyıkışlacık (Iasos) en unos 30 minutos, mientras que los autobuses del aeropuerto paran en el cruce de Güllük.",
+    "facts": [
+      ["Bus a Milas", "Línea MUTTAŞ 4-19 Güllük–Milas (~28 km, todo el año)"],
+      ["Bus a Bodrum", "Línea MUTTAŞ 4-20 Güllük–Bodrum (~36 km, todo el año)"],
+      ["Barco a Iasos", "Línea marítima MUTTAŞ 0-4 Güllük–Kıyıkışlacık (solo verano)"],
+      ["Bus aeropuerto", "HAVAŞ y MUTTAŞ paran en Güllük Kavşağı, en la vía principal"],
+      ["Pago y horarios", "Pago con tarjeta a bordo · consultar horarios en MUTTAŞ"]
+    ],
+    "sections": [
+      {
+        "h": "Líneas de autobús MUTTAŞ a Milas y Bodrum",
+        "p": [
+          "Dos líneas regulares comunican Güllük durante todo el año: la línea 4-19 recorre unos 28 km por Koru y el cruce de Baharlı hasta Milas, y la línea 4-20 une Güllük con Bodrum en un trayecto de unos 36 km.",
+          "MUTTAŞ indica que tanto sus autobuses como los vehículos autorizados de transporte colectivo (ÖTT) están adaptados para movilidad reducida y admiten pago con tarjeta de crédito a bordo. Dado que los horarios cambian según día y temporada, conviene verificar las salidas en ulasim.muttas.com.tr."
+        ]
+      },
+      {
+        "h": "El barco de temporada 0-4 hacia Kıyıkışlacık (Iasos)",
+        "p": [
+          "En la temporada estival, la línea marítima 0-4 zarpa junto al jardín de té municipal de Güllük rumbo al refugio pesquero de Kıyıkışlacık, pegado a las ruinas de Iasos, en unos 30 minutos.",
+          "Durante el invierno el servicio marítimo queda suspendido hasta la siguiente temporada de verano, y también puede anularse por mal estado de la mar."
+        ]
+      },
+      {
+        "h": "¿Dónde paran los autobuses del aeropuerto?",
+        "p": [
+          "Los autobuses aeroportuarios de HAVAŞ y MUTTAŞ entre Milas-Bodrum y Bodrum no entran hasta el puerto de Güllük, sino que hacen parada en el cruce de Güllük (Güllük Kavşağı) sobre la carretera principal.",
+          "Como el núcleo urbano queda a unos 8 km de ese desvío, quienes llegan con equipaje suelen tomar un taxi directo desde la terminal (~10 km en total) o enlazar en el cruce con un dolmuş."
+        ]
+      },
+      {
+        "h": "Consejos antes de viajar sin coche",
+        "p": [
+          "Güllük carece de ferrocarril y los autobuses no cubren la madrugada. Para aterrizajes nocturnos o vuelos muy tempranos conviene prever un taxi.",
+          "Confirme siempre horarios vigentes, festivos y tarifas en el portal oficial de MUTTAŞ."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿Qué autobuses van de Güllük a Milas y Bodrum?", "La línea MUTTAŞ 4-19 cubre Milas y la 4-20 llega a Bodrum todo el año, además de los minibuses dolmuş."],
+      ["¿Funciona en invierno el barco a Iasos?", "No. La línea marítima 0-4 se detiene en invierno y se reanuda en verano; fuera de temporada hay unos 35 km por carretera."],
+      ["¿Se puede pagar con tarjeta en los autobuses MUTTAŞ?", "Sí, MUTTAŞ indica que acepta tarjeta bancaria a bordo además de la tarjeta Muğla Kart."],
+      ["¿Llega el autobús HAVAŞ al centro de Güllük?", "No, se detiene en el enlace de Güllük Kavşağı sobre la carretera principal, a unos 8 km del centro."]
+    ]
+  }
+}

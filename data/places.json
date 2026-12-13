@@ -12,14 +12,22 @@
     ["Med-Inn Hotel", null, null, null, null, {"slug": "med-inn-hotel", "fact": "beachSeason"}],
     ["Güllük Yalı Boutique Otel", null, null, null, null, {"slug": "gulluk-yali-boutique-otel", "fact": "warehouses"}],
     ["Hermias Butik Pansiyon", null, null, null, null, {"slug": "hermias-butik-pansiyon", "fact": "market"}],
-    ["Roseira Mar-Inn", "Manastır kıyısı · Rehbere göre 2024’te açıldı", "Manastır shore · Listed as opened in 2024", "An der Manastır-Küste · Laut Reiseführer 2024 eröffnet", null, {"slug": "roseira-mar-inn", "fact": "beachSeason"}]
+    ["Roseira Mar-Inn", "Manastır kıyısı · Rehbere göre 2024’te açıldı", "Manastır shore · Listed as opened in 2024", "An der Manastır-Küste · Laut Reiseführer 2024 eröffnet", null, {"slug": "roseira-mar-inn", "fact": "beachSeason"}],
+    ["Urga Butik Otel", "Sıralık Caddesi · Egesu Marina yanı", "Sıralık Caddesi · By Egesu Marina", "Sıralık Caddesi · Bei der Egesu Marina", null, {"slug": "urga-butik-otel", "streetAddress": "Sıralık Caddesi No:73", "fact": "marina"}],
+    ["Roseira Beach Resort", "Çamlık Caddesi · Resort otel", "Çamlık Caddesi · Resort hotel", "Çamlık Caddesi · Resorthotel", null, {"slug": "roseira-beach-resort", "streetAddress": "Çamlık Caddesi No:15", "fact": "beachSeason"}],
+    ["Güllük Uno Elegance Otel", "344. Sokak · Güllük merkez", "344. Sokak · Central Güllük", "344. Sokak · Zentrum von Güllük", null, {"slug": "gulluk-uno-elegance-otel", "streetAddress": "344. Sokak No:2", "fact": "harbor"}],
+    ["B&B Cabana Life", "Liman çevresi · Küçük butik otel", "Harbour area · Small boutique hotel", "Hafenviertel · Kleines Boutique-Hotel", null, {"slug": "bb-cabana-life", "fact": "warehouses"}]
   ],
   "around": [
     [["İskele ve taş depolar", "Pier and stone warehouses", "Anleger und steinerne Lagerhäuser"], "Hermias ve yunus heykeli", "Hermias-and-dolphin statue", "Statue von Hermias und dem Delfin", "Güllük Hermias Heykeli", {"slug": "iskele-ve-tas-depolar", "fact": "warehouses"}],
     [["Manastır halk plajı", "Manastır public beach", "Öffentlicher Strand von Manastır"], "", "", "", "Manastır Halk Plajı Güllük", {"slug": "manastir-halk-plaji", "fact": "beachSeason", "type": "Beach"}],
-    ["Egesu Güllük Marina", null, null, null, null, {"slug": "egesu-gulluk-marina", "fact": "harbor"}],
-    ["Iasos", "Kıyıkışlacık", "Kıyıkışlacık", "Kıyıkışlacık", "Iasos Antik Kenti Kıyıkışlacık", {"slug": "iasos", "fact": "boatCheck"}],
-    [["Zeytinlikuyu plajı", "Zeytinlikuyu beach", "Strand von Zeytinlikuyu"], "", "", "", "Zeytinlikuyu Plajı Kıyıkışlacık", {"slug": "zeytinlikuyu-plaji", "fact": "beachSeason", "type": "Beach"}],
-    [["Perşembe pazarı", "Thursday market", "Donnerstagsmarkt"], "Gazhane Caddesi", "Gazhane Caddesi", "Gazhane Caddesi", "Güllük Pazarı Gazhane Caddesi", {"slug": "persembe-pazari", "fact": "market"}]
+    ["Egesu Güllük Marina", null, null, null, null, {"slug": "egesu-gulluk-marina", "geo": {"latitude": 37.2308, "longitude": 27.5858}, "fact": "harbor"}],
+    ["Iasos", "Kıyıkışlacık", "Kıyıkışlacık", "Kıyıkışlacık", "Iasos Antik Kenti Kıyıkışlacık", {"slug": "iasos", "locality": "Kıyıkışlacık", "postalCode": "48200", "geo": {"latitude": 37.2778, "longitude": 27.5864}, "fact": "boatCheck"}],
+    [["Zeytinlikuyu plajı", "Zeytinlikuyu beach", "Strand von Zeytinlikuyu"], "", "", "", "Zeytinlikuyu Plajı Kıyıkışlacık", {"slug": "zeytinlikuyu-plaji", "locality": "Kıyıkışlacık", "postalCode": "48200", "fact": "beachSeason", "type": "Beach"}],
+    [["Perşembe pazarı", "Thursday market", "Donnerstagsmarkt"], "Gazhane Caddesi", "Gazhane Caddesi", "Gazhane Caddesi", "Güllük Pazarı Gazhane Caddesi", {"slug": "persembe-pazari", "fact": "market"}],
+    [["Kıyıkışlacık", "Kıyıkışlacık", "Kıyıkışlacık"], "Iasos yanındaki balıkçı köyü", "Fishing village beside Iasos", "Fischerdorf neben Iasos", "Kıyıkışlacık, Milas", {"slug": "kiyikislacik", "locality": "Kıyıkışlacık", "postalCode": "48200", "fact": "village"}],
+    ["Port Iasos Marina", "Gökliman Koyu, Kıyıkışlacık · 150 bağlama", "Gökliman Cove, Kıyıkışlacık · 150 berths", "Bucht Gökliman, Kıyıkışlacık · 150 Liegeplätze", "Port Iasos Marina Kıyıkışlacık", {"slug": "port-iasos-marina", "locality": "Kıyıkışlacık", "postalCode": "48200", "fact": "marina"}],
+    [["Bargylia ve Tuzla Sulak Alanı", "Bargylia and Tuzla Wetland", "Bargylia und Tuzla-Feuchtgebiet"], "Boğaziçi · Karya kalıntıları ve kış kuşları", "Boğaziçi · Carian ruins and winter birds", "Boğaziçi · Karische Ruinen und Wintervögel", "Boğaziçi Tuzla Sulak Alanı Bargylia", {"slug": "bargylia-tuzla-sulak-alani", "locality": "Boğaziçi", "postalCode": "48200", "geo": {"latitude": 37.2000, "longitude": 27.5755}, "fact": "wetland"}],
+    [["Gökçeler Kanyonu ve İncirliin Mağarası", "Gökçeler Canyon and İncirliin Cave", "Gökçeler-Schlucht und İncirliin-Höhle"], "Gökçeler · 155 m mağara yolu ve vadi yürüyüşü", "Gökçeler · 155 m visitor cave trail and valley walk", "Gökçeler · 155 m Höhlenweg und Talwanderung", "İncirliin Mağarası Gökçeler Milas", {"slug": "gokceler-kanyonu-incirliin", "locality": "Gökçeler", "postalCode": "48200", "geo": {"latitude": 37.1897, "longitude": 27.7619}, "fact": "canyon"}]
   ]
 }

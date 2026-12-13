@@ -1,0 +1,254 @@
+{
+  "id": "getting-there",
+  "category": "essentials",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": ["public-transport-ferry", "overview", "gulluk-or-bodrum", "milas-day-trips"],
+  "places": ["iasos", "belediye-cay-bahcesi"],
+  "sources": [
+    ["Güllük (Vikipedi)", "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"],
+    ["Milas–Bodrum Airport (Wikipedia)", "https://en.wikipedia.org/wiki/Milas%E2%80%93Bodrum_Airport"],
+    ["4-19 Güllük–Milas (MUTTAŞ)", "https://ulasim.muttas.com.tr/hat/4-19-gulluk-milas-161"],
+    ["4-20 Güllük–Bodrum (MUTTAŞ)", "https://ulasim.muttas.com.tr/hat/4-20-gulluk-bodrum-164"]
+  ],
+  "tr": {
+    "slug": "gulluke-nasil-gidilir",
+    "title": "Güllük’e nasıl gidilir? Havalimanı, Bodrum, Milas",
+    "description": "Güllük’e Milas-Bodrum Havalimanı, Bodrum ve Milas’tan araba, MUTTAŞ otobüsü, dolmuş veya taksiyle nasıl gidilir? Mesafeler ve aktarmalar.",
+    "answer": "Güllük’e en kolay yol Milas-Bodrum Havalimanı’ndan gelmektir: yaklaşık 10 km, 15 dakika. Bodrum merkezden yaklaşık 42 km (yaklaşık 40 dakika), Milas merkezden yaklaşık 24 km uzaktadır. Araba, taksi, dolmuş veya MUTTAŞ 4-19 ve 4-20 hatları kullanılabilir; Güllük’ün kendi havalimanı ya da tren istasyonu yoktur.",
+    "facts": [
+      ["Milas-Bodrum Havalimanı", "yaklaşık 10 km · yaklaşık 15 dk"],
+      ["Bodrum merkez", "yaklaşık 42 km · yaklaşık 40 dk"],
+      ["Milas merkez", "yaklaşık 24 km"],
+      ["Toplu taşıma", "MUTTAŞ 4-19 (Milas), 4-20 (Bodrum) ve dolmuşlar"],
+      ["Demiryolu ve havalimanı", "Güllük’te yok"]
+    ],
+    "sections": [
+      {
+        "h": "Havalimanından Güllük’e nasıl gidilir?",
+        "p": [
+          "Güllük’e, Milas-Bodrum Havalimanı (BJV) kavşağında Milas–Bodrum karayolundan ayrılan yaklaşık 8 km’lik bir bağlantı yoluyla ulaşılır. Havalimanına uzaklığı kaynaklara göre 9–10 km, yolculuk süresi yaklaşık 15 dakikadır.",
+          "HAVAŞ ve MUTTAŞ havalimanı otobüsleri Güllük merkezine girmez, ana karayolu üzerindeki Güllük Kavşağı’nda durur. Bu yüzden bagajlı yolcular için terminalden taksi veya transfer almak çoğu zaman daha pratiktir; taksiye binmeden önce ücreti sormak yerinde olur."
+        ]
+      },
+      {
+        "h": "Bodrum’dan Güllük’e nasıl gidilir?",
+        "p": [
+          "Bodrum merkezden Güllük yaklaşık 42 km, yolculuk ortalama 40 dakika sürer. Toplu taşımada MUTTAŞ’ın 4-20 numaralı Güllük–Bodrum hattı (~36 km) ve dolmuşlar çalışır; araçlarda kredi kartı geçer ancak saatler sezona göre değişebildiği için ulasim.muttas.com.tr üzerinden kontrol edilmelidir.",
+          "Arabayla gidecekseniz Milas–Bodrum yolunu izleyip havalimanı kavşağından Güllük yoluna sapmanız gerekir."
+        ]
+      },
+      {
+        "h": "Milas’tan Güllük’e nasıl gidilir?",
+        "p": [
+          "Güllük idari olarak Milas’a bağlıdır ve Milas merkeze yaklaşık 24 km uzaktadır. MUTTAŞ’ın 4-19 numaralı Güllük–Milas otobüs hattı (~28 km, Koru ve Baharlı kavşağı üzerinden) ile dolmuşlar iki yerleşimi yıl boyunca bağlar. Milas, havalimanına Bodrum’dan daha yakın olduğundan yoğun sezonda geç inen bazı yolcular geceyi Milas’ta geçirir."
+        ]
+      },
+      {
+        "h": "Güllük’te araba gerekir mi?",
+        "p": [
+          "Liman ve çevresindeki iskele, çay bahçesi, restoranlar ve Gazhane Caddesi’ndeki Perşembe pazarı yürüyerek gezilebilecek bir alandadır. Körfezin karşısındaki Iasos’a ise karayoluyla yaklaşık 35 km tutar; yaz sezonunda MUTTAŞ 0-4 deniz otobüsüyle yaklaşık 30 dakikada da gidilebilir.",
+          "Park yeri, ücretler ve güncel otobüs saatleri burada listelenmez; yola çıkmadan MUTTAŞ portalından veya varışta yerinde kontrol edin."
+        ]
+      }
+    ],
+    "faq": [
+      ["Güllük’e en yakın havalimanı hangisi?", "Milas-Bodrum Havalimanı (BJV). Güllük’e yaklaşık 10 km uzaktadır ve yolculuk yaklaşık 15 dakika sürer."],
+      ["Havalimanı otobüsü Güllük merkezine girer mi?", "Hayır. HAVAŞ ve MUTTAŞ servisleri ana karayolundaki Güllük Kavşağı’nda durur; merkez sapaktan yaklaşık 8 km içeridedir."],
+      ["Güllük’e hangi MUTTAŞ hatları gider?", "MUTTAŞ 4-19 Milas’a, 4-20 Bodrum’a yıl boyunca çalışır; yaz sezonunda ise 0-4 deniz otobüsü Kıyıkışlacık’a gider."],
+      ["Güllük’te tren istasyonu var mı?", "Hayır. Güllük’ün demiryolu ve kendi havalimanı yoktur."]
+    ]
+  },
+  "en": {
+    "slug": "how-to-get-to-gulluk",
+    "title": "How to get to Güllük: airport, Bodrum and Milas",
+    "description": "How to reach Güllük from Milas-Bodrum Airport, Bodrum and Milas by car, MUTTAŞ bus, dolmuş or taxi, with approximate distances.",
+    "answer": "The easiest way to reach Güllük is from Milas-Bodrum Airport, about 10 km and 15 minutes away. Bodrum centre is about 42 km (around 40 minutes) and Milas centre about 24 km. You can come by car, taxi, dolmuş or MUTTAŞ buses 4-19 and 4-20; Güllük has no airport or railway of its own.",
+    "facts": [
+      ["Milas-Bodrum Airport", "about 10 km · about 15 min"],
+      ["Bodrum centre", "about 42 km · about 40 min"],
+      ["Milas centre", "about 24 km"],
+      ["Public transport", "MUTTAŞ 4-19 (Milas), 4-20 (Bodrum) & dolmuşes"],
+      ["Airport and railway", "None in Güllük"]
+    ],
+    "sections": [
+      {
+        "h": "How do you get from the airport to Güllük?",
+        "p": [
+          "Güllük is reached by an access road of about 8 km that leaves the Milas–Bodrum highway at the Milas-Bodrum Airport (BJV) junction. Sources give the distance from the airport as 9–10 km, and the drive takes about 15 minutes.",
+          "HAVAŞ and MUTTAŞ airport coaches stay on the main highway and stop at Güllük Junction rather than driving into town. For arrivals with luggage, a direct taxi from the terminal is usually more convenient; confirm the fare before setting off."
+        ]
+      },
+      {
+        "h": "How do you get from Bodrum to Güllük?",
+        "p": [
+          "Güllük is about 42 km from Bodrum centre, a drive of roughly 40 minutes. MUTTAŞ bus Line 4-20 (~36 km) and dolmuş minibuses run between Bodrum and Güllük; buses accept credit cards, though timetables vary by season so check ulasim.muttas.com.tr on the day.",
+          "By car, follow the Milas–Bodrum road and turn off towards Güllük at the airport junction."
+        ]
+      },
+      {
+        "h": "How do you get from Milas to Güllük?",
+        "p": [
+          "Güllük belongs administratively to Milas, and Milas centre is about 24 km away. MUTTAŞ Line 4-19 (~28 km via Koru and Baharlı junction) and local dolmuşes run year-round. Because Milas is closer to the airport than Bodrum is, some travellers landing late in peak season stay the night in Milas."
+        ]
+      },
+      {
+        "h": "Do you need a car in Güllük?",
+        "p": [
+          "The pier, tea garden, restaurants and the Thursday market on Gazhane Caddesi are within an area you can cover on foot. Iasos across the gulf is about 35 km by road, or about 30 minutes by the seasonal MUTTAŞ 0-4 sea bus.",
+          "We do not list parking charges, taxi tariffs or fixed departure times here; verify them on the official MUTTAŞ portal or locally on arrival."
+        ]
+      }
+    ],
+    "faq": [
+      ["Which airport is closest to Güllük?", "Milas-Bodrum Airport (BJV), about 10 km away, roughly 15 minutes by road."],
+      ["Do airport shuttle buses go into Güllük centre?", "No. HAVAŞ and MUTTAŞ airport buses stop on the main highway at Güllük Junction, around 8 km outside the centre."],
+      ["Which MUTTAŞ buses serve Güllük?", "Line 4-19 connects to Milas and Line 4-20 to Bodrum year-round; seasonal Sea Bus 0-4 runs to Kıyıkışlacık in summer."],
+      ["Does Güllük have a train station?", "No. Güllük has no railway and no airport of its own."]
+    ]
+  },
+  "de": {
+    "slug": "anreise-nach-gulluk",
+    "title": "Anreise nach Güllük: Flughafen, Bodrum und Milas",
+    "description": "So erreichen Sie Güllük vom Flughafen Milas-Bodrum, von Bodrum und Milas per Auto, MUTTAŞ-Bus, Dolmuş oder Taxi mit Entfernungen.",
+    "answer": "Am einfachsten erreicht man Güllük vom Flughafen Milas-Bodrum: rund 10 km, etwa 15 Minuten. Bodrum-Zentrum liegt etwa 42 km (rund 40 Minuten), Milas etwa 24 km entfernt. Auto, Taxi, Dolmuş und die MUTTAŞ-Busse 4-19 und 4-20 stehen zur Wahl; Güllük hat weder Flughafen noch Bahnhof.",
+    "facts": [
+      ["Flughafen Milas-Bodrum", "etwa 10 km · etwa 15 Min."],
+      ["Bodrum-Zentrum", "etwa 42 km · etwa 40 Min."],
+      ["Milas-Zentrum", "etwa 24 km"],
+      ["Öffentlicher Verkehr", "MUTTAŞ 4-19 (Milas), 4-20 (Bodrum) & Dolmuş"],
+      ["Flughafen und Bahn", "In Güllük nicht vorhanden"]
+    ],
+    "sections": [
+      {
+        "h": "Wie kommt man vom Flughafen nach Güllük?",
+        "p": [
+          "Güllük erreicht man über eine rund 8 km lange Zufahrtsstraße, die an der Kreuzung beim Flughafen Milas-Bodrum (BJV) von der Landstraße Milas–Bodrum abzweigt. Die Quellen nennen 9–10 km Entfernung; die Fahrt dauert etwa 15 Minuten.",
+          "Die Flughafenbusse von HAVAŞ und MUTTAŞ biegen nicht in den Ort ein, sondern halten an der Hauptstraßen-Kreuzung Güllük Kavşağı. Mit Gepäck ist vom Terminal daher meist ein direktes Taxi am bequemsten; den Preis sollte man vorab klären."
+        ]
+      },
+      {
+        "h": "Wie kommt man von Bodrum nach Güllük?",
+        "p": [
+          "Von Bodrum-Zentrum sind es etwa 42 km, die Fahrt dauert rund 40 Minuten. Die MUTTAŞ-Linie 4-20 (ca. 36 km) und Dolmuş-Kleinbusse verbinden beide Orte; Kartenzahlung ist im Bus möglich, aktuelle Abfahrten stehen auf ulasim.muttas.com.tr.",
+          "Mit dem Auto folgen Sie der Straße Milas–Bodrum und biegen an der Flughafenkreuzung Richtung Güllük ab."
+        ]
+      },
+      {
+        "h": "Wie kommt man von Milas nach Güllük?",
+        "p": [
+          "Güllük gehört verwaltungsmäßig zu Milas; das Zentrum von Milas ist etwa 24 km entfernt. Die ganzjährige MUTTAŞ-Linie 4-19 (ca. 28 km über Koru und Baharlı) sowie Dolmuşe bedienen diese Strecke. Da Milas dem Flughafen näher liegt als Bodrum, übernachten späte Fluggäste in der Hochsaison teils dort."
+        ]
+      },
+      {
+        "h": "Braucht man in Güllük ein Auto?",
+        "p": [
+          "Anleger, Teegarten, Restaurants und der Donnerstagsmarkt in der Gazhane Caddesi liegen fußläufig beieinander. Nach Iasos auf der anderen Golfseite sind es auf der Straße etwa 35 km, im Sommer mit dem MUTTAŞ-Boot 0-4 rund 30 Minuten.",
+          "Parkgebühren, Taxipreise und feste Abfahrtszeiten führen wir hier nicht auf; prüfen Sie diese bitte direkt bei MUTTAŞ oder vor Ort."
+        ]
+      }
+    ],
+    "faq": [
+      ["Welcher Flughafen liegt Güllük am nächsten?", "Der Flughafen Milas-Bodrum (BJV), etwa 10 km entfernt, rund 15 Minuten Fahrt."],
+      ["Fährt der Flughafenbus bis in den Ort Güllük?", "Nein. HAVAŞ und MUTTAŞ halten an der Abzweigung Güllük Kavşağı an der Hauptstraße, rund 8 km vor dem Zentrum."],
+      ["Welche MUTTAŞ-Linien fahren nach Güllük?", "Linie 4-19 nach Milas und Linie 4-20 nach Bodrum ganzjährig; im Sommer zudem das Boot 0-4 nach Kıyıkışlacık."],
+      ["Hat Güllük einen Bahnhof?", "Nein. Güllük hat weder Bahnanschluss noch einen eigenen Flughafen."]
+    ]
+  },
+  "fr": {
+    "slug": "aller-a-gulluk",
+    "title": "Aller à Güllük : aéroport, Bodrum et Milas",
+    "description": "Rejoindre Güllük depuis l’aéroport de Milas-Bodrum, Bodrum et Milas en voiture, bus MUTTAŞ, dolmuş ou taxi, avec distances approximatives.",
+    "answer": "Le plus simple pour rejoindre Güllük est de partir de l’aéroport de Milas-Bodrum, à environ 10 km et 15 minutes. Le centre de Bodrum est à environ 42 km (environ 40 minutes) et celui de Milas à environ 24 km. Voiture, taxi, dolmuş ou bus MUTTAŞ 4-19 et 4-20 sont possibles ; Güllük n’a ni aéroport ni gare.",
+    "facts": [
+      ["Aéroport de Milas-Bodrum", "environ 10 km · environ 15 min"],
+      ["Centre de Bodrum", "environ 42 km · environ 40 min"],
+      ["Centre de Milas", "environ 24 km"],
+      ["Transports en commun", "Bus MUTTAŞ 4-19 (Milas), 4-20 (Bodrum) et dolmuş"],
+      ["Aéroport et chemin de fer", "Aucun à Güllük"]
+    ],
+    "sections": [
+      {
+        "h": "Comment aller de l’aéroport à Güllük ?",
+        "p": [
+          "On accède à Güllük par une route d’environ 8 km qui quitte l’axe Milas–Bodrum au carrefour de l’aéroport de Milas-Bodrum (BJV). Les sources donnent 9 à 10 km depuis l’aéroport ; le trajet dure environ 15 minutes.",
+          "Les autocars HAVAŞ et MUTTAŞ de l’aéroport n’entrent pas dans le centre de Güllük et s’arrêtent à l’intersection Güllük Kavşağı sur la grand-route. Avec des bagages, un taxi direct depuis le terminal est souvent plus commode ; convenez du tarif avant le départ."
+        ]
+      },
+      {
+        "h": "Comment aller de Bodrum à Güllük ?",
+        "p": [
+          "Güllük se trouve à environ 42 km du centre de Bodrum, soit environ 40 minutes de route. La ligne de bus MUTTAŞ 4-20 (~36 km) et les minibus dolmuş assurent la liaison ; les bus acceptent la carte bancaire, et les horaires actualisés figurent sur ulasim.muttas.com.tr.",
+          "En voiture, suivez la route Milas–Bodrum et tournez vers Güllük au carrefour de l’aéroport."
+        ]
+      },
+      {
+        "h": "Comment aller de Milas à Güllük ?",
+        "p": [
+          "Güllük dépend administrativement de Milas, dont le centre est à environ 24 km. La ligne MUTTAŞ 4-19 (~28 km via Koru et Baharlı) et les dolmuş circulent toute l’année. Milas étant plus proche de l’aéroport que Bodrum, certains voyageurs arrivant tard en haute saison y passent la nuit."
+        ]
+      },
+      {
+        "h": "Faut-il une voiture à Güllük ?",
+        "p": [
+          "La jetée, le jardin de thé, les restaurants et le marché du jeudi sur Gazhane Caddesi se parcourent à pied. Iasos, de l’autre côté du golfe, est à environ 35 km par la route, ou à environ 30 minutes avec le bateau saisonnier MUTTAŞ 0-4.",
+          "Nous ne publions pas ici de tarifs précis ni d’horaires fixes : vérifiez-les sur le site de MUTTAŞ ou à l’arrivée."
+        ]
+      }
+    ],
+    "faq": [
+      ["Quel est l’aéroport le plus proche de Güllük ?", "L’aéroport de Milas-Bodrum (BJV), à environ 10 km, soit environ 15 minutes par la route."],
+      ["Les navettes d’aéroport vont-elles au port de Güllük ?", "Non. Les bus HAVAŞ et MUTTAŞ marquent l’arrêt à l’embranchement Güllük Kavşağı sur la grand-route, à environ 8 km du centre."],
+      ["Quelles lignes MUTTAŞ desservent Güllük ?", "La ligne 4-19 va à Milas et la 4-20 à Bodrum toute l’année ; en été, le bateau 0-4 rejoint Kıyıkışlacık."],
+      ["Güllük a-t-il une gare ?", "Non. Güllük n’a ni chemin de fer ni aéroport."]
+    ]
+  },
+  "es": {
+    "slug": "como-llegar-a-gulluk",
+    "title": "Cómo llegar a Güllük: aeropuerto, Bodrum y Milas",
+    "description": "Cómo llegar a Güllük desde el aeropuerto de Milas-Bodrum, Bodrum y Milas en coche, autobús MUTTAŞ, dolmuş o taxi, con distancias.",
+    "answer": "La forma más sencilla de llegar a Güllük es desde el aeropuerto de Milas-Bodrum, a unos 10 km y 15 minutos. El centro de Bodrum está a unos 42 km (unos 40 minutos) y el de Milas a unos 24 km. Se puede ir en coche, taxi, dolmuş o las líneas MUTTAŞ 4-19 y 4-20; Güllük no tiene aeropuerto ni tren.",
+    "facts": [
+      ["Aeropuerto de Milas-Bodrum", "unos 10 km · unos 15 min"],
+      ["Centro de Bodrum", "unos 42 km · unos 40 min"],
+      ["Centro de Milas", "unos 24 km"],
+      ["Transporte público", "MUTTAŞ 4-19 (Milas), 4-20 (Bodrum) y dolmuş"],
+      ["Aeropuerto y ferrocarril", "No hay en Güllük"]
+    ],
+    "sections": [
+      {
+        "h": "¿Cómo llegar a Güllük desde el aeropuerto?",
+        "p": [
+          "A Güllük se llega por una carretera secundaria de unos 8 km que parte de la vía Milas–Bodrum en el cruce del aeropuerto de Milas-Bodrum (BJV). Las fuentes dan 9–10 km desde el aeropuerto; el trayecto dura unos 15 minutos.",
+          "Los autobuses aeroportuarios de HAVAŞ y MUTTAŞ no entran hasta el centro de Güllük, sino que paran en la carretera principal a la altura de Güllük Kavşağı. Si viaja con equipaje, suele resultar más cómodo tomar un taxi directo desde la terminal y acordar el importe antes de salir."
+        ]
+      },
+      {
+        "h": "¿Cómo llegar a Güllük desde Bodrum?",
+        "p": [
+          "Güllük está a unos 42 km del centro de Bodrum, unos 40 minutos en coche. La línea de autobús MUTTAŞ 4-20 (~36 km) y los minibuses dolmuş enlazan ambas localidades; en los autobuses se acepta tarjeta bancaria y los horarios vigentes se consultan en ulasim.muttas.com.tr.",
+          "En coche, siga la carretera Milas–Bodrum y tome el desvío hacia Güllük en el cruce del aeropuerto."
+        ]
+      },
+      {
+        "h": "¿Cómo llegar a Güllük desde Milas?",
+        "p": [
+          "Güllük depende administrativamente de Milas, cuyo centro está a unos 24 km. La línea MUTTAŞ 4-19 (~28 km por Koru y Baharlı) y los dolmuş funcionan todo el año. Como Milas está más cerca del aeropuerto que Bodrum, algunos viajeros que aterrizan tarde en temporada alta pasan la noche en Milas."
+        ]
+      },
+      {
+        "h": "¿Hace falta coche en Güllük?",
+        "p": [
+          "El muelle, el jardín de té, los restaurantes y el mercado de los jueves en Gazhane Caddesi se recorren a pie. Iasos, al otro lado del golfo, está a unos 35 km por carretera, o a unos 30 minutos en el barco estacional MUTTAŞ 0-4.",
+          "Aquí no detallamos tarifas de aparcamiento ni horarios fijos; compruébelos en la web oficial de MUTTAŞ o al llegar."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿Cuál es el aeropuerto más cercano a Güllük?", "El aeropuerto de Milas-Bodrum (BJV), a unos 10 km, unos 15 minutos por carretera."],
+      ["¿Llegan los autobuses del aeropuerto al centro de Güllük?", "No. HAVAŞ y MUTTAŞ paran en el cruce de Güllük Kavşağı sobre la carretera principal, a unos 8 km del núcleo urbano."],
+      ["¿Qué líneas MUTTAŞ conectan con Güllük?", "La línea 4-19 va a Milas y la 4-20 a Bodrum todo el año; en verano, el barco 0-4 navega hasta Kıyıkışlacık."],
+      ["¿Tiene Güllük estación de tren?", "No. Güllük no tiene ferrocarril ni aeropuerto propio."]
+    ]
+  }
+}

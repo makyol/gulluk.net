@@ -43,7 +43,11 @@
       "warehouses": "Limandaki taş depolar bugün dükkân ve restoran olarak kullanılıyor.",
       "market": "Perşembe pazarı Gazhane Caddesi’nde kurulur.",
       "beachSeason": "Plaj sezonu mayıstan ekime sürer.",
-      "harbor": "Güllük limanı yıl boyunca çalışır."
+      "harbor": "Güllük limanı yıl boyunca çalışır.",
+      "marina": "Güllük ve Kıyıkışlacık tarafındaki marinalar Milas-Bodrum Havalimanı’na yaklaşık 10 km veya yarım saatlik körfez çevresi mesafesindedir.",
+      "village": "Kıyıkışlacık, Güllük’ün karşı kıyısında Iasos kalıntılarıyla iç içe küçük bir balıkçı köyüdür.",
+      "wetland": "Boğaziçi’ndeki Tuzla Sulak Alanı göçmen kuşların, özellikle kış aylarında flamingoların uğrak yeridir.",
+      "canyon": "Gökçeler Kanyonu’ndaki İncirliin Mağarası, Milas ile havalimanı arasında yaklaşık 155 metrelik yürüyüş yoluyla gezilebilen koruma altındaki bir mağaradır."
     }
   },
   "en": {
@@ -90,7 +94,11 @@
       "warehouses": "The stone warehouses at the harbor now house shops and restaurants.",
       "market": "The Thursday market takes place on Gazhane Caddesi.",
       "beachSeason": "Beach season runs from May through October.",
-      "harbor": "Güllük harbor works year-round."
+      "harbor": "Güllük harbor works year-round.",
+      "marina": "The marinas on the Güllük and Kıyıkışlacık sides of the gulf lie roughly 10 km from Milas-Bodrum Airport or across the sheltered cove.",
+      "village": "Kıyıkışlacık is a small fishing village built beside the ruins of ancient Iasos across the gulf from Güllük.",
+      "wetland": "Tuzla Wetland near Boğaziçi is an Important Bird Area where migratory birds and winter flamingos gather.",
+      "canyon": "İncirliin Cave inside Gökçeler Canyon offers a 155-metre protected walkway in the valley roughly 10 km from the airport."
     }
   },
   "de": {
@@ -137,7 +145,11 @@
       "warehouses": "In den steinernen Lagerhäusern am Hafen befinden sich heute Läden und Restaurants.",
       "market": "Der Donnerstagsmarkt findet in der Gazhane Caddesi statt.",
       "beachSeason": "Die Strandsaison dauert von Mai bis Oktober.",
-      "harbor": "Der Hafen von Güllük ist das ganze Jahr in Betrieb."
+      "harbor": "Der Hafen von Güllük ist das ganze Jahr in Betrieb.",
+      "marina": "Die Marinas auf der Seite von Güllük und Kıyıkışlacık liegen rund 10 km vom Flughafen Milas-Bodrum entfernt beziehungsweise in einer geschützten Bucht.",
+      "village": "Kıyıkışlacık ist ein kleines Fischerdorf direkt bei den Ruinen des antiken Iasos auf der anderen Seite des Golfs.",
+      "wetland": "Das Tuzla-Feuchtgebiet bei Boğaziçi ist ein wichtiges Vogelschutzgebiet, in dem im Winter zahlreiche Zugvögel und Flamingos rasten.",
+      "canyon": "Die İncirliin-Höhle in der Gökçeler-Schlucht bietet einen 155 Meter langen, geschützten Besucherweg rund 10 km vom Flughafen entfernt."
     }
   }
 }

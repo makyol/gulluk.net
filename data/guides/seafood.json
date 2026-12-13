@@ -1,0 +1,448 @@
+{
+  "id": "seafood",
+  "category": "culture",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "thursday-market-olive-oil",
+    "overview",
+    "beaches-swimming",
+    "one-day-itinerary"
+  ],
+  "places": [
+    "gulluk-ata-restoran",
+    "berkhan-restaurant",
+    "eski-depo",
+    "polat-global-cafe-restaurant",
+    "belediye-cay-bahcesi"
+  ],
+  "sources": [
+    [
+      "Güllük (Vikipedi)",
+      "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"
+    ],
+    [
+      "Güllük (Wikipedia)",
+      "https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk"
+    ],
+    [
+      "Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)",
+      "https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK"
+    ]
+  ],
+  "tr": {
+    "slug": "gulluk-balik-ve-deniz-urunleri",
+    "title": "Güllük’te balık ve deniz ürünleri rehberi",
+    "description": "Güllük’te hangi balıklar yenir, çiftlik ve doğal balık nasıl ayırt edilir, sipariş verirken neye bakılır? Lüfer, kefal, yılan balığı ve dalyan havyarı.",
+    "answer": "Güllük’te balık denince lüfer, kefal, yılan balığı, çiftlik levreği ve çipurası ile dalyan havyarı akla gelir. Sipariş vermeden önce fiyatı ve balığın doğal mı çiftlik mi olduğunu sormak, balığı tartırarak almak en sağlıklı yoldur.",
+    "facts": [
+      [
+        "Yerel balıklar",
+        "Lüfer, kefal, yılan balığı, çipura, levrek, sargoz, mercan"
+      ],
+      [
+        "Dalyan",
+        "Kasabanın kuzeyinde bir dalyan (lagün balıkçılığı) var"
+      ],
+      [
+        "Çiftlik balığı",
+        "Körfezin birçok koyunda çipura ve levrek yetiştirilir"
+      ],
+      [
+        "Sipariş",
+        "Fiyatı ve balığın kaynağını önceden sorun"
+      ],
+      [
+        "Fiyatlar",
+        "Bu rehber fiyat vermez; menüden ya da servisten öğrenin"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Güllük’te hangi balıklar yenir?",
+        "p": [
+          "Güllük bir balıkçı limanı mahallesi ve mutfağı denize dönük. Vikipedi’ye göre dalyanda ve denizde çipura, levrek, sargoz, mercan, lüfer, kefal, dil balığı, istavrit, palamut ve yılan balığı avlanıyor. Bunların hepsi her gün masada olmaz; mevsime ve tezgâha göre değişir.",
+          "Bu sitede öne çıkan başlıklar lüfer, kefal, yılan balığı, çiftlik levreği ve çipurası ile dalyan havyarı. Havyar ve yılan balığı her yerde bulunmayabilir; ilgileniyorsanız önce sorun."
+        ]
+      },
+      {
+        "h": "Çiftlik balığı mı, doğal balık mı?",
+        "p": [
+          "Körfezin birçok koyunda çipura ve levrek çiftliği bulunuyor. Çiftlik balığı düzenli bulunur ve genellikle daha ulaşılabilir bir seçenektir; doğal (avlanmış) balık ise mevsime ve ava bağlıdır. İkisi de dürüstçe sunulduğunda geçerli bir tercihtir.",
+          "Garsona ya da balıkçıya “doğal mı, çiftlik mi?” diye sormaktan çekinmeyin. Doğal balığın fiyatı genellikle farklı olur; tarifeyi önceden öğrenmek sürprizleri önler. Körfezdeki balık çiftlikleri ayrıca bir çevre tartışması konusudur."
+        ]
+      },
+      {
+        "h": "Nasıl sipariş verilir?",
+        "p": [
+          "Geleneksel yöntem şöyle: Tezgâhta ya da buzluktaki balığı görün, hangisini istediğinizi söyleyin, kilogram fiyatını sorun ve balığın tartılmasını isteyin. Böylece toplam tutarı pişmeden önce bilirsiniz. Pişirme şeklini (ızgara, tava, buğulama) de o sırada seçebilirsiniz.",
+          "Mezeler genellikle önce gelir. Hangilerinin hesaba eklendiğini sormak, özellikle kalabalık sofralarda faydalıdır. İçecek ve ekmek için de aynı şey geçerli."
+        ]
+      },
+      {
+        "h": "Nerede yenir?",
+        "p": [
+          "Bu sitenin listesinde balık ve meze için Güllük Ata Restoran (Manastır Caddesi), limanda 1994’ten beri hizmet veren Berkhan Restaurant ve İskele Caddesi’ndeki eski depoda yer alan Eski Depo var. Manastır halk plajı yanındaki Polat Global Cafe & Restaurant sezonda plaj çıkışı için uygun bir durak.",
+          "Çalışma saatleri ve fiyatlar için doğrudan işletmeyle iletişime geçin. Bu site fiyat veya saat listelemez."
+        ]
+      },
+      {
+        "h": "Dalyan nedir, havyar nereden gelir?",
+        "p": [
+          "Dalyan, denizle bağlantılı sığ bir lagünde, sabit bir ağ ve bölmelerle yapılan geleneksel balıkçılıktır. Güllük’ün kuzeyinde böyle bir dalyan bulunuyor; kefal ve yılan balığı gibi lagün balıkları ve dalyan havyarı bu bölgeyle anılır.",
+          "Havyarın ve lagün balıklarının hangi gün mevcut olduğu değişir. Kesin bilgi için restoranı ya da balıkçıyı arayın; elde olmayan bir ürün için yalnızca bu rehbere güvenmeyin."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Güllük’te hangi balık ünlüdür?",
+        "Lüfer, kefal, yılan balığı, çiftlik levreği ve çipurası ile dalyan havyarı bölgeyle anılan ürünlerdir. Hangisinin o gün bulunduğunu işletmeye sorun."
+      ],
+      [
+        "Balığın doğal mı çiftlik mi olduğunu nasıl anlarım?",
+        "En güvenilir yol sormaktır. Doğal balığın fiyatı genellikle farklıdır; kaynağı ve kilogram fiyatını sipariş öncesinde öğrenin."
+      ],
+      [
+        "Balık fiyatları ne kadar?",
+        "Bu rehber fiyat vermez. Fiyatlar tür, mevsim ve işletmeye göre değişir; sipariş vermeden önce sorun ve balığı tarttırın."
+      ],
+      [
+        "Balık için en iyi zaman ne zaman?",
+        "Liman yıl boyunca çalışır, ancak deniz kenarı keyfi için mayıs–ekim arası daha uygundur. Hangi türün ne zaman bulunduğunu işletmelere sorun."
+      ]
+    ]
+  },
+  "en": {
+    "slug": "gulluk-fish-and-seafood",
+    "title": "Fish and seafood in Güllük: what to order",
+    "description": "Which fish to eat in Güllük, how to tell wild from farmed, and how to order: bluefish, grey mullet, eel, sea bass, bream and lagoon roe.",
+    "answer": "Güllük is known locally for bluefish (lüfer), grey mullet (kefal), eel, farmed sea bass and sea bream, and lagoon roe. Ask the price and whether the fish is wild or farmed before you order, and have it weighed at the table or counter.",
+    "facts": [
+      [
+        "Local fish",
+        "Bluefish, grey mullet, eel, sea bream, sea bass, sargo, pandora"
+      ],
+      [
+        "Lagoon",
+        "A lagoon fishery (dalyan) lies north of the town"
+      ],
+      [
+        "Farmed fish",
+        "Many coves in the gulf hold bream and bass farms"
+      ],
+      [
+        "Ordering",
+        "Ask the price and the source before you order"
+      ],
+      [
+        "Prices",
+        "Not listed here; check the menu or ask the staff"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Which fish do people eat in Güllük?",
+        "p": [
+          "Güllük is a fishing-harbour neighbourhood of Milas, and its food looks to the sea. According to Turkish Wikipedia, sea bream (çipura), sea bass (levrek), sargo, pandora (mercan), bluefish (lüfer), grey mullet (kefal), sole, horse mackerel, bonito and eel are caught in the lagoon and the sea. Not all of them reach the table every day; it depends on season and catch.",
+          "The species this site highlights are bluefish, grey mullet, eel, farmed sea bass and bream, and lagoon roe. Roe and eel are not on every menu, so ask first if you want them."
+        ]
+      },
+      {
+        "h": "Wild or farmed?",
+        "p": [
+          "Many coves around the gulf hold sea bream and sea bass farms. Farmed fish is steadily available and usually the easier choice; wild fish depends on season and catch. Both are legitimate choices when the restaurant is honest about which is which.",
+          "Simply ask: “wild or farmed?” Wild fish is often priced differently, so learning the rate beforehand avoids surprises. The fish farms in the gulf are also the subject of an environmental debate, which some visitors take into account."
+        ]
+      },
+      {
+        "h": "How do you order fish the local way?",
+        "p": [
+          "The usual routine: look at the fish on the counter or on ice, say which one you want, ask the price per kilo and have it weighed. That way you know the total before it is cooked. You can choose the preparation, such as grilled, fried or steamed, at the same time.",
+          "Meze normally arrive first. It is reasonable to ask which ones are added to the bill, especially at a large table. The same goes for bread and drinks."
+        ]
+      },
+      {
+        "h": "Where can you eat fish?",
+        "p": [
+          "This site lists Güllük Ata Restoran (Manastır Caddesi) for fish and meze, Berkhan Restaurant at the harbour (since 1994), and Eski Depo in an old warehouse on İskele Caddesi. Polat Global Cafe & Restaurant, beside Manastır public beach, is a convenient stop after swimming in season.",
+          "Check opening hours and prices directly with each business. This site does not list them."
+        ]
+      },
+      {
+        "h": "What is the dalyan, and where does the roe come from?",
+        "p": [
+          "A dalyan is a traditional lagoon fishery: fixed nets and chambers in a shallow lagoon connected to the sea. One lies north of Güllük, and lagoon fish such as grey mullet and eel, as well as dalyan roe, are associated with the area.",
+          "Whether roe or lagoon fish are available on a given day varies. Ask the restaurant or fishmonger rather than relying on a guide."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "What fish is Güllük known for?",
+        "Bluefish, grey mullet, eel, farmed sea bass and sea bream, and lagoon roe are the products associated with the area. Ask what is available that day."
+      ],
+      [
+        "How can I tell if fish is wild or farmed?",
+        "The most reliable way is to ask. Wild fish is usually priced differently, so find out the source and the price per kilo before ordering."
+      ],
+      [
+        "How much does fish cost?",
+        "This guide does not list prices. They vary by species, season and restaurant; ask first and have the fish weighed."
+      ],
+      [
+        "When is the best time to eat fish in Güllük?",
+        "The harbour works all year, but May to October is more pleasant for sitting by the sea. Ask each restaurant which species are available."
+      ]
+    ]
+  },
+  "de": {
+    "slug": "gulluk-fisch-und-meeresfruechte",
+    "title": "Fisch und Meeresfrüchte in Güllük: Was bestellen?",
+    "description": "Fisch und Meze in Güllük: Blaufisch (Lüfer), Meeräsche, Aal, Wolfsbarsch, Dorade und Dalyan-Rogen – Tipps zum Bestellen im Hafen.",
+    "answer": "In Güllük sind Blaufisch (Lüfer), Meeräsche (Kefal), Aal, Zuchtwolfsbarsch, Zuchtdorade und Rogen aus der Lagune bekannt. Fragen Sie vor der Bestellung nach Preis und Herkunft (Wildfang oder Zucht) und lassen Sie den Fisch wiegen.",
+    "facts": [
+      [
+        "Lokale Fische",
+        "Blaufisch, Meeräsche, Aal, Dorade, Wolfsbarsch, Geißbrasse, Rotbrasse"
+      ],
+      [
+        "Lagune",
+        "Nördlich des Ortes liegt eine Lagunenfischerei (Dalyan)"
+      ],
+      [
+        "Zuchtfisch",
+        "In vielen Buchten des Golfs gibt es Dorade- und Wolfsbarschzuchten"
+      ],
+      [
+        "Bestellen",
+        "Preis und Herkunft vorher erfragen"
+      ],
+      [
+        "Preise",
+        "Hier nicht aufgeführt; auf der Karte oder beim Personal erfragen"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Welche Fische isst man in Güllük?",
+        "p": [
+          "Güllük ist ein Fischerhafen-Viertel von Milas, und die Küche ist aufs Meer ausgerichtet. Laut der türkischen Wikipedia werden in Lagune und Meer Dorade (Çipura), Wolfsbarsch (Levrek), Geißbrasse, Rotbrasse (Mercan), Blaufisch (Lüfer), Meeräsche (Kefal), Seezunge, Holzmakrele, Pelamide und Aal gefangen. Nicht alles liegt jeden Tag auf dem Tisch; es hängt von Saison und Fang ab.",
+          "Diese Seite hebt Blaufisch, Meeräsche, Aal, Zuchtwolfsbarsch und -dorade sowie Lagunenrogen hervor. Rogen und Aal stehen nicht überall auf der Karte; fragen Sie also vorher nach."
+        ]
+      },
+      {
+        "h": "Wildfang oder Zucht?",
+        "p": [
+          "In vielen Buchten rund um den Golf gibt es Zuchten für Dorade und Wolfsbarsch. Zuchtfisch ist verlässlich verfügbar und meist die einfachere Wahl; Wildfisch hängt von Saison und Fang ab. Beides ist in Ordnung, solange das Restaurant ehrlich angibt, was es serviert.",
+          "Fragen Sie einfach: „Wild oder Zucht?“ Wildfisch wird oft anders bepreist; wer den Preis kennt, erlebt keine Überraschung. Die Fischzuchten im Golf sind zudem Gegenstand einer Umweltdebatte, die manche Gäste berücksichtigen."
+        ]
+      },
+      {
+        "h": "Wie bestellt man Fisch auf lokale Art?",
+        "p": [
+          "Üblich ist: Sie schauen sich den Fisch an der Theke oder auf Eis an, sagen, welchen Sie möchten, fragen nach dem Kilopreis und lassen ihn wiegen. So kennen Sie den Betrag vor dem Garen. Die Zubereitung – gegrillt, gebraten oder gedämpft – wählen Sie gleich mit.",
+          "Meze kommen meist zuerst. Es ist völlig normal zu fragen, welche davon berechnet werden, vor allem an großen Tischen. Das gilt auch für Brot und Getränke."
+        ]
+      },
+      {
+        "h": "Wo isst man Fisch?",
+        "p": [
+          "Diese Seite führt für Fisch und Meze das Güllük Ata Restoran (Manastır Caddesi), das Berkhan Restaurant am Hafen (seit 1994) und das Eski Depo in einem alten Lagerhaus an der İskele Caddesi auf. Das Polat Global Cafe & Restaurant am öffentlichen Strand von Manastır bietet sich in der Saison nach dem Baden an.",
+          "Öffnungszeiten und Preise erfragen Sie bitte direkt bei den Betrieben. Diese Seite nennt sie nicht."
+        ]
+      },
+      {
+        "h": "Was ist ein Dalyan, und woher kommt der Rogen?",
+        "p": [
+          "Ein Dalyan ist eine traditionelle Lagunenfischerei mit festen Netzen und Kammern in einer flachen, mit dem Meer verbundenen Lagune. Nördlich von Güllük liegt ein solcher Dalyan; Lagunenfische wie Meeräsche und Aal sowie Dalyan-Rogen werden mit der Gegend verbunden.",
+          "Ob Rogen oder Lagunenfisch an einem bestimmten Tag erhältlich ist, wechselt. Fragen Sie im Restaurant oder beim Fischhändler, statt sich auf einen Reiseführer zu verlassen."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Für welchen Fisch ist Güllük bekannt?",
+        "Blaufisch, Meeräsche, Aal, Zuchtwolfsbarsch und -dorade sowie Lagunenrogen werden mit der Gegend verbunden. Fragen Sie nach dem Tagesangebot."
+      ],
+      [
+        "Wie erkenne ich, ob der Fisch wild oder aus Zucht ist?",
+        "Am zuverlässigsten fragen Sie nach. Wildfisch kostet meist anders; erfragen Sie Herkunft und Kilopreis vor der Bestellung."
+      ],
+      [
+        "Was kostet Fisch in Güllük?",
+        "Dieser Führer nennt keine Preise. Sie hängen von Art, Saison und Lokal ab; fragen Sie vorher und lassen Sie den Fisch wiegen."
+      ],
+      [
+        "Wann ist die beste Zeit für Fisch in Güllük?",
+        "Der Hafen arbeitet das ganze Jahr, doch von Mai bis Oktober sitzt man angenehmer am Wasser. Fragen Sie in den Lokalen, welche Arten gerade da sind."
+      ]
+    ]
+  },
+  "fr": {
+    "slug": "gulluk-poisson-et-fruits-de-mer",
+    "title": "Poisson et fruits de mer à Güllük : que commander ?",
+    "description": "Quels poissons manger à Güllük, comment distinguer sauvage et d’élevage, et comment commander : lüfer, mulet, anguille, bar, daurade, poutargue de lagune.",
+    "answer": "À Güllük, on associe au lieu le lüfer, le mulet, l’anguille, le bar et la daurade d’élevage, ainsi que les œufs de la lagune. Demandez le prix et si le poisson est sauvage ou d’élevage avant de commander, puis faites-le peser.",
+    "facts": [
+      [
+        "Poissons locaux",
+        "Lüfer, mulet, anguille, daurade, bar, sar, pagre"
+      ],
+      [
+        "Lagune",
+        "Une pêcherie de lagune (dalyan) se trouve au nord de la ville"
+      ],
+      [
+        "Élevage",
+        "De nombreuses criques du golfe abritent des élevages de daurades et de bars"
+      ],
+      [
+        "Commande",
+        "Demandez le prix et l’origine avant de commander"
+      ],
+      [
+        "Prix",
+        "Non indiqués ici ; voir la carte ou demander au personnel"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Quels poissons mange-t-on à Güllük ?",
+        "p": [
+          "Güllük est un quartier de port de pêche de Milas, et sa cuisine regarde vers la mer. Selon Wikipédia en turc, on pêche dans la lagune et en mer la daurade (çipura), le bar (levrek), le sar, le pagre (mercan), le lüfer (tassergal), le mulet (kefal), la sole, le chinchard, la bonite et l’anguille. Tous ne figurent pas à la carte chaque jour : cela dépend de la saison et de la pêche.",
+          "Ce site met en avant le lüfer, le mulet, l’anguille, le bar et la daurade d’élevage, ainsi que les œufs de la lagune. Ceux-ci et l’anguille ne sont pas partout au menu ; demandez avant."
+        ]
+      },
+      {
+        "h": "Sauvage ou d’élevage ?",
+        "p": [
+          "De nombreuses criques du golfe abritent des élevages de daurades et de bars. Le poisson d’élevage est disponible régulièrement et souvent plus simple à choisir ; le poisson sauvage dépend de la saison et de la pêche. Les deux se valent tant que le restaurant dit clairement ce qu’il sert.",
+          "Posez simplement la question : « sauvage ou d’élevage ? ». Le poisson sauvage est souvent vendu à un autre tarif ; connaître le prix évite les surprises. Les élevages du golfe font aussi l’objet d’un débat environnemental dont certains visiteurs tiennent compte."
+        ]
+      },
+      {
+        "h": "Comment commander à la mode locale ?",
+        "p": [
+          "Le rituel habituel : regarder le poisson au comptoir ou sur la glace, indiquer lequel vous voulez, demander le prix au kilo et le faire peser. Vous connaissez ainsi le montant avant la cuisson. Vous choisissez en même temps le mode de préparation : grillé, frit ou à la vapeur.",
+          "Les meze arrivent généralement en premier. Il est normal de demander lesquels sont facturés, surtout à une grande table. Il en va de même pour le pain et les boissons."
+        ]
+      },
+      {
+        "h": "Où manger du poisson ?",
+        "p": [
+          "Ce site répertorie pour le poisson et les meze Güllük Ata Restoran (Manastır Caddesi), Berkhan Restaurant sur le port (depuis 1994) et Eski Depo, dans un ancien entrepôt de İskele Caddesi. Polat Global Cafe & Restaurant, à côté de la plage publique de Manastır, est une halte pratique après la baignade en saison.",
+          "Renseignez-vous directement auprès de chaque établissement pour les horaires et les prix. Ce site ne les indique pas."
+        ]
+      },
+      {
+        "h": "Qu’est-ce que le dalyan, et d’où viennent les œufs ?",
+        "p": [
+          "Un dalyan est une pêcherie traditionnelle de lagune : filets fixes et enclos dans une lagune peu profonde reliée à la mer. Il en existe un au nord de Güllük ; des poissons de lagune comme le mulet et l’anguille, ainsi que les œufs de dalyan, sont associés à la région.",
+          "La disponibilité des œufs ou des poissons de lagune varie d’un jour à l’autre. Interrogez le restaurant ou le poissonnier plutôt que de vous fier à un guide."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Quel poisson est associé à Güllük ?",
+        "Le lüfer, le mulet, l’anguille, le bar et la daurade d’élevage, ainsi que les œufs de la lagune. Demandez ce qui est disponible le jour même."
+      ],
+      [
+        "Comment savoir si le poisson est sauvage ou d’élevage ?",
+        "Le plus sûr est de demander. Le poisson sauvage est généralement à un autre prix ; renseignez-vous sur l’origine et le prix au kilo avant de commander."
+      ],
+      [
+        "Combien coûte le poisson ?",
+        "Ce guide n’indique pas de prix. Ils varient selon l’espèce, la saison et le restaurant ; demandez d’abord et faites peser le poisson."
+      ],
+      [
+        "Quelle est la meilleure période pour manger du poisson à Güllük ?",
+        "Le port fonctionne toute l’année, mais de mai à octobre il est plus agréable de s’installer au bord de l’eau. Demandez aux restaurants quelles espèces sont disponibles."
+      ]
+    ]
+  },
+  "es": {
+    "slug": "gulluk-pescado-y-marisco",
+    "title": "Pescado y marisco en Güllük: qué pedir",
+    "description": "Qué pescados comer en Güllük, cómo distinguir salvaje y de piscifactoría y cómo pedir: lüfer, mújol, anguila, lubina, dorada y huevas de laguna.",
+    "answer": "En Güllük se asocian al lugar el lüfer, el mújol, la anguila, la lubina y la dorada de cría, además de las huevas de la laguna. Antes de pedir, pregunte el precio y si el pescado es salvaje o de cría, y pida que lo pesen.",
+    "facts": [
+      [
+        "Pescados locales",
+        "Lüfer, mújol, anguila, dorada, lubina, sargo, breca"
+      ],
+      [
+        "Laguna",
+        "Al norte del pueblo hay una pesquería de laguna (dalyan)"
+      ],
+      [
+        "Pescado de cría",
+        "Muchas calas del golfo tienen criaderos de dorada y lubina"
+      ],
+      [
+        "Pedir",
+        "Pregunte el precio y el origen antes de pedir"
+      ],
+      [
+        "Precios",
+        "No se indican aquí; consulte la carta o al personal"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "¿Qué pescados se comen en Güllük?",
+        "p": [
+          "Güllük es un barrio portuario y pesquero de Milas, y su cocina mira al mar. Según la Wikipedia turca, en la laguna y en el mar se capturan dorada (çipura), lubina (levrek), sargo, breca (mercan), pez azul o lüfer, mújol (kefal), lenguado, jurel, bonito y anguila. No todos llegan a la mesa cada día: depende de la temporada y de la captura.",
+          "Esta web destaca el lüfer, el mújol, la anguila, la lubina y la dorada de cría, y las huevas de laguna. Estas y la anguila no están en todas las cartas, así que conviene preguntar antes."
+        ]
+      },
+      {
+        "h": "¿Salvaje o de cría?",
+        "p": [
+          "En muchas calas del golfo hay criaderos de dorada y lubina. El pescado de cría se consigue con regularidad y suele ser la opción más sencilla; el salvaje depende de la temporada y de la pesca. Ambos son válidos si el restaurante es claro sobre lo que sirve.",
+          "Basta con preguntar: «¿salvaje o de cría?». El pescado salvaje suele tener otro precio, y conocerlo de antemano evita sorpresas. Los criaderos del golfo son además objeto de un debate medioambiental que algunos visitantes tienen en cuenta."
+        ]
+      },
+      {
+        "h": "¿Cómo se pide el pescado al estilo local?",
+        "p": [
+          "Lo habitual: mirar el pescado en el mostrador o sobre hielo, decir cuál quiere, preguntar el precio por kilo y pedir que lo pesen. Así sabe el importe antes de cocinarlo. En ese momento también elige la preparación: a la parrilla, frito o al vapor.",
+          "Los meze suelen llegar primero. Es normal preguntar cuáles se cobran, sobre todo en mesas grandes. Lo mismo vale para el pan y las bebidas."
+        ]
+      },
+      {
+        "h": "¿Dónde comer pescado?",
+        "p": [
+          "Esta web incluye para pescado y meze Güllük Ata Restoran (Manastır Caddesi), Berkhan Restaurant en el puerto (desde 1994) y Eski Depo, en un antiguo almacén de İskele Caddesi. Polat Global Cafe & Restaurant, junto a la playa pública de Manastır, es una parada cómoda tras el baño en temporada.",
+          "Consulte horarios y precios directamente con cada negocio; esta web no los indica."
+        ]
+      },
+      {
+        "h": "¿Qué es el dalyan y de dónde vienen las huevas?",
+        "p": [
+          "Un dalyan es una pesquería tradicional de laguna: redes fijas y compartimentos en una laguna poco profunda conectada con el mar. Hay uno al norte de Güllük, y peces de laguna como el mújol y la anguila, así como las huevas de dalyan, se asocian a la zona.",
+          "La disponibilidad de huevas o de pescado de laguna cambia de un día a otro. Pregunte en el restaurante o en la pescadería en lugar de fiarse de una guía."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué pescado es típico de Güllük?",
+        "El lüfer, el mújol, la anguila, la lubina y la dorada de cría y las huevas de laguna se asocian a la zona. Pregunte qué hay ese día."
+      ],
+      [
+        "¿Cómo sé si el pescado es salvaje o de cría?",
+        "Lo más fiable es preguntar. El salvaje suele costar distinto; averigüe el origen y el precio por kilo antes de pedir."
+      ],
+      [
+        "¿Cuánto cuesta el pescado?",
+        "Esta guía no indica precios. Varían según la especie, la temporada y el restaurante; pregunte primero y pida que lo pesen."
+      ],
+      [
+        "¿Cuándo es mejor comer pescado en Güllük?",
+        "El puerto trabaja todo el año, pero de mayo a octubre es más agradable sentarse junto al mar. Pregunte en cada local qué especies hay."
+      ]
+    ]
+  }
+}
