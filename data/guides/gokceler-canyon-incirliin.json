@@ -1,14 +1,30 @@
 {
   "id": "gokceler-canyon-incirliin",
-  "category": "places",
+  "category": "nature",
   "published": "2026-12-13",
   "modified": "2026-12-13",
-  "related": ["milas-day-trips", "getting-there", "when-to-visit", "lake-bafa-herakleia-becin"],
-  "places": ["gokceler-kanyonu-incirliin"],
+  "related": [
+    "walking-and-carian-trail",
+    "milas-day-trips",
+    "sunset-and-photography",
+    "three-day-itinerary"
+  ],
+  "places": [
+    "gokceler-kanyonu-incirliin"
+  ],
   "sources": [
-    ["Gökçeler Kanyonu ve İncirliin Mağarası (Milas Kaymakamlığı)", "https://www.milas.gov.tr/incirliin-magarasi"],
-    ["İncirliin Mağarası (Vikipedi)", "https://tr.wikipedia.org/wiki/%C4%B0ncirliin_Ma%C4%9Faras%C4%B1"],
-    ["Milas (Wikipedia)", "https://en.wikipedia.org/wiki/Milas"]
+    [
+      "Gökçeler Kanyonu ve İncirliin Mağarası (Milas Kaymakamlığı)",
+      "https://www.milas.gov.tr/incirliin-magarasi"
+    ],
+    [
+      "İncirliin Mağarası (Vikipedi)",
+      "https://tr.wikipedia.org/wiki/%C4%B0ncirliin_Ma%C4%9Faras%C4%B1"
+    ],
+    [
+      "Milas (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Milas"
+    ]
   ],
   "tr": {
     "slug": "gokceler-kanyonu-ve-incirliin-magarasi",
@@ -16,11 +32,26 @@
     "description": "Milas Gökçeler Kanyonu, Nisan 2016’da ziyarete açılan İncirliin Mağarası ve Uyku Vadisi yürüyüşü: konum, arkeolojik buluntular ve gezi notları.",
     "answer": "Gökçeler Kanyonu içindeki İncirliin Mağarası, Milas’a bağlı Gökçeler köyü yakınlarında ve Milas-Bodrum Havalimanı’na yaklaşık 10 km mesafededir. Toplam 345 metre uzunluğundaki mağaranın 155 metrelik bölümü Nisan 2016’da çevre dostu yürüyüş yolu ve aydınlatmayla ziyarete açılmıştır. Hemen yakındaki Uyku Vadisi doğa yürüyüşüyle kolayca birleştirilir.",
     "facts": [
-      ["Konum", "Gökçeler köyü, Milas · havalimanına yaklaşık 10 km"],
-      ["Mağara uzunluğu", "345 m toplam · 155 m ziyarete açık parkur"],
-      ["Koruma statüsü", "1. Derece Arkeolojik ve 1. Derece Doğal Sit (27.02.2008)"],
-      ["Tarihöncesi bulgular", "MÖ 6000 dolayına uzanan yerleşim izleri (kazılar 2016–)"],
-      ["Yakın durak", "Uyku Vadisi, Gökçeler köyüne yaklaşık 800 m"]
+      [
+        "Konum",
+        "Gökçeler köyü, Milas · havalimanına yaklaşık 10 km"
+      ],
+      [
+        "Mağara uzunluğu",
+        "345 m toplam · 155 m ziyarete açık parkur"
+      ],
+      [
+        "Koruma statüsü",
+        "1. Derece Arkeolojik ve 1. Derece Doğal Sit (27.02.2008)"
+      ],
+      [
+        "Tarihöncesi bulgular",
+        "MÖ 6000 dolayına uzanan yerleşim izleri (kazılar 2016–)"
+      ],
+      [
+        "Yakın durak",
+        "Uyku Vadisi, Gökçeler köyüne yaklaşık 800 m"
+      ]
     ],
     "sections": [
       {
@@ -53,10 +84,22 @@
       }
     ],
     "faq": [
-      ["İncirliin Mağarası’nın ne kadarı gezilebiliyor?", "Toplam 345 metre uzunluğundaki mağaranın yalnızca 155 metrelik aydınlatılmış ve yürüyüş yolu döşenmiş bölümü ziyarete açıktır."],
-      ["Mağara içindeki yarasa bölümü geziliyor mu?", "Hayır, Yarasa Galerisi doğal yaşam alanı olarak korunmaktadır ve ziyaret parkuru canlı yaşamını etkilemeyecek şekilde sınırlandırılmıştır."],
-      ["Uyku Vadisi ile Gökçeler Kanyonu aynı yerde mi?", "Evet, Gökçeler köyü çevresindeki kanyon ve vadi yürüyüşü Uyku Vadisi adıyla birlikte anılır; İncirliin Mağarası da aynı vadidedir."],
-      ["Güllük’ten ne kadar sürer?", "Milas-Bodrum Havalimanı kavşağı üzerinden Gökçeler’e araçla kısa bir sürüşle ulaşılır; saatleri gitmeden yerel olarak kontrol edin."]
+      [
+        "İncirliin Mağarası’nın ne kadarı gezilebiliyor?",
+        "Toplam 345 metre uzunluğundaki mağaranın yalnızca 155 metrelik aydınlatılmış ve yürüyüş yolu döşenmiş bölümü ziyarete açıktır."
+      ],
+      [
+        "Mağara içindeki yarasa bölümü geziliyor mu?",
+        "Hayır, Yarasa Galerisi doğal yaşam alanı olarak korunmaktadır ve ziyaret parkuru canlı yaşamını etkilemeyecek şekilde sınırlandırılmıştır."
+      ],
+      [
+        "Uyku Vadisi ile Gökçeler Kanyonu aynı yerde mi?",
+        "Evet, Gökçeler köyü çevresindeki kanyon ve vadi yürüyüşü Uyku Vadisi adıyla birlikte anılır; İncirliin Mağarası da aynı vadidedir."
+      ],
+      [
+        "Güllük’ten ne kadar sürer?",
+        "Milas-Bodrum Havalimanı kavşağı üzerinden Gökçeler’e araçla kısa bir sürüşle ulaşılır; saatleri gitmeden yerel olarak kontrol edin."
+      ]
     ]
   },
   "en": {
@@ -65,11 +108,26 @@
     "description": "Visit Gökçeler Canyon, Uyku Vadisi and İncirliin Cave near Milas-Bodrum Airport: a 155 m protected cave walkway and 8,000-year archaeology.",
     "answer": "Inside Gökçeler Canyon near Gökçeler village — roughly 10 km from Milas-Bodrum Airport and 17 km from Milas — İncirliin Cave is a protected natural and archaeological site. Although the spring cave stretches 345 metres, only a 155-metre section opened in April 2016 with low-impact walkways and lighting to safeguard its active formations and bat habitat.",
     "facts": [
-      ["Location", "Gökçeler village, Milas · ~10 km from BJV Airport"],
-      ["Cave trail", "345 m total length · 155 m open on raised walkways"],
-      ["Protection", "1st-degree archaeological and natural site (since 2008)"],
-      ["Archaeology", "Prehistoric finds dating back ~8,000 years (c. 6000 BC)"],
-      ["Nearby valley", "Uyku Vadisi (Sleeping Valley), ~800 m from Gökçeler"]
+      [
+        "Location",
+        "Gökçeler village, Milas · ~10 km from BJV Airport"
+      ],
+      [
+        "Cave trail",
+        "345 m total length · 155 m open on raised walkways"
+      ],
+      [
+        "Protection",
+        "1st-degree archaeological and natural site (since 2008)"
+      ],
+      [
+        "Archaeology",
+        "Prehistoric finds dating back ~8,000 years (c. 6000 BC)"
+      ],
+      [
+        "Nearby valley",
+        "Uyku Vadisi (Sleeping Valley), ~800 m from Gökçeler"
+      ]
     ],
     "sections": [
       {
@@ -102,10 +160,22 @@
       }
     ],
     "faq": [
-      ["How much of İncirliin Cave can you walk through?", "About 155 metres of the 345-metre cave are fitted with walkways and lighting for visitors; the rest remains restricted."],
-      ["Why is the inner Bat Gallery closed?", "The Bat Gallery and deeper passages are preserved undisturbed to protect resident bats and delicate geological formations."],
-      ["Are Gökçeler Canyon and Uyku Vadisi the same trip?", "Yes. The cave lies inside Gökçeler Canyon beside the wooded valley walks of Uyku Vadisi near Gökçeler village."],
-      ["How far is Gökçeler from Güllük?", "Gökçeler sits roughly 10 km from Milas-Bodrum Airport, making it a straightforward short drive inland from Güllük."]
+      [
+        "How much of İncirliin Cave can you walk through?",
+        "About 155 metres of the 345-metre cave are fitted with walkways and lighting for visitors; the rest remains restricted."
+      ],
+      [
+        "Why is the inner Bat Gallery closed?",
+        "The Bat Gallery and deeper passages are preserved undisturbed to protect resident bats and delicate geological formations."
+      ],
+      [
+        "Are Gökçeler Canyon and Uyku Vadisi the same trip?",
+        "Yes. The cave lies inside Gökçeler Canyon beside the wooded valley walks of Uyku Vadisi near Gökçeler village."
+      ],
+      [
+        "How far is Gökçeler from Güllük?",
+        "Gökçeler sits roughly 10 km from Milas-Bodrum Airport, making it a straightforward short drive inland from Güllük."
+      ]
     ]
   },
   "de": {
@@ -114,11 +184,26 @@
     "description": "Ausflug in die Gökçeler-Schlucht (Uyku Vadisi) und zur İncirliin-Höhle bei Milas: 155 m Besucherweg, aktive Tropfsteine und 8.000 Jahre alte Funde.",
     "answer": "In der Gökçeler-Schlucht bei Milas – rund 10 km vom Flughafen Milas-Bodrum entfernt – liegt die geschützte İncirliin-Höhle. Von den insgesamt 345 Metern Länge sind seit April 2016 bewusst nur 155 Meter mit Stegen und schonender Beleuchtung zugänglich, um Tropfsteine und Fledermäuse zu schützen. Eine kurze Talwanderung durch das Uyku Vadisi lässt sich direkt anschließen.",
     "facts": [
-      ["Lage", "Dorf Gökçeler, Milas · ca. 10 km vom Flughafen BJV"],
-      ["Besucherweg", "345 m Gesamtlänge · 155 m erschlossen"],
-      ["Schutzstatus", "Archäologisches und Naturdenkmal 1. Grades (seit 2008)"],
-      ["Archäologie", "Siedlungsspuren bis etwa 6000 v. Chr. (Grabungen ab 2016)"],
-      ["Talwanderung", "Uyku Vadisi etwa 800 m vom Dorf Gökçeler entfernt"]
+      [
+        "Lage",
+        "Dorf Gökçeler, Milas · ca. 10 km vom Flughafen BJV"
+      ],
+      [
+        "Besucherweg",
+        "345 m Gesamtlänge · 155 m erschlossen"
+      ],
+      [
+        "Schutzstatus",
+        "Archäologisches und Naturdenkmal 1. Grades (seit 2008)"
+      ],
+      [
+        "Archäologie",
+        "Siedlungsspuren bis etwa 6000 v. Chr. (Grabungen ab 2016)"
+      ],
+      [
+        "Talwanderung",
+        "Uyku Vadisi etwa 800 m vom Dorf Gökçeler entfernt"
+      ]
     ],
     "sections": [
       {
@@ -151,10 +236,22 @@
       }
     ],
     "faq": [
-      ["Wie lang ist der begehbare Teil der İncirliin-Höhle?", "Etwa 155 Meter der 345 Meter langen Höhle sind über einen Steg mit Beleuchtung zugänglich."],
-      ["Darf man die Fledermaus-Galerie betreten?", "Nein. Sie bleibt aus ökologischen Gründen vollständig gesperrt und im Naturzustand erhalten."],
-      ["Gehören Uyku Vadisi und Gökçeler-Schlucht zusammen?", "Ja, beides bezeichnet dasselbe Tal bei Gökçeler, in dem auch der Zugang zur Höhle liegt."],
-      ["Wie weit liegt Gökçeler von Güllük entfernt?", "Gökçeler befindet sich rund 10 km vom Flughafen Milas-Bodrum entfernt und ist von Güllük aus schnell mit dem Auto erreichbar."]
+      [
+        "Wie lang ist der begehbare Teil der İncirliin-Höhle?",
+        "Etwa 155 Meter der 345 Meter langen Höhle sind über einen Steg mit Beleuchtung zugänglich."
+      ],
+      [
+        "Darf man die Fledermaus-Galerie betreten?",
+        "Nein. Sie bleibt aus ökologischen Gründen vollständig gesperrt und im Naturzustand erhalten."
+      ],
+      [
+        "Gehören Uyku Vadisi und Gökçeler-Schlucht zusammen?",
+        "Ja, beides bezeichnet dasselbe Tal bei Gökçeler, in dem auch der Zugang zur Höhle liegt."
+      ],
+      [
+        "Wie weit liegt Gökçeler von Güllük entfernt?",
+        "Gökçeler befindet sich rund 10 km vom Flughafen Milas-Bodrum entfernt und ist von Güllük aus schnell mit dem Auto erreichbar."
+      ]
     ]
   },
   "fr": {
@@ -163,11 +260,26 @@
     "description": "Excursion dans le canyon de Gökçeler (Uyku Vadisi) et la grotte d’İncirliin près de Milas : parcours de 155 m, concrétions et traces vieilles de 8 000 ans.",
     "answer": "Dans le canyon de Gökçeler, à une dizaine de kilomètres de l’aéroport de Milas-Bodrum et à environ 17 km de Milas, la grotte d’İncirliin est un site naturel et archéologique protégé. Longue de 345 mètres, elle n’est ouverte au public depuis avril 2016 que sur 155 mètres aménagés afin de préserver concrétions et chauves-souris.",
     "facts": [
-      ["Localisation", "Village de Gökçeler, Milas · ~10 km de l’aéroport BJV"],
-      ["Parcours grotte", "345 m au total · 155 m ouverts sur passerelle"],
-      ["Classement", "Site archéologique et naturel de 1er degré (2008)"],
-      ["Archéologie", "Occupation humaine vers 6000 av. J.-C. (fouilles dès 2016)"],
-      ["Vallée voisine", "Uyku Vadisi, à environ 800 m du village de Gökçeler"]
+      [
+        "Localisation",
+        "Village de Gökçeler, Milas · ~10 km de l’aéroport BJV"
+      ],
+      [
+        "Parcours grotte",
+        "345 m au total · 155 m ouverts sur passerelle"
+      ],
+      [
+        "Classement",
+        "Site archéologique et naturel de 1er degré (2008)"
+      ],
+      [
+        "Archéologie",
+        "Occupation humaine vers 6000 av. J.-C. (fouilles dès 2016)"
+      ],
+      [
+        "Vallée voisine",
+        "Uyku Vadisi, à environ 800 m du village de Gökçeler"
+      ]
     ],
     "sections": [
       {
@@ -200,10 +312,22 @@
       }
     ],
     "faq": [
-      ["Quelle longueur de la grotte d’İncirliin se visite ?", "Sur 345 mètres au total, seuls 155 mètres dotés d’une passerelle et d’un éclairage adapté sont ouverts au public."],
-      ["Peut-on accéder à la galerie des chauves-souris ?", "Non, cette galerie demeure fermée afin de protéger l’habitat naturel de la faune et les formations calcaires."],
-      ["Uyku Vadisi et le canyon de Gökçeler sont-ils liés ?", "Oui, la grotte se trouve dans le canyon de Gökçeler, tout près des sentiers de la vallée boisée d’Uyku Vadisi."],
-      ["Est-ce loin de Güllük ?", "Gökçeler se situe à environ 10 km de l’aéroport de Milas-Bodrum, ce qui représente un court trajet en voiture depuis Güllük."]
+      [
+        "Quelle longueur de la grotte d’İncirliin se visite ?",
+        "Sur 345 mètres au total, seuls 155 mètres dotés d’une passerelle et d’un éclairage adapté sont ouverts au public."
+      ],
+      [
+        "Peut-on accéder à la galerie des chauves-souris ?",
+        "Non, cette galerie demeure fermée afin de protéger l’habitat naturel de la faune et les formations calcaires."
+      ],
+      [
+        "Uyku Vadisi et le canyon de Gökçeler sont-ils liés ?",
+        "Oui, la grotte se trouve dans le canyon de Gökçeler, tout près des sentiers de la vallée boisée d’Uyku Vadisi."
+      ],
+      [
+        "Est-ce loin de Güllük ?",
+        "Gökçeler se situe à environ 10 km de l’aéroport de Milas-Bodrum, ce qui représente un court trajet en voiture depuis Güllük."
+      ]
     ]
   },
   "es": {
@@ -212,11 +336,26 @@
     "description": "Excursión al cañón de Gökçeler (Uyku Vadisi) y la cueva de İncirliin cerca de Milas: recorrido de 155 m, estalactitas y restos de hace 8.000 años.",
     "answer": "En el cañón de Gökçeler, a unos 10 km del aeropuerto de Milas-Bodrum y unos 17 km de Milas, la cueva de İncirliin es un espacio natural y arqueológico protegido. De sus 345 metros totales, desde abril de 2016 solo están abiertos 155 metros con pasarela e iluminación de bajo impacto para proteger sus formaciones y murciélagos.",
     "facts": [
-      ["Ubicación", "Aldea de Gökçeler, Milas · ~10 km del aeropuerto BJV"],
-      ["Recorrido", "345 m totales · 155 m acondicionados para visita"],
-      ["Protección", "Sitio arqueológico y natural de 1.er grado (desde 2008)"],
-      ["Arqueología", "Restos humanos de hace ~8.000 años (hacia 6000 a. C.)"],
-      ["Valle cercano", "Uyku Vadisi, a unos 800 m del pueblo de Gökçeler"]
+      [
+        "Ubicación",
+        "Aldea de Gökçeler, Milas · ~10 km del aeropuerto BJV"
+      ],
+      [
+        "Recorrido",
+        "345 m totales · 155 m acondicionados para visita"
+      ],
+      [
+        "Protección",
+        "Sitio arqueológico y natural de 1.er grado (desde 2008)"
+      ],
+      [
+        "Arqueología",
+        "Restos humanos de hace ~8.000 años (hacia 6000 a. C.)"
+      ],
+      [
+        "Valle cercano",
+        "Uyku Vadisi, a unos 800 m del pueblo de Gökçeler"
+      ]
     ],
     "sections": [
       {
@@ -249,10 +388,22 @@
       }
     ],
     "faq": [
-      ["¿Qué tramo de la cueva de İncirliin se puede visitar?", "Solo 155 metros de los 345 metros totales cuentan con pasarela e iluminación para visitantes."],
-      ["¿Se visita la galería de los murciélagos?", "No. Permanece cerrada para no alterar la colonia de murciélagos ni las formaciones geológicas."],
-      ["¿Son lo mismo Uyku Vadisi y el cañón de Gökçeler?", "Forman parte del mismo entorno junto a Gökçeler: los senderos del valle conectan directamente con el entorno de la cueva."],
-      ["¿A qué distancia queda de Güllük?", "Gökçeler está a unos 10 km del aeropuerto de Milas-Bodrum, a un breve trayecto en coche desde Güllük."]
+      [
+        "¿Qué tramo de la cueva de İncirliin se puede visitar?",
+        "Solo 155 metros de los 345 metros totales cuentan con pasarela e iluminación para visitantes."
+      ],
+      [
+        "¿Se visita la galería de los murciélagos?",
+        "No. Permanece cerrada para no alterar la colonia de murciélagos ni las formaciones geológicas."
+      ],
+      [
+        "¿Son lo mismo Uyku Vadisi y el cañón de Gökçeler?",
+        "Forman parte del mismo entorno junto a Gökçeler: los senderos del valle conectan directamente con el entorno de la cueva."
+      ],
+      [
+        "¿A qué distancia queda de Güllük?",
+        "Gökçeler está a unos 10 km del aeropuerto de Milas-Bodrum, a un breve trayecto en coche desde Güllük."
+      ]
     ]
   }
 }

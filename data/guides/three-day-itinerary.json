@@ -1,0 +1,509 @@
+{
+  "id": "three-day-itinerary",
+  "category": "planning",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "one-day-itinerary",
+    "milas-day-trips",
+    "gokceler-canyon-incirliin",
+    "where-to-stay"
+  ],
+  "places": [
+    "iskele-ve-tas-depolar",
+    "iasos",
+    "milas-muzesi",
+    "euromos-antik-kenti",
+    "becin-kalesi",
+    "bargylia-tuzla-sulak-alani",
+    "gokceler-kanyonu-incirliin"
+  ],
+  "sources": [
+    [
+      "Güllük, Milas (Vikipedi)",
+      "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"
+    ],
+    [
+      "Milas (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Milas"
+    ],
+    [
+      "Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)",
+      "https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK"
+    ],
+    [
+      "Boğaziçi, Bargylia ve Tuzla Sulak Alanı (Milas Kaymakamlığı)",
+      "https://milas.gov.tr/bogazicibargilyatuzla-sulak-alani"
+    ]
+  ],
+  "tr": {
+    "slug": "gulluk-uc-gunluk-gezi-plani",
+    "title": "Güllük’te 3 günlük gezi planı (yaz ve kış rotası)",
+    "description": "Güllük merkezli 3 günlük veya hafta sonu gezi planı: 1. gün liman ve Iasos, 2. gün Milas–Beçin–Euromos, 3. gün Tuzla, Gökçeler veya Bafa Gölü.",
+    "answer": "Güllük’te 3 gün kalmak, limanı, karşı kıyıdaki Iasos’u ve Milas ilçesindeki tarih ile doğa noktalarını acele etmeden gezmek için ideal süredir. Yaz aylarında programın merkezine Iasos teknesi ve deniz molası girerken, sonbahar–ilkbahar döneminde Tuzla kuş gözlemi, antik kentler ve kanyon yürüyüşü öne çıkar.",
+    "facts": [
+      [
+        "Süre ve üs",
+        "3 tam gün · konaklama Güllük merkez veya kıyı"
+      ],
+      [
+        "1. gün odağı",
+        "Güllük limanı, taş depolar ve Iasos (Kıyıkışlacık)"
+      ],
+      [
+        "2. gün odağı",
+        "Milas merkez (~24 km), Beçin Kalesi (~5 km) & Euromos (~12 km)"
+      ],
+      [
+        "3. gün odağı",
+        "Tuzla Sulak Alanı + Gökçeler Kanyonu veya Bafa Gölü"
+      ],
+      [
+        "Pazar günleri",
+        "Güllük Perşembe · Milas Salı (sabah saatleri)"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "3 günlük rota neden iki mevsim için farklı kurulur?",
+        "p": [
+          "Güllük’ün mayıs–ekim arasındaki yüzme ve tekne dönemiyle kasım–nisan arasındaki serin dönem farklı fırsatlar sunar. Yazın öğle saatlerinde Milas içi 36–37 °C’ye yaklaşabildiği için antik kent ziyaretleri sabaha, deniz ve tekne geçişleri öğleden sonraya alınır.",
+          "Sonbahar ve ilkbaharda ise MUTTAŞ 0-4 Iasos teknesi ve plaj işletmeleri ara verdiğinden rota daha çok yürüyüş, kuş gözlemi (kasım–mart) ve araçla iç kesim gezilerine döner."
+        ],
+        "table": {
+          "caption": "Güllük merkezli 3 günlük gezi matrisi (yaz ve sezon dışı seçenekler)",
+          "headers": [
+            "Gün",
+            "Yaz dönemi (Mayıs–Ekim)",
+            "Sonbahar–İlkbahar (Kasım–Nisan)"
+          ],
+          "rows": [
+            [
+              "1. Gün · Körfez & Iasos",
+              "Sabah iskele/Perşembe pazarı; MUTTAŞ 0-4 ile Iasos & Zeytinlikuyu",
+              "Liman taş depoları yürüyüşü, Egesu Marina ve araçla ~35 km Iasos"
+            ],
+            [
+              "2. Gün · Milas mirası",
+              "Erken saatte Euromos & Milas merkez (MUTTAŞ 4-19), akşamüstü Beçin",
+              "Milas merkez (Hekatomnos, Firuz Bey, Müzeler), Beçin, Euromos veya Labraunda"
+            ],
+            [
+              "3. Gün · Doğa & kanyon",
+              "Körfez tekne turu veya serin Gökçeler İncirliin Mağarası molası",
+              "Boğaziçi Tuzla flamingoları & Bargylia + Gökçeler Uyku Vadisi / Bafa Gölü"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "1. ve 2. gün: deniz kıyısından Karya ve Menteşe mirasına",
+        "p": [
+          "İlk gün Güllük’ü tanımak için iskele, Hermias heykeli, eski taş depolar ve perşembe denk geliyorsa Gazhane Caddesi pazarı gezilir; sezonda tekneyle, dışında kara yoluyla Iasos ve balıkçı köyü Kıyıkışlacık ziyaret edilir.",
+          "İkinci gün ~24 km içerideki Milas’ta Baltalıkapı, Gümüşkesen, Hekatomnos Alanı, 1394 Firuz Bey Camii ve Milas Müzesi dolaşıldıktan sonra 5 km güneydeki Beçin Kalesi (Taş Eserler Müzesi) ve 12 km kuzeybatıdaki Euromos ile tam bir kültür günü tamamlanır."
+        ]
+      },
+      {
+        "h": "3. gün: Tuzla Sulak Alanı, Gökçeler ve dönüş hazırlığı",
+        "p": [
+          "Üçüncü gün güneydeki Boğaziçi köyü çevresinde Tuzla Sulak Alanı ve Bargylia kalıntılarına uğranıp, ardından havalimanına yalnızca ~10 km uzaklıktaki Gökçeler Kanyonu ve 155 m’lik İncirliin Mağarası’na geçmek dönüş günüyle bile uyum sağlar.",
+          "Yola çıkmadan önce tüm örenyerlerinin güncel durumunu muze.gov.tr ve otobüs/vapur seferlerini muttas.com.tr üzerinden teyit edin."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "3 günlük Güllük gezisinde araba şart mı?",
+        "Güllük, Iasos (yazın tekneyle) ve Milas merkez (MUTTAŞ 4-19) otobüssüz de gezilir; ancak Euromos, Labraunda, Beçin, Bargylia ve kanyonu bağlamak için araç büyük kolaylık sağlar."
+      ],
+      [
+        "3 güne Bafa Gölü sığar mı?",
+        "Evet, 2. günü Milas–Beçin–Euromos’a ayırıp 3. günün tamamını Bafa Gölü ve Kapıkırı’ya ayırmak mümkündür."
+      ],
+      [
+        "Yazın hangi saatlerde antik kent gezilmeli?",
+        "Temmuz–ağustosta Milas çevresi çok sıcak olduğundan açık alanları sabah açılışta gezmek en rahattır."
+      ],
+      [
+        "Uçuş öncesi son gün ne yapılır?",
+        "Havalimanına ~10 km mesafedeki Gökçeler Kanyonu veya Boğaziçi Tuzla Sulak Alanı son yarım gün için uygundur."
+      ]
+    ]
+  },
+  "en": {
+    "slug": "three-days-in-gulluk-itinerary",
+    "title": "Three days in Güllük: summer and off-season itinerary",
+    "description": "A realistic 3-day or long-weekend itinerary based in Güllük: Day 1 harbour & Iasos, Day 2 Milas–Beçin–Euromos, Day 3 Tuzla Wetland, Gökçeler or Lake Bafa.",
+    "answer": "Three days based in Güllük lets you see the harbourfront, cross to ancient Iasos and combine Milas district's major Carian, medieval and wetland sites without rushing. Between May and October the schedule centres on seasonal boats and swimming; from November through April it shifts naturally toward birdwatching, ruins and canyon walks.",
+    "facts": [
+      [
+        "Duration & base",
+        "3 full days · staying in Güllük town or shoreline"
+      ],
+      [
+        "Day 1 focus",
+        "Güllük harbour, stone warehouses & Iasos (Kıyıkışlacık)"
+      ],
+      [
+        "Day 2 focus",
+        "Milas town (~24 km), Beçin Castle (~5 km) & Euromos (~12 km)"
+      ],
+      [
+        "Day 3 focus",
+        "Tuzla Wetland + Gökçeler Canyon, boat trip or Lake Bafa"
+      ],
+      [
+        "Market days",
+        "Thursday in Güllük · Tuesday in central Milas"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Shaping three days for summer versus cooler months",
+        "p": [
+          "Peak summer (May–October) brings active swimming beaches, day excursion boats and the MUTTAŞ 0-4 sea bus to Iasos, while inland Milas highs reach ~36–37 °C in July–August — favouring early-morning ruins and afternoon water.",
+          "Between November and April the sea bus rests and resort spots quiet down, shifting focus to winter flamingos at Tuzla Wetland, full archaeological itineraries and shaded valley walking."
+        ],
+        "table": {
+          "caption": "Three-day Güllük itinerary by season",
+          "headers": [
+            "Day",
+            "Summer (May–October)",
+            "Off-season (November–April)"
+          ],
+          "rows": [
+            [
+              "Day 1 · Gulf & Iasos",
+              "Harbour pier / Thursday market; MUTTAŞ 0-4 boat to Iasos & Zeytinlikuyu",
+              "Stone warehouses & Egesu walk; ~35 km road loop to Iasos & Kıyıkışlacık"
+            ],
+            [
+              "Day 2 · Milas heritage",
+              "Morning Euromos & Milas old town (MUTTAŞ 4-19); late afternoon Beçin",
+              "Milas old town (Hecatomnus, Firuz Bey, Museums), Beçin & Euromos / Labraunda"
+            ],
+            [
+              "Day 3 · Nature & valleys",
+              "Gulf island day boat, or cool break in Gökçeler Canyon & İncirliin Cave",
+              "Tuzla Wetland flamingos & Bargylia + Gökçeler Uyku Vadisi or Lake Bafa"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Days one and two: waterfront, Iasos and Milas heritage",
+        "p": [
+          "Begin on Day 1 along Güllük's stone warehouses, municipal pier and Hermias statue — timing a Thursday morning stroll through the Gazhane Caddesi market if possible — then cross to Iasos and Kıyıkışlacık before returning for waterfront seafood.",
+          "On Day 2 head inland to Milas (~24 km) for Baltalıkapı, Gümüşkesen, the Hecatomnus site, 1394 Firuz Bey Mosque and Milas Museum, pairing them easily with medieval Beçin Castle (~5 km south) and the 16 standing columns of Euromos (~12 km northwest)."
+        ]
+      },
+      {
+        "h": "Day three: Tuzla Wetland, Gökçeler Canyon or Lake Bafa",
+        "p": [
+          "Day 3 pairs smoothly with departures via BJV: drive south to Boğaziçi for Tuzla Wetland bird viewpoints and ancient Bargylia before cutting inland to Gökçeler Canyon and İncirliin Cave's 155-metre walkway just ~10 km from the airport. Alternatively, summer visitors take a day boat out across the Mandalya bays.",
+          "Always confirm archaeological site hours on muze.gov.tr and MUTTAŞ schedules on muttas.com.tr ahead of each day."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Do you need a car for three days in Güllük?",
+        "Güllük town, Iasos (via summer boat) and Milas centre (via MUTTAŞ 4-19) work by public transit, though a car makes linking Euromos, Labraunda, Beçin, Bargylia and Gökçeler much easier."
+      ],
+      [
+        "Can Lake Bafa fit into a 3-day trip?",
+        "Yes: spend Day 2 on Milas town, Beçin and Euromos, then dedicate Day 3 to Lake Bafa, Kapıkırı (Heraclea) and Carian Trail views."
+      ],
+      [
+        "How should you time ruins in July and August?",
+        "Visit open sites right at opening hours before midday heat peaks around ~36–37 °C inland."
+      ],
+      [
+        "What works well on a half-day before flying from BJV?",
+        "Gökçeler Canyon and İncirliin Cave sit only ~10 km from the airport, and Boğaziçi's Tuzla Wetland is an easy southern detour."
+      ]
+    ]
+  },
+  "de": {
+    "slug": "drei-tage-in-gulluk-reiseplan",
+    "title": "Drei Tage in Güllük: Reiseplan für Sommer und Nebensaison",
+    "description": "Praxistauglicher 3-Tage-Plan ab Güllük: Tag 1 Hafen & Iasos, Tag 2 Milas–Beçin–Euromos, Tag 3 Tuzla-Feuchtgebiet, Gökçeler-Schlucht oder Bafa-See.",
+    "answer": "Drei Tage mit Basis in Güllük reichen bequem für die Hafenpromenade, Iasos am anderen Ufer sowie historische und landschaftliche Höhepunkte im Kreis Milas. Von Mai bis Oktober stehen Sommerboot und Baden im Mittelpunkt; von November bis April übernehmen Vogelbeobachtung, Ausgrabungen und Schluchtwanderungen.",
+    "facts": [
+      [
+        "Dauer & Standort",
+        "3 volle Tage · Unterkunft im Zentrum oder am Ufer von Güllük"
+      ],
+      [
+        "Schwerpunkt Tag 1",
+        "Hafen, steinerne Lagerhäuser & Iasos (Kıyıkışlacık)"
+      ],
+      [
+        "Schwerpunkt Tag 2",
+        "Altstadt Milas (~24 km), Burg Beçin (~5 km) & Euromos (~12 km)"
+      ],
+      [
+        "Schwerpunkt Tag 3",
+        "Tuzla-Feuchtgebiet + Gökçeler-Schlucht oder Bafa-See"
+      ],
+      [
+        "Markttage",
+        "Donnerstags in Güllük · dienstags in Milas"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Warum sich der Plan je nach Jahreszeit unterscheidet",
+        "p": [
+          "In der Saison von Mai bis Oktober verkehrt das MUTTAŞ-Boot 0-4 nach Iasos und Ausflugsboote fahren in die Buchten; wegen sommerlicher Nachmittagshitze (~36–37 °C im Binnenland) legt man Ausgrabungen auf den Morgen.",
+          "Zwischen November und April ruht der Fährbetrieb, dafür locken Flamingos am Tuzla-Feuchtgebiet, kühles Wanderwetter und ruhige antike Stätten."
+        ],
+        "table": {
+          "caption": "3-Tage-Plan für Güllük nach Reisezeit",
+          "headers": [
+            "Tag",
+            "Sommer (Mai–Oktober)",
+            "Nebensaison (November–April)"
+          ],
+          "rows": [
+            [
+              "Tag 1 · Golf & Iasos",
+              "Anleger / Donnerstagsmarkt; per Boot 0-4 nach Iasos & Zeytinlikuyu",
+              "Uferweg zur Egesu Marina; ca. 35 km Straße nach Iasos"
+            ],
+            [
+              "Tag 2 · Milas-Kulturerbe",
+              "Morgens Euromos & Milas (MUTTAŞ 4-19), nachmittags Burg Beçin",
+              "Altstadt Milas (Hekatomnos, Firuz Bey, Museen), Beçin & Euromos / Labraunda"
+            ],
+            [
+              "Tag 3 · Natur & Täler",
+              "Insel-Bootstour im Golf oder kühle İncirliin-Höhle in Gökçeler",
+              "Tuzla-Flamingos & Bargylia + Uyku Vadisi oder Tagesfahrt zum Bafa-See"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Tag eins und zwei: Küste, Iasos und Erbe von Milas",
+        "p": [
+          "Tag 1 startet am Hafen zwischen Steinlagern, Hermias-Statue und – falls Donnerstag – dem Wochenmarkt in der Gazhane Caddesi, gefolgt von der Überfahrt bzw. Fahrt hinüber nach Iasos und Kıyıkışlacık.",
+          "Am zweiten Tag bietet die Kreisstadt Milas (~24 km) mit Baltalıkapı, Gümüşkesen, Hekatomnos-Bezirk, Firuz-Bey-Moschee (1394) und Museum den kompakten Kern, sinnvoll ergänzt durch Burg Beçin (~5 km südlich) und Euromos (~12 km nordwestlich)."
+        ]
+      },
+      {
+        "h": "Tag drei: Tuzla, Gökçeler-Schlucht oder Bafa-See",
+        "p": [
+          "Auf dem Weg nach Süden verbinden sich am dritten Tag das Tuzla-Feuchtgebiet und die Reste von Bargylia bei Boğaziçi mühelos mit der Gökçeler-Schlucht und der 155 m langen İncirliin-Höhle (~10 km vom Flughafen BJV) – selbst als Abstecher vor dem Rückflug. Im Sommer bietet sich alternativ eine Bootstour im Golf an.",
+          "Prüfen Sie vorab Öffnungszeiten auf muze.gov.tr und Bus-/Fährzeiten auf muttas.com.tr."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Braucht man für drei Tage rund um Güllük einen Mietwagen?",
+        "Ort, Iasos (Saisonboot) und Milas (MUTTAŞ 4-19) klappen ohne Auto; für Euromos, Labraunda, Beçin, Bargylia und die Schlucht spart ein Auto jedoch viel Zeit."
+      ],
+      [
+        "Passt der Bafa-See in einen Drei-Tage-Aufenthalt?",
+        "Ja, wenn Tag 2 Milas–Beçin–Euromos gewidmet wird und Tag 3 ganz an den Bafa-See nach Kapıkırı geht."
+      ],
+      [
+        "Zu welcher Tageszeit sollte man im Sommer Ruinen ansehen?",
+        "Möglichst direkt zur Öffnung am Morgen, um die starke Mittagshitze (~36–37 °C in Milas) zu meiden."
+      ],
+      [
+        "Was passt gut am Abreisetag nahe dem Flughafen?",
+        "Die Gökçeler-Schlucht samt İncirliin-Höhle liegt nur ~10 km vom Flughafen BJV entfernt."
+      ]
+    ]
+  },
+  "fr": {
+    "slug": "trois-jours-a-gulluk-itineraire",
+    "title": "Trois jours à Güllük : itinéraire été et hors saison",
+    "description": "Itinéraire de 3 jours depuis Güllük : jour 1 port et Iasos, jour 2 Milas–Beçin–Euromos, jour 3 zone humide de Tuzla, Gökçeler ou Bafa.",
+    "answer": "Passer trois jours à Güllük permet de profiter sans hâte du port, d’Iasos sur la rive opposée et des grands sites cariens, médiévaux et naturels du district de Milas. De mai à octobre, bateau et baignade rythment le séjour ; de novembre à avril, place aux flamants de Tuzla, aux ruines et aux sentiers.",
+    "facts": [
+      [
+        "Durée et base",
+        "3 jours pleins · hébergement à Güllük centre ou bord de mer"
+      ],
+      [
+        "Jour 1",
+        "Port de Güllük, entrepôts de pierre et Iasos (Kıyıkışlacık)"
+      ],
+      [
+        "Jour 2",
+        "Centre de Milas (~24 km), château de Beçin (~5 km) et Euromos (~12 km)"
+      ],
+      [
+        "Jour 3",
+        "Zone humide de Tuzla + canyon de Gökçeler, croisière ou Bafa"
+      ],
+      [
+        "Marchés locaux",
+        "Jeudi à Güllük · mardi au centre de Milas"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Adapter le programme entre été et saison fraîche",
+        "p": [
+          "Entre mai et octobre fonctionnent la navette MUTTAŞ 0-4 vers Iasos, les plages et les sorties en mer ; en juillet–août (~36–37 °C à Milas), on visite les sites antiques tôt le matin avant de se baigner l’après-midi.",
+          "De novembre à avril, les bateaux saisonniers s’arrêtent au profit d’un climat idéal pour observer les flamants à Tuzla et explorer Milas et les gorges."
+        ],
+        "table": {
+          "caption": "Programme de 3 jours basé à Güllük selon la saison",
+          "headers": [
+            "Jour",
+            "Été (mai–octobre)",
+            "Hors saison (novembre–avril)"
+          ],
+          "rows": [
+            [
+              "Jour 1 · Golfe & Iasos",
+              "Quai / marché du jeudi ; bateau 0-4 vers Iasos et Zeytinlikuyu",
+              "Promenade jusqu’à Egesu Marina ; boucle routière (~35 km) vers Iasos"
+            ],
+            [
+              "Jour 2 · Héritage de Milas",
+              "Matinée Euromos & Milas (bus 4-19), fin d’après-midi à Beçin",
+              "Centre de Milas (Hécatomnos, Firuz Bey, musées), Beçin et Euromos / Labraunda"
+            ],
+            [
+              "Jour 3 · Nature & vallées",
+              "Sortie en bateau dans le golfe ou fraîcheur à la grotte d’İncirliin",
+              "Flamants de Tuzla & Bargylia + Uyku Vadisi ou journée au lac de Bafa"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Jours 1 et 2 : front de mer, Iasos et patrimoine de Milas",
+        "p": [
+          "Le premier jour débute sur le quai entre entrepôts de pierre, statue d’Hermias et marché du jeudi le cas échéant, avant la traversée ou le trajet vers Iasos et Kıyıkışlacık.",
+          "Le deuxième jour rejoint Milas (~24 km) pour voir Baltalıkapı, Gümüşkesen, Hécatomnos, la mosquée Firuz Bey (1394) et le musée de Milas, puis enchaîne avec la citadelle de Beçin (~5 km au sud) et les 16 colonnes d’Euromos (~12 km au nord-ouest)."
+        ]
+      },
+      {
+        "h": "Jour 3 : Tuzla, canyon de Gökçeler ou lac de Bafa",
+        "p": [
+          "La troisième journée relie facilement Boğaziçi (Tuzla et vestiges de Bargylia) au canyon de Gökçeler et aux 155 m aménagés de la grotte d’İncirliin, à ~10 km seulement de l’aéroport BJV — pratique même avant un vol retour.",
+          "Vérifiez la veille les horaires des sites sur muze.gov.tr et les dessertes sur muttas.com.tr."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Une voiture est-elle indispensable sur trois jours ?",
+        "Güllük, Iasos (en bateau d’été) et Milas centre (MUTTAŞ 4-19) sont accessibles en transport public, mais une voiture simplifie beaucoup Euromos, Labraunda, Beçin, Bargylia et le canyon."
+      ],
+      [
+        "Peut-on inclure le lac de Bafa en 3 jours ?",
+        "Oui, en regroupant Milas, Beçin et Euromos le jour 2 et en consacrant le jour 3 au lac de Bafa et Kapıkırı."
+      ],
+      [
+        "Quand visiter les sites en plein été ?",
+        "À l’ouverture matinale pour éviter la chaleur d’après-midi dans la plaine de Milas (~36–37 °C)."
+      ],
+      [
+        "Que faire le dernier jour près de l’aéroport ?",
+        "Le canyon de Gökçeler et la grotte d’İncirliin sont à ~10 km seulement de l’aéroport Milas–Bodrum."
+      ]
+    ]
+  },
+  "es": {
+    "slug": "tres-dias-en-gulluk-itinerario",
+    "title": "Tres días en Güllük: itinerario de verano y temporada baja",
+    "description": "Itinerario realista de 3 días desde Güllük: día 1 puerto e Iasos, día 2 Milas–Beçin–Euromos, día 3 humedal de Tuzla, cañón de Gökçeler o lago Bafa.",
+    "answer": "Alojarse tres días en Güllük permite disfrutar con calma del paseo marítimo, cruzar a la antigua Iasos y recorrer sin prisas el patrimonio cario, medieval y natural de Milas. De mayo a octubre mandan los barcos y el baño; de noviembre a abril destacan los flamencos en Tuzla, las ruinas y el senderismo.",
+    "facts": [
+      [
+        "Duración y base",
+        "3 días completos · alojamiento en Güllük centro o bahía"
+      ],
+      [
+        "Enfoque Día 1",
+        "Muelle de Güllük, almacenes de piedra e Iasos (Kıyıkışlacık)"
+      ],
+      [
+        "Enfoque Día 2",
+        "Centro de Milas (~24 km), castillo de Beçin (~5 km) y Euromos (~12 km)"
+      ],
+      [
+        "Enfoque Día 3",
+        "Humedal de Tuzla + cañón de Gökçeler, barco o lago Bafa"
+      ],
+      [
+        "Mercados",
+        "Jueves en Güllük · martes en el centro de Milas"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Adaptar los tres días entre verano y temporada templada",
+        "p": [
+          "Entre mayo y octubre operan el barco MUTTAŞ 0-4 a Iasos y los barcos turísticos por las calas; dado que en julio–agosto Milas roza los 36–37 °C, conviene dejar las ruinas para primera hora y el mar para la tarde.",
+          "De noviembre a abril cesan los barcos estivales, dejando temperaturas suaves ideales para observar flamencos en Tuzla y caminar por valles y yacimientos."
+        ],
+        "table": {
+          "caption": "Plan de tres días desde Güllük según temporada",
+          "headers": [
+            "Día",
+            "Verano (mayo–octubre)",
+            "Temporada baja (noviembre–abril)"
+          ],
+          "rows": [
+            [
+              "Día 1 · Golfo e Iasos",
+              "Muelle / mercado del jueves; barco 0-4 a Iasos y Zeytinlikuyu",
+              "Paseo hasta Egesu Marina; rodeo por carretera (~35 km) a Iasos"
+            ],
+            [
+              "Día 2 · Legado de Milas",
+              "Mañana temprana en Euromos y Milas (MUTTAŞ 4-19); tarde en Beçin",
+              "Centro de Milas (Hecatomno, Firuz Bey, museos), Beçin y Euromos / Labraunda"
+            ],
+            [
+              "Día 3 · Naturaleza y valles",
+              "Excursión en barco por el golfo o visita fresca a la cueva İncirliin",
+              "Flamencos en Tuzla y Bargylia + Uyku Vadisi o excursión al lago Bafa"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Días uno y dos: frente marítimo, Iasos y herencia de Milas",
+        "p": [
+          "El primer día recorre los almacenes de piedra, el muelle, la estatua de Hermias y el mercado del jueves si coincide, antes de visitar Iasos y Kıyıkışlacık.",
+          "El segundo día sube a Milas (~24 km) para ver Baltalıkapı, Gümüşkesen, Hecatomno, la mezquita Firuz Bey (1394) y el Museo de Milas, combinándolo con la ciudadela medieval de Beçin (~5 km al sur) y las 16 columnas de Euromos (~12 km al noroeste)."
+        ]
+      },
+      {
+        "h": "Día tres: Tuzla, cañón de Gökçeler o lago Bafa",
+        "p": [
+          "La tercera jornada enlaza hacia el sur el humedal de Tuzla y los restos de Bargylia junto a Boğaziçi con el cañón de Gökçeler y los 155 m de la cueva de İncirliin a solo ~10 km del aeropuerto BJV — encajando incluso antes del vuelo de vuelta.",
+          "Verifique antes horarios vigentes en muze.gov.tr y líneas en muttas.com.tr."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "¿Es imprescindible alquilar coche para tres días en Güllük?",
+        "El pueblo, Iasos (en verano en barco) y el centro de Milas (MUTTAŞ 4-19) se cubren sin coche, aunque disponer de vehículo facilita mucho enlazar Euromos, Labraunda, Beçin, Bargylia y el cañón."
+      ],
+      [
+        "¿Da tiempo a visitar el lago Bafa en 3 días?",
+        "Sí, dedicando el Día 2 a Milas, Beçin y Euromos y reservando el Día 3 completo para Kapıkırı y el lago Bafa."
+      ],
+      [
+        "¿A qué hora conviene ver ruinas en julio y agosto?",
+        "Al abrir por la mañana, antes del pico térmico de mediodía en el interior (~36–37 °C)."
+      ],
+      [
+        "¿Qué visita encaja bien antes de volar desde BJV?",
+        "El cañón de Gökçeler y la cueva İncirliin quedan a solo ~10 km de la terminal."
+      ]
+    ]
+  }
+}

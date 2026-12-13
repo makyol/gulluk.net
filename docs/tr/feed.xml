@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="tr">
+  <id>https://gulluk.net/tr/feed.xml</id>
+  <title>Güllük rehberi: gezi yazıları ve ipuçları · Güllük.net</title>
+  <subtitle>Güllük’e nasıl gidilir, ne zaman gidilir, Iasos ve Milas nasıl gezilir, ne yenir? Güllük ve Mandalya Körfezi hakkında kaynaklı 36 rehber.</subtitle>
+  <link href="https://gulluk.net/tr/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://gulluk.net/tr/rehber/" rel="alternate" type="text/html"/>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <author><name>Güllük.net</name><email>hi@gulluk.net</email></author>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-gezi-rehberi/</id>
+    <title>Güllük gezi rehberi: nerede, ne yapılır?</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-gezi-rehberi/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Temel bilgiler ve ulaşım"/>
+    <summary>Güllük, Milas’a bağlı sakin bir liman mahallesi. Konumu, limanı, balıkçılığı ve yapılacaklar için kısa, sade bir gezi rehberi.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluke-nasil-gidilir/</id>
+    <title>Güllük’e nasıl gidilir? Havalimanı, Bodrum, Milas</title>
+    <link href="https://gulluk.net/tr/rehber/gulluke-nasil-gidilir/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Temel bilgiler ve ulaşım"/>
+    <summary>Güllük’e Milas-Bodrum Havalimanı, Bodrum ve Milas’tan araba, MUTTAŞ otobüsü, dolmuş veya taksiyle nasıl gidilir? Mesafeler ve aktarmalar.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/milas-bodrum-havalimani-gulluk-ulasim/</id>
+    <title>Milas–Bodrum Havalimanı (BJV) – Güllük transfer rehberi</title>
+    <link href="https://gulluk.net/tr/rehber/milas-bodrum-havalimani-gulluk-ulasim/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Temel bilgiler ve ulaşım"/>
+    <summary>Milas–Bodrum Havalimanı’ndan (BJV) Güllük’e ~10 km transfer seçenekleri: İç ve Dış Hatlar farkı, taksi, HAVAŞ/MUTTAŞ Güllük Kavşağı durağı.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-toplu-tasima-ve-vapur/</id>
+    <title>Güllük toplu taşıma: MUTTAŞ otobüsleri ve tekne</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-toplu-tasima-ve-vapur/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Temel bilgiler ve ulaşım"/>
+    <summary>Güllük’te toplu taşıma: MUTTAŞ 4-19 Milas ve 4-20 Bodrum otobüs hatları, yazlık 0-4 Kıyıkışlacık deniz otobüsü ve Güllük Kavşağı havalimanı bağlantısı.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-ne-zaman-gidilir/</id>
+    <title>Güllük’e ne zaman gidilir? Ay ay rehber</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-ne-zaman-gidilir/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Temel bilgiler ve ulaşım"/>
+    <summary>Güllük için en uygun zaman: mayıs–ekim tekne ve plaj sezonu, kışın yağış, Milas istasyonu sıcaklık ortalamaları ve yıl boyu çalışan liman.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-pratik-bilgiler-ve-ipuclari/</id>
+    <title>Güllük pratik bilgiler, sağlık ve ziyaret ipuçları</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-pratik-bilgiler-ve-ipuclari/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Temel bilgiler ve ulaşım"/>
+    <summary>Güllük pratik bilgileri: Milas idari adresi (48670), 0252 alan kodu, acil 112, nöbetçi eczaneler, otobüste kart ve balık siparişi notları.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-plaj-ve-yuzme/</id>
+    <title>Güllük&#39;te plaj ve yüzme: Manastır ve Zeytinlikuyu</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-plaj-ve-yuzme/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Kıyı, köyler ve adalar"/>
+    <summary>Güllük&#39;te nerede yüzülür? Manastır halk plajı, Iasos yakınındaki Zeytinlikuyu, mayıs–kasım yüzme sezonu, deniz sıcaklığı ve temel güvenlik notları.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/mandalya-gulluk-korfezi/</id>
+    <title>Güllük (Mandalya) Körfezi: coğrafya ve yerleşimler</title>
+    <link href="https://gulluk.net/tr/rehber/mandalya-gulluk-korfezi/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Kıyı, köyler ve adalar"/>
+    <summary>Güllük (Mandalya) Körfezi: boyutları, ilçeleri, Güllük, Torba, Güvercinlik, Türkbükü, Iasos, balık çiftlikleri, dalyan ve arkeoloji.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/kiyikislacik-koyu-ve-limani/</id>
+    <title>Kıyıkışlacık köyü, balıkçı limanı ve Gökliman rehberi</title>
+    <link href="https://gulluk.net/tr/rehber/kiyikislacik-koyu-ve-limani/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Kıyı, köyler ve adalar"/>
+    <summary>Güllük’ün karşı kıyısındaki Kıyıkışlacık köyü (2.021 nüfus): Iasos çevresinde köy yaşamı, yazlık MUTTAŞ 0-4 teknesi, Gökliman ve Zeytinlikuyu.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-bogazici-guvercinlik-torba-karsilastirma/</id>
+    <title>Güllük, Boğaziçi, Güvercinlik ve Torba karşılaştırması</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-bogazici-guvercinlik-torba-karsilastirma/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Kıyı, köyler ve adalar"/>
+    <summary>Güllük Körfezi’nin doğu ve güney kıyısındaki Güllük, Boğaziçi, Güvercinlik ve Torba’nın ilçe farkları, havalimanı uzaklığı ve tatil karakteri.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-tekne-turlari-ve-korfez-adalari/</id>
+    <title>Güllük tekne turları, körfez adaları ve deniz mesafeleri</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-tekne-turlari-ve-korfez-adalari/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Kıyı, köyler ve adalar"/>
+    <summary>Güllük limanından mayıs–ekim tekne turları, Salih Adası (Karyanda) dahil Mandalya Körfezi adaları ve Port Iasos deniz mili mesafeleri.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/kazikli-bozbuk-ve-gurcamlar-koylari/</id>
+    <title>Kazıklı, Bozbük ve Gürçamlar: körfezin kuzey koyları</title>
+    <link href="https://gulluk.net/tr/rehber/kazikli-bozbuk-ve-gurcamlar-koylari/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Kıyı, köyler ve adalar"/>
+    <summary>Güllük Körfezi’nin kuzey kıyısındaki Kazıklı, Bozbük ve Gürçamlar koyları: Milas–Didim hattında sakin kıyılar, yürüyüş patikaları ve ulaşım notları.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/bargylia-ve-tuzla-sulak-alani/</id>
+    <title>Bargylia ve Tuzla Sulak Alanı: Boğaziçi rehberi</title>
+    <link href="https://gulluk.net/tr/rehber/bargylia-ve-tuzla-sulak-alani/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Doğa, lagün ve yürüyüş"/>
+    <summary>Güllük’ün güneyindeki Boğaziçi’nde antik Bargylia kalıntıları ve kışın flamingoların toplandığı Tuzla Sulak Alanı için kısa gezi rehberi.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-dalyani-ve-saricay-lagunu/</id>
+    <title>Güllük Dalyanı, Sarıçay ağzı ve geleneksel balıkçılık</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-dalyani-ve-saricay-lagunu/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Doğa, lagün ve yürüyüş"/>
+    <summary>Güllük’ün kuzeydoğusundaki Sarıçay ağzında yer alan ~800 hektarlık Güllük Dalyanı, kefal–yılan balığı avcılığı, dalyan havyarı ve sulak alan ekolojisi.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gokceler-kanyonu-ve-incirliin-magarasi/</id>
+    <title>Gökçeler Kanyonu, İncirliin Mağarası ve Uyku Vadisi</title>
+    <link href="https://gulluk.net/tr/rehber/gokceler-kanyonu-ve-incirliin-magarasi/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Doğa, lagün ve yürüyüş"/>
+    <summary>Milas Gökçeler Kanyonu, Nisan 2016’da ziyarete açılan İncirliin Mağarası ve Uyku Vadisi yürüyüşü: konum, arkeolojik buluntular ve gezi notları.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/bafa-golu-herakleia-ve-becin/</id>
+    <title>Bafa Gölü, Herakleia ve Milas’ın UNESCO alanları</title>
+    <link href="https://gulluk.net/tr/rehber/bafa-golu-herakleia-ve-becin/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Doğa, lagün ve yürüyüş"/>
+    <summary>Güllük çıkışlı kültür rotası: Bafa Gölü Tabiat Parkı, Kapıkırı’daki Herakleia ile UNESCO Geçici Listesi’ndeki Beçin ve Hekatomnos alanları.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-yuruyus-rotalari-ve-karia-yolu/</id>
+    <title>Güllük yürüyüş rotaları, kanyonlar ve Karia Yolu</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-yuruyus-rotalari-ve-karia-yolu/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Doğa, lagün ve yürüyüş"/>
+    <summary>Güllük çevresinde yürüyüş rehberi: düz liman sahili, Gökçeler Kanyonu ve Uyku Vadisi, Kazıklı–Bozbük kıyı patikası ve ~820 km’lik Karia Yolu.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-gun-batimi-ve-fotograf-noktalari/</id>
+    <title>Güllük gün batımı ve fotoğraf noktaları</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-gun-batimi-ve-fotograf-noktalari/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Doğa, lagün ve yürüyüş"/>
+    <summary>Güllük ve çevresinde gün batımı ile fotoğraf noktaları: batıya bakan liman, taş depolar, Iasos surları, Tuzla flamingoları ve Bafa Gölü.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/iasos-antik-kenti/</id>
+    <title>Güllük&#39;ten Iasos antik kentine gezi rehberi</title>
+    <link href="https://gulluk.net/tr/rehber/iasos-antik-kenti/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="Tarih, efsane ve antik kentler"/>
+    <summary>Güllük&#39;ten Iasos&#39;a (Kıyıkışlacık) tekneyle ya da karayoluyla gidiş, Bakanlığa göre ziyaret saatleri, görülecekler ve yakındaki Zeytinlikuyu plajı.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-tarihi/</id>
+    <title>Güllük tarihi: Küllük’ten bugüne</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-tarihi/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="Tarih, efsane ve antik kentler"/>
+    <summary>Güllük’ün tarihi: Mandalya Körfezi, Iasos, Bizans, Osmanlı’da Rum tüccarlar, nüfus mübadelesi, liman ve gulet yapımı. Kısa ve sade bir özet.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/hermias-ve-yunus-efsanesi/</id>
+    <title>Hermias ve yunus efsanesi: Güllük mü, Iasos mu?</title>
+    <link href="https://gulluk.net/tr/rehber/hermias-ve-yunus-efsanesi/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="Tarih, efsane ve antik kentler"/>
+    <summary>Hermias ve yunus efsanesi Halikarnas Balıkçısı&#39;nın anlatımıyla bilinir. Efsanenin Iasos&#39;ta mı Güllük&#39;te mi geçtiği ve Güllük&#39;teki heykel.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/euromos-ve-labraunda-antik-kentleri/</id>
+    <title>Euromos ve Labraunda: Güllük’ten iki Karya Zeus alanı</title>
+    <link href="https://gulluk.net/tr/rehber/euromos-ve-labraunda-antik-kentleri/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="Tarih, efsane ve antik kentler"/>
+    <summary>Güllük’ten Milas üzerinden Euromos (16 sütunlu Zeus Lepsinos Tapınağı, 2021 heykelleri) ve dağlık Labraunda Zeus kutsal alanı gezi rehberi.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/milas-merkez-gezi-rehberi/</id>
+    <title>Milas merkez gezi rehberi: Mylasa, camiler ve müzeler</title>
+    <link href="https://gulluk.net/tr/rehber/milas-merkez-gezi-rehberi/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="Tarih, efsane ve antik kentler"/>
+    <summary>Güllük’ten ~24 km uzaktaki Milas merkez rehberi: Hekatomnos UNESCO alanı, Baltalıkapı, Gümüşkesen, 1394 Firuz Bey Camii, müzeler ve Salı Pazarı.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/comakdag-kizilagac-ve-milas-koyleri/</id>
+    <title>Çomakdağ Kızılağaç ve Milas’ın dağ köyleri</title>
+    <link href="https://gulluk.net/tr/rehber/comakdag-kizilagac-ve-milas-koyleri/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="Tarih, efsane ve antik kentler"/>
+    <summary>Milas’a 14 km uzaktaki Çomakdağ Kızılağaç köyü rehberi: ~500 yıllık Yörük geçmişi, taş evler ve bacalar, ipek çemperi giyim ve pratik ziyaret notları.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-balik-ve-deniz-urunleri/</id>
+    <title>Güllük’te balık ve deniz ürünleri rehberi</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-balik-ve-deniz-urunleri/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Mutfak, liman ve ekonomi"/>
+    <summary>Güllük’te hangi balıklar yenir, çiftlik ve doğal balık nasıl ayırt edilir, sipariş verirken neye bakılır? Lüfer, kefal, yılan balığı ve dalyan havyarı.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/milas-mutfagi-ve-yoresel-lezzetler/</id>
+    <title>Milas mutfağı, coğrafi işaretli tatlar ve yerel ürünler</title>
+    <link href="https://gulluk.net/tr/rehber/milas-mutfagi-ve-yoresel-lezzetler/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Mutfak, liman ve ekonomi"/>
+    <summary>Milas ve Muğla mutfağı: AB tescilli Milas zeytinyağı ve yağlı zeytini, Muğla çam balı, Milas çaykaması, tepsi böreği, ekşili köfte ve keşkek.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/persembe-pazari-ve-milas-zeytinyagi/</id>
+    <title>Güllük Perşembe pazarı ve Milas zeytinyağı</title>
+    <link href="https://gulluk.net/tr/rehber/persembe-pazari-ve-milas-zeytinyagi/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Mutfak, liman ve ekonomi"/>
+    <summary>Gazhane Caddesi’nde kurulan Güllük Perşembe pazarı ile AB coğrafi işaretli Milas zeytinyağı, Memecik yağlı zeytini ve Milas halıları hakkında rehber.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-limani-ve-ekonomisi/</id>
+    <title>Güllük Limanı, ticaret gemileri ve yerel ekonomi</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-limani-ve-ekonomisi/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Mutfak, liman ve ekonomi"/>
+    <summary>Güllük neden yıl boyu canlıdır? Boksit ve feldspat ihraç eden Güllük Limanı (TRGUL), dalyan ve kıyı balıkçılığı, marinalar ve ekonomi.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-marinalar-yelken-ve-gulet/</id>
+    <title>Güllük marinaları, yelken ve gulet geleneği</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-marinalar-yelken-ve-gulet/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Mutfak, liman ve ekonomi"/>
+    <summary>Egesu Güllük Marina, Kıyıkışlacık’taki Port Iasos Marina, yazlık tekne turları ve Güllük’teki gulet yapım geçmişi hakkında sade rehber.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/kisin-gulluk-ve-yil-boyu-yasam/</id>
+    <title>Kışın Güllük: yıl boyu yaşam ve pratik bilgiler</title>
+    <link href="https://gulluk.net/tr/rehber/kisin-gulluk-ve-yil-boyu-yasam/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Mutfak, liman ve ekonomi"/>
+    <summary>Yaz sezonu dışındaki Güllük: 7.036 yerleşik nüfus, kış hava durumu, açık kalan ulaşım ve pazar, hastane, nöbetçi eczane ve temel bilgiler.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-bir-gunluk-gezi-plani/</id>
+    <title>Güllük’te bir gün: sabah çayından gün batımına</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-bir-gunluk-gezi-plani/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Gezi planlama ve konaklama"/>
+    <summary>Güllük’te bir günlük sakin gezi planı: iskele, taş depolar, Iasos’a tekne veya araçla geçiş, deniz molası, marina yürüyüşü ve akşam balığı.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-uc-gunluk-gezi-plani/</id>
+    <title>Güllük’te 3 günlük gezi planı (yaz ve kış rotası)</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-uc-gunluk-gezi-plani/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Gezi planlama ve konaklama"/>
+    <summary>Güllük merkezli 3 günlük veya hafta sonu gezi planı: 1. gün liman ve Iasos, 2. gün Milas–Beçin–Euromos, 3. gün Tuzla, Gökçeler veya Bafa Gölü.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-nerede-kalinir/</id>
+    <title>Güllük’te nerede kalınır? Bölgeler ve konaklama</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-nerede-kalinir/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Gezi planlama ve konaklama"/>
+    <summary>Güllük konaklama rehberi: liman çevresi, Manastır kıyısı, marina tarafı ve Kıyıkışlacık seçenekleri. Doğrudan iletişim ve havalimanı yakınlığı.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/gulluk-mu-bodrum-mu/</id>
+    <title>Güllük mü, Bodrum mu? Hangisi size uygun</title>
+    <link href="https://gulluk.net/tr/rehber/gulluk-mu-bodrum-mu/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Gezi planlama ve konaklama"/>
+    <summary>Güllük ile Bodrum’u karşılaştırın: sakin liman mahallesi ile kalabalık tatil kenti, havalimanına yakınlık, hizmetler ve kimin için hangisinin uygun olduğu.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/milas-gunubirlik-geziler/</id>
+    <title>Güllük’ten Milas’a günübirlik geziler</title>
+    <link href="https://gulluk.net/tr/rehber/milas-gunubirlik-geziler/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Gezi planlama ve konaklama"/>
+    <summary>Güllük’ten Milas, Beçin Kalesi, Euromos, Labraunda, Gökçeler Kanyonu, Herakleia ve Iasos’a günübirlik geziler: mesafeler ve rota önerisi.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/tr/rehber/aileler-ve-sakin-tatil-icin-gulluk/</id>
+    <title>Aileler ve sakin tatil arayanlar için Güllük uygun mu?</title>
+    <link href="https://gulluk.net/tr/rehber/aileler-ve-sakin-tatil-icin-gulluk/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Gezi planlama ve konaklama"/>
+    <summary>Çocuklu aileler ve ileri yaşta sakin tatil arayanlar için Güllük: ~15 dk havalimanı yolu, düz sahil yürüyüşü, sığ koylar, sağlık ve zemin uyarıları.</summary>
+  </entry>
+</feed>

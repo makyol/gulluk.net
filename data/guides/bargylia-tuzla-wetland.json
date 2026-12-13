@@ -1,14 +1,32 @@
 {
   "id": "bargylia-tuzla-wetland",
-  "category": "places",
+  "category": "nature",
   "published": "2026-12-13",
   "modified": "2026-12-13",
-  "related": ["mandalya-gulf", "iasos", "when-to-visit", "milas-day-trips"],
-  "places": ["bargylia-tuzla-sulak-alani", "iasos", "egesu-gulluk-marina"],
+  "related": [
+    "gulluk-dalyan-lagoon",
+    "sunset-and-photography",
+    "gulluk-vs-nearby-bays",
+    "lake-bafa-herakleia-becin"
+  ],
+  "places": [
+    "bargylia-tuzla-sulak-alani",
+    "iasos",
+    "egesu-gulluk-marina"
+  ],
   "sources": [
-    ["Boğaziçi, Bargilya ve Tuzla Sulak Alanı (Milas Kaymakamlığı)", "https://milas.gov.tr/bogazicibargilyatuzla-sulak-alani"],
-    ["Bargylia (Wikipedia)", "https://en.wikipedia.org/wiki/Bargylia"],
-    ["Güllük Gezilecek Yerler (BodrumGuru)", "https://bodrumguru.com/gulluk-rehberi/"]
+    [
+      "Boğaziçi, Bargilya ve Tuzla Sulak Alanı (Milas Kaymakamlığı)",
+      "https://milas.gov.tr/bogazicibargilyatuzla-sulak-alani"
+    ],
+    [
+      "Bargylia (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Bargylia"
+    ],
+    [
+      "Güllük Gezilecek Yerler (BodrumGuru)",
+      "https://bodrumguru.com/gulluk-rehberi/"
+    ]
   ],
   "tr": {
     "slug": "bargylia-ve-tuzla-sulak-alani",
@@ -16,11 +34,26 @@
     "description": "Güllük’ün güneyindeki Boğaziçi’nde antik Bargylia kalıntıları ve kışın flamingoların toplandığı Tuzla Sulak Alanı için kısa gezi rehberi.",
     "answer": "Boğaziçi köyü yakınındaki Bargylia (Karya kenti) kalıntıları ile Tuzla Sulak Alanı, Güllük’e yaklaşık 18 km mesafededir. Tuzla Sulak Alanı ve Güllük Dalyanı birlikte yaklaşık 1.180 hektarlık bir kuş habitatı oluşturur; yılda yaklaşık 250 kuş türü ve kış aylarında binlerce flamingo görülür. Ekim sonu ile mart başı arası kuş gözlemi için en hareketli dönemdir.",
     "facts": [
-      ["Konum", "Boğaziçi köyü, Milas · Güllük’ten yaklaşık 18 km"],
-      ["Sulak alan", "380 ha Tuzla + 800 ha Güllük Dalyanı (~1.180 ha toplam)"],
-      ["Koruma statüsü", "2001 IBA Önemli Kuş Alanı · 2004 Ulusal Yönetim Planı"],
-      ["Kuş varlığı", "118 üreyen tür · yılda yaklaşık 250 kuş türü"],
-      ["En iyi gözlem", "Kasım–şubat (aralık–şubat doruk, flamingo ve pelikanlar)"]
+      [
+        "Konum",
+        "Boğaziçi köyü, Milas · Güllük’ten yaklaşık 18 km"
+      ],
+      [
+        "Sulak alan",
+        "380 ha Tuzla + 800 ha Güllük Dalyanı (~1.180 ha toplam)"
+      ],
+      [
+        "Koruma statüsü",
+        "2001 IBA Önemli Kuş Alanı · 2004 Ulusal Yönetim Planı"
+      ],
+      [
+        "Kuş varlığı",
+        "118 üreyen tür · yılda yaklaşık 250 kuş türü"
+      ],
+      [
+        "En iyi gözlem",
+        "Kasım–şubat (aralık–şubat doruk, flamingo ve pelikanlar)"
+      ]
     ],
     "sections": [
       {
@@ -53,10 +86,22 @@
       }
     ],
     "faq": [
-      ["Tuzla Sulak Alanı’nda flamingolar hangi aylarda görülür?", "İlk göçmen kuşlar ekim sonu ile kasım başında gelir; aralık, ocak ve şubat ayları en yoğun gözlem dönemidir."],
-      ["Bargylia örenyerinde gişe veya bilet var mı?", "Resmi bir kazı ve biletli müze düzeni yoktur; kalıntılar Boğaziçi yerleşimi ve tepe çevresinde açık alandadır, mevcut erişim koşullarını yerinden kontrol edin."],
-      ["Güllük’ten Boğaziçi’ne nasıl gidilir?", "Karayoluyla güneye doğru yaklaşık 18 km sürer; Milas-Bodrum karayolundaki Boğaziçi ayrımından ulaşılır."],
-      ["İki alanı aynı günde gezmek mümkün mü?", "Evet. Kış veya bahar gününde kısa bir antik kent yürüyüşü ve göl kenarında kuş gözlemi yarım güne rahatça sığar."]
+      [
+        "Tuzla Sulak Alanı’nda flamingolar hangi aylarda görülür?",
+        "İlk göçmen kuşlar ekim sonu ile kasım başında gelir; aralık, ocak ve şubat ayları en yoğun gözlem dönemidir."
+      ],
+      [
+        "Bargylia örenyerinde gişe veya bilet var mı?",
+        "Resmi bir kazı ve biletli müze düzeni yoktur; kalıntılar Boğaziçi yerleşimi ve tepe çevresinde açık alandadır, mevcut erişim koşullarını yerinden kontrol edin."
+      ],
+      [
+        "Güllük’ten Boğaziçi’ne nasıl gidilir?",
+        "Karayoluyla güneye doğru yaklaşık 18 km sürer; Milas-Bodrum karayolundaki Boğaziçi ayrımından ulaşılır."
+      ],
+      [
+        "İki alanı aynı günde gezmek mümkün mü?",
+        "Evet. Kış veya bahar gününde kısa bir antik kent yürüyüşü ve göl kenarında kuş gözlemi yarım güne rahatça sığar."
+      ]
     ]
   },
   "en": {
@@ -65,11 +110,26 @@
     "description": "Visit ancient Carian Bargylia and Tuzla Wetland near Boğaziçi, about 18 km south of Güllük: winter flamingos, birdwatching calendar and scattered ruins.",
     "answer": "Around 18 km south of Güllük at Boğaziçi, the scattered ruins of ancient Carian Bargylia sit beside the Tuzla Wetland. Combined with the Güllük Lagoon, the basin covers roughly 1,180 hectares and hosts close to 250 bird species a year, including winter flamingos and Dalmatian pelicans. November to February is the peak birdwatching season.",
     "facts": [
-      ["Location", "Boğaziçi village, Milas · about 18 km south of Güllük"],
-      ["Wetland area", "380 ha Tuzla + 800 ha Güllük Lagoon (~1,180 ha total)"],
-      ["Designation", "2001 Important Bird Area (IBA) · 2004 national wetland plan"],
-      ["Birdlife", "118 breeding species · nearly 250 species recorded annually"],
-      ["Best for birds", "Late October to early March (peak December–February)"]
+      [
+        "Location",
+        "Boğaziçi village, Milas · about 18 km south of Güllük"
+      ],
+      [
+        "Wetland area",
+        "380 ha Tuzla + 800 ha Güllük Lagoon (~1,180 ha total)"
+      ],
+      [
+        "Designation",
+        "2001 Important Bird Area (IBA) · 2004 national wetland plan"
+      ],
+      [
+        "Birdlife",
+        "118 breeding species · nearly 250 species recorded annually"
+      ],
+      [
+        "Best for birds",
+        "Late October to early March (peak December–February)"
+      ]
     ],
     "sections": [
       {
@@ -102,10 +162,22 @@
       }
     ],
     "faq": [
-      ["When is the best time to see flamingos at Tuzla Wetland?", "Migratory flocks gather from late October through early March, with December to February usually bringing the largest numbers."],
-      ["Is Bargylia an enclosed ticketed site?", "No. Unlike Iasos, Bargylia is an unexcavated open area around Boğaziçi with no ticket office; verify local access paths on the ground."],
-      ["How far is Bargylia from Güllük?", "About 18 km by road south toward the Bodrum Peninsula side of the gulf."],
-      ["Can you combine birdwatching and the ruins in one trip?", "Yes. Walking the hillside paths around Boğaziçi and scanning the lagoon shore comfortably fits into a half-day outing."]
+      [
+        "When is the best time to see flamingos at Tuzla Wetland?",
+        "Migratory flocks gather from late October through early March, with December to February usually bringing the largest numbers."
+      ],
+      [
+        "Is Bargylia an enclosed ticketed site?",
+        "No. Unlike Iasos, Bargylia is an unexcavated open area around Boğaziçi with no ticket office; verify local access paths on the ground."
+      ],
+      [
+        "How far is Bargylia from Güllük?",
+        "About 18 km by road south toward the Bodrum Peninsula side of the gulf."
+      ],
+      [
+        "Can you combine birdwatching and the ruins in one trip?",
+        "Yes. Walking the hillside paths around Boğaziçi and scanning the lagoon shore comfortably fits into a half-day outing."
+      ]
     ]
   },
   "de": {
@@ -114,11 +186,26 @@
     "description": "Das antike karische Bargylia und das Tuzla-Feuchtgebiet bei Boğaziçi, rund 18 km südlich von Güllük: Winterflamingos, Vogelzug und Ruinen.",
     "answer": "Rund 18 km südlich von Güllük liegen beim Dorf Boğaziçi die verstreuten Ruinen der karischen Stadt Bargylia und das Tuzla-Feuchtgebiet. Zusammen mit der Güllük-Lagune umfasst das Schutzgebiet etwa 1.180 Hektar und zählt jährlich fast 250 Vogelarten, darunter überwinternde Flamingos und Krauskopfpelikane. Die besten Beobachtungsmonate reichen von November bis Februar.",
     "facts": [
-      ["Lage", "Dorf Boğaziçi, Milas · rund 18 km südlich von Güllük"],
-      ["Schutzfläche", "380 ha Tuzla + 800 ha Lagune Güllük (ca. 1.180 ha)"],
-      ["Status", "Important Bird Area seit 2001 · Schutzplan seit 2004"],
-      ["Vogelwelt", "118 Brutvogelarten · rund 250 Arten im Jahresverlauf"],
-      ["Beobachtungszeit", "Ende Oktober bis Anfang März (Höhepunkt Dez–Feb)"]
+      [
+        "Lage",
+        "Dorf Boğaziçi, Milas · rund 18 km südlich von Güllük"
+      ],
+      [
+        "Schutzfläche",
+        "380 ha Tuzla + 800 ha Lagune Güllük (ca. 1.180 ha)"
+      ],
+      [
+        "Status",
+        "Important Bird Area seit 2001 · Schutzplan seit 2004"
+      ],
+      [
+        "Vogelwelt",
+        "118 Brutvogelarten · rund 250 Arten im Jahresverlauf"
+      ],
+      [
+        "Beobachtungszeit",
+        "Ende Oktober bis Anfang März (Höhepunkt Dez–Feb)"
+      ]
     ],
     "sections": [
       {
@@ -151,10 +238,22 @@
       }
     ],
     "faq": [
-      ["Wann sieht man Flamingos im Tuzla-Feuchtgebiet?", "Die Zugvögel bleiben vor allem von Ende Oktober bis Anfang März, mit den größten Schwärmen zwischen Dezember und Februar."],
-      ["Gibt es in Bargylia einen eingezäunten Museumseingang?", "Nein. Das Gelände ist offen und nicht ausgegraben; es gibt weder Kasse noch feste Öffnungszeiten."],
-      ["Wie kommt man von Güllük nach Boğaziçi?", "Mit dem Auto fährt man etwa 18 km nach Süden entlang der Golfseite Richtung Milas-Bodrum-Straße."],
-      ["Lassen sich Ruinen und Vogelbeobachtung verbinden?", "Ja, ein Halbtagesausflug reicht bequem für einen Rundgang durch das alte Bargylia und Beobachtungen am Ufer der Lagune."]
+      [
+        "Wann sieht man Flamingos im Tuzla-Feuchtgebiet?",
+        "Die Zugvögel bleiben vor allem von Ende Oktober bis Anfang März, mit den größten Schwärmen zwischen Dezember und Februar."
+      ],
+      [
+        "Gibt es in Bargylia einen eingezäunten Museumseingang?",
+        "Nein. Das Gelände ist offen und nicht ausgegraben; es gibt weder Kasse noch feste Öffnungszeiten."
+      ],
+      [
+        "Wie kommt man von Güllük nach Boğaziçi?",
+        "Mit dem Auto fährt man etwa 18 km nach Süden entlang der Golfseite Richtung Milas-Bodrum-Straße."
+      ],
+      [
+        "Lassen sich Ruinen und Vogelbeobachtung verbinden?",
+        "Ja, ein Halbtagesausflug reicht bequem für einen Rundgang durch das alte Bargylia und Beobachtungen am Ufer der Lagune."
+      ]
     ]
   },
   "fr": {
@@ -163,11 +262,26 @@
     "description": "Visiter la cité carienne de Bargylia et la zone humide de Tuzla près de Boğaziçi, à 18 km au sud de Güllük : flamants en hiver, oiseaux et vestiges.",
     "answer": "À environ 18 km au sud de Güllük, près du village de Boğaziçi, les ruines éparses de la cité carienne de Bargylia dominent la zone humide de Tuzla. Avec la lagune de Güllük, le bassin s’étend sur environ 1 180 hectares et accueille près de 250 espèces d’oiseaux par an, dont de nombreux flamants de novembre à février.",
     "facts": [
-      ["Situation", "Village de Boğaziçi, Milas · à ~18 km au sud de Güllük"],
-      ["Surface humide", "380 ha à Tuzla + 800 ha de lagune (~1 180 ha au total)"],
-      ["Protection", "Zone importante pour les oiseaux (ZICO) 2001 · plan 2004"],
-      ["Avifaune", "118 espèces nicheuses · près de 250 espèces par an"],
-      ["Période clé", "Fin octobre à début mars (pic de décembre à février)"]
+      [
+        "Situation",
+        "Village de Boğaziçi, Milas · à ~18 km au sud de Güllük"
+      ],
+      [
+        "Surface humide",
+        "380 ha à Tuzla + 800 ha de lagune (~1 180 ha au total)"
+      ],
+      [
+        "Protection",
+        "Zone importante pour les oiseaux (ZICO) 2001 · plan 2004"
+      ],
+      [
+        "Avifaune",
+        "118 espèces nicheuses · près de 250 espèces par an"
+      ],
+      [
+        "Période clé",
+        "Fin octobre à début mars (pic de décembre à février)"
+      ]
     ],
     "sections": [
       {
@@ -200,10 +314,22 @@
       }
     ],
     "faq": [
-      ["À quelle saison voir les flamants à Tuzla ?", "Les oiseaux hivernants sont présents surtout de fin octobre à début mars, avec un pic entre décembre et février."],
-      ["Le site de Bargylia est-il clôturé et payant ?", "Non, il s’agit d’un espace archéologique ouvert sans billetterie ni fouilles actives ; vérifiez les accès sur place."],
-      ["Quelle distance sépare Güllük de Boğaziçi ?", "Environ 18 km par la route vers le sud du golfe."],
-      ["Peut-on combiner ruines et observation des oiseaux ?", "Oui, une demi-journée permet aisément de parcourir les hauteurs de Bargylia puis de longer les abords de la lagune."]
+      [
+        "À quelle saison voir les flamants à Tuzla ?",
+        "Les oiseaux hivernants sont présents surtout de fin octobre à début mars, avec un pic entre décembre et février."
+      ],
+      [
+        "Le site de Bargylia est-il clôturé et payant ?",
+        "Non, il s’agit d’un espace archéologique ouvert sans billetterie ni fouilles actives ; vérifiez les accès sur place."
+      ],
+      [
+        "Quelle distance sépare Güllük de Boğaziçi ?",
+        "Environ 18 km par la route vers le sud du golfe."
+      ],
+      [
+        "Peut-on combiner ruines et observation des oiseaux ?",
+        "Oui, une demi-journée permet aisément de parcourir les hauteurs de Bargylia puis de longer les abords de la lagune."
+      ]
     ]
   },
   "es": {
@@ -212,11 +338,26 @@
     "description": "Visita a la antigua ciudad caria de Bargylia y al humedal de Tuzla junto a Boğaziçi, a 18 km al sur de Güllük: flamencos en invierno, aves y ruinas.",
     "answer": "A unos 18 km al sur de Güllük, junto al pueblo de Boğaziçi, las ruinas dispersas de la antigua ciudad caria de Bargylia bordean el humedal de Tuzla. Junto con la albufera de Güllük, la cuenca suma unas 1.180 hectáreas y reúne cerca de 250 especies de aves al año, con flamencos invernales de noviembre a febrero.",
     "facts": [
-      ["Ubicación", "Pueblo de Boğaziçi, Milas · unos 18 km al sur de Güllük"],
-      ["Superficie", "380 ha en Tuzla + 800 ha de albufera (~1.180 ha en total)"],
-      ["Protección", "Área Importante para las Aves (IBA) 2001 · plan nacional 2004"],
-      ["Avifauna", "118 especies reproductoras · unas 250 especies al año"],
-      ["Mejor época", "De finales de octubre a principios de marzo (pico dic–feb)"]
+      [
+        "Ubicación",
+        "Pueblo de Boğaziçi, Milas · unos 18 km al sur de Güllük"
+      ],
+      [
+        "Superficie",
+        "380 ha en Tuzla + 800 ha de albufera (~1.180 ha en total)"
+      ],
+      [
+        "Protección",
+        "Área Importante para las Aves (IBA) 2001 · plan nacional 2004"
+      ],
+      [
+        "Avifauna",
+        "118 especies reproductoras · unas 250 especies al año"
+      ],
+      [
+        "Mejor época",
+        "De finales de octubre a principios de marzo (pico dic–feb)"
+      ]
     ],
     "sections": [
       {
@@ -249,10 +390,22 @@
       }
     ],
     "faq": [
-      ["¿En qué meses se ven flamencos en Tuzla?", "Principalmente de finales de octubre a comienzos de marzo, siendo diciembre, enero y febrero los meses de mayor presencia."],
-      ["¿Bargylia tiene taquilla o horario oficial?", "No. Es una zona abierta sin excavación activa ni venta de entradas; compruebe los senderos locales al llegar."],
-      ["¿Qué distancia hay desde Güllük?", "Unos 18 km por carretera hacia el sur en dirección a Boğaziçi."],
-      ["¿Se pueden combinar ruinas y observación de aves?", "Sí. Una excursión de medio día basta para recorrer la colina de Bargylia y observar aves junto a la laguna."]
+      [
+        "¿En qué meses se ven flamencos en Tuzla?",
+        "Principalmente de finales de octubre a comienzos de marzo, siendo diciembre, enero y febrero los meses de mayor presencia."
+      ],
+      [
+        "¿Bargylia tiene taquilla o horario oficial?",
+        "No. Es una zona abierta sin excavación activa ni venta de entradas; compruebe los senderos locales al llegar."
+      ],
+      [
+        "¿Qué distancia hay desde Güllük?",
+        "Unos 18 km por carretera hacia el sur en dirección a Boğaziçi."
+      ],
+      [
+        "¿Se pueden combinar ruinas y observación de aves?",
+        "Sí. Una excursión de medio día basta para recorrer la colina de Bargylia y observar aves junto a la laguna."
+      ]
     ]
   }
 }

@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+  <id>https://gulluk.net/de/feed.xml</id>
+  <title>Güllük-Ratgeber: Reisenotizen und Tipps · Güllük.net</title>
+  <subtitle>Anreise ab Flughafen Milas-Bodrum, beste Reisezeit, Fähre nach Iasos, Milas-Ausflüge und Küche. 36 belegte Ratgeber zu Güllük.</subtitle>
+  <link href="https://gulluk.net/de/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://gulluk.net/de/ratgeber/" rel="alternate" type="text/html"/>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <author><name>Güllük.net</name><email>hi@gulluk.net</email></author>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-reisefuehrer/</id>
+    <title>Güllük Reiseführer: Lage, Hafen und Sehenswertes</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-reisefuehrer/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Grundlagen und Anreise"/>
+    <summary>Güllük ist ein ruhiger Hafenort und Stadtteil von Milas an der Ägäis. Ein kurzer, sachlicher Reiseführer zu Lage, Hafen, Fischerei und Ausflügen.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/anreise-nach-gulluk/</id>
+    <title>Anreise nach Güllük: Flughafen, Bodrum und Milas</title>
+    <link href="https://gulluk.net/de/ratgeber/anreise-nach-gulluk/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Grundlagen und Anreise"/>
+    <summary>So erreichen Sie Güllük vom Flughafen Milas-Bodrum, von Bodrum und Milas per Auto, MUTTAŞ-Bus, Dolmuş oder Taxi mit Entfernungen.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/flughafen-milas-bodrum-nach-gulluk-transfer/</id>
+    <title>Flughafen Milas–Bodrum (BJV) nach Güllük: Transfer-Guide</title>
+    <link href="https://gulluk.net/de/ratgeber/flughafen-milas-bodrum-nach-gulluk-transfer/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Grundlagen und Anreise"/>
+    <summary>Transfer vom Flughafen Milas–Bodrum (BJV) nach Güllük (~10 km): Inlands- und Auslandsterminal, Taxi, HAVAŞ/MUTTAŞ-Halt Güllük Kavşağı.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/busse-und-faehre-in-gulluk/</id>
+    <title>Öffentlicher Nahverkehr in Güllük: Bus und Boot</title>
+    <link href="https://gulluk.net/de/ratgeber/busse-und-faehre-in-gulluk/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Grundlagen und Anreise"/>
+    <summary>Busse und Boot in Güllük: MUTTAŞ-Linien 4-19 nach Milas und 4-20 nach Bodrum, saisonales Boot 0-4 nach Iasos sowie Flughafenstopp Güllük Kavşağı.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-beste-reisezeit/</id>
+    <title>Beste Reisezeit für Güllük: Monat für Monat</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-beste-reisezeit/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Grundlagen und Anreise"/>
+    <summary>Wann Güllük besuchen: Boots- und Badesaison Mai–Oktober, Winterregen, Temperaturen der nahen Station Milas, ganzjähriger Hafen und der Donnerstagsmarkt.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-praktische-reisetipps/</id>
+    <title>Güllük praktische Reisetipps, Gesundheit und Alltag</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-praktische-reisetipps/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Grundlagen und Anreise"/>
+    <summary>Praktische Infos für Güllük: Adresse im Kreis Milas (48670), Vorwahl 0252, Notruf 112, Notdienst-Apotheken, Kartenzahlung im Bus und Fischpreise.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-straende-schwimmen/</id>
+    <title>Baden und Strände rund um Güllük</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-straende-schwimmen/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Küste, Dörfer und Inseln"/>
+    <summary>Baden bei Güllük: öffentlicher Strand Manastır, Zeytinlikuyu bei Iasos, Badesaison Mai–November, Wassertemperatur und Hinweise zu Fischfarmen.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/bucht-von-gulluk-mandalya/</id>
+    <title>Die Bucht von Güllük (Mandalya): Lage und Orte</title>
+    <link href="https://gulluk.net/de/ratgeber/bucht-von-gulluk-mandalya/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Küste, Dörfer und Inseln"/>
+    <summary>Golf von Güllük (Mandalya): Größe, Landkreise, Orte wie Güllük, Torba, Güvercinlik, Türkbükü, Iasos, Fischfarmen, Lagune und Survey.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/kiyikislacik-fischerdorf-reisefuehrer/</id>
+    <title>Kıyıkışlacık: Fischerdorf, Hafen und Bucht von Gökliman</title>
+    <link href="https://gulluk.net/de/ratgeber/kiyikislacik-fischerdorf-reisefuehrer/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Küste, Dörfer und Inseln"/>
+    <summary>Das Fischerdorf Kıyıkışlacık gegenüber von Güllük (2.021 Einw.): Dorfleben bei Iasos, Sommerfähre MUTTAŞ 0-4, Marina Gökliman und Strand Zeytinlikuyu.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-bogazici-guvercinlik-torba-vergleich/</id>
+    <title>Güllük, Boğaziçi, Güvercinlik und Torba im Vergleich</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-bogazici-guvercinlik-torba-vergleich/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Küste, Dörfer und Inseln"/>
+    <summary>Die Buchten zwischen Flughafen BJV und Bodrum im Vergleich: Güllük, Boğaziçi, Güvercinlik und Torba nach Landkreis, Flughafennähe und Charakter.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-bootstouren-und-inseln-im-golf/</id>
+    <title>Bootstouren ab Güllük, Inseln im Golf und Seeentfernungen</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-bootstouren-und-inseln-im-golf/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Küste, Dörfer und Inseln"/>
+    <summary>Ausflugsboote ab Güllük (Mai–Oktober), Inseln im Golf von Mandalya samt Salih Adası (antikes Karyanda) und Seemeilen-Übersicht ab Gökliman.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/kazikli-bozbuk-und-buchten-im-nordgolf/</id>
+    <title>Kazıklı, Bozbük und Gürçamlar: Buchten im Nordgolf</title>
+    <link href="https://gulluk.net/de/ratgeber/kazikli-bozbuk-und-buchten-im-nordgolf/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Küste, Dörfer und Inseln"/>
+    <summary>Die ruhige Nordküste des Golfs von Güllük im Kreis Milas: Bozbük mit langer Uferlinie, Waldbucht Kazıklı, Wanderweg und Anfahrt ab Kıyıkışlacık.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/bargylia-und-tuzla-feuchtgebiet/</id>
+    <title>Bargylia und Tuzla-Feuchtgebiet bei Boğaziçi</title>
+    <link href="https://gulluk.net/de/ratgeber/bargylia-und-tuzla-feuchtgebiet/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Natur, Lagune und Wandern"/>
+    <summary>Das antike karische Bargylia und das Tuzla-Feuchtgebiet bei Boğaziçi, rund 18 km südlich von Güllük: Winterflamingos, Vogelzug und Ruinen.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-dalyan-lagune-und-fischerei/</id>
+    <title>Güllük-Lagune (Dalyan): Sarıçay-Mündung und traditionelle Fischerei</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-dalyan-lagune-und-fischerei/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Natur, Lagune und Wandern"/>
+    <summary>Die ~800 ha große Güllük-Lagune nordöstlich der Stadt am Sarıçay: traditionelle Genossenschaftsfischerei auf Meeräsche &amp; Aal, Rogen und Ökologie.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gokceler-schlucht-und-incirliin-hoehle/</id>
+    <title>Gökçeler-Schlucht und İncirliin-Höhle bei Güllük</title>
+    <link href="https://gulluk.net/de/ratgeber/gokceler-schlucht-und-incirliin-hoehle/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Natur, Lagune und Wandern"/>
+    <summary>Ausflug in die Gökçeler-Schlucht (Uyku Vadisi) und zur İncirliin-Höhle bei Milas: 155 m Besucherweg, aktive Tropfsteine und 8.000 Jahre alte Funde.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/bafa-see-herakleia-und-becin/</id>
+    <title>Bafa-See, Herakleia und UNESCO-Stätten bei Milas</title>
+    <link href="https://gulluk.net/de/ratgeber/bafa-see-herakleia-und-becin/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Natur, Lagune und Wandern"/>
+    <summary>Kulturausflug ab Güllük: Naturpark Bafa-See, Herakleia am Latmos bei Kapıkırı sowie die UNESCO-Tentativstätten Beçin und Hekatomnos-Mausoleum in Milas.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/wandern-rund-um-gulluk-und-karischer-weg/</id>
+    <title>Wandern rund um Güllük, Schluchten und der Karische Weg</title>
+    <link href="https://gulluk.net/de/ratgeber/wandern-rund-um-gulluk-und-karischer-weg/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Natur, Lagune und Wandern"/>
+    <summary>Wanderungen ab Güllük: flache Hafenpromenade, Gökçeler-Schlucht (Uyku Vadisi), Pfad Kazıklı–Bozbük und der ~820 km lange Karische Weg bei Milas &amp; Bafa-See.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-sonnenuntergang-und-fotospots/</id>
+    <title>Sonnenuntergang in Güllük und Fotospots am Golf</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-sonnenuntergang-und-fotospots/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Natur, Lagune und Wandern"/>
+    <summary>Die besten Fotospots rund um Güllük: Hafenpromenade Richtung Westen, steinerne Lagerhäuser, Iasos, Flamingos am Tuzla-Feuchtgebiet und Bafa-See.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/iasos-antike-stadt/</id>
+    <title>Iasos besuchen: Antike Stadt gegenüber von Güllük</title>
+    <link href="https://gulluk.net/de/ratgeber/iasos-antike-stadt/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="Geschichte, Legende und Antike"/>
+    <summary>Von Güllük per Boot oder Straße nach Iasos (Kıyıkışlacık): Zeiten laut Ministerium, Agora, Baldaken-Grab, Fischmarkt-Museum und Strand Zeytinlikuyu.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-geschichte/</id>
+    <title>Geschichte von Güllük: von Küllük bis heute</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-geschichte/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="Geschichte, Legende und Antike"/>
+    <summary>Die Geschichte von Güllük: Golf von Mandalya, Iasos, Byzanz, griechische Händler der Osmanenzeit, Bevölkerungsaustausch 1923, Hafen und Gulet-Bau.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/hermias-delfin-legende/</id>
+    <title>Die Legende von Hermias und dem Delfin: Güllük oder Iasos?</title>
+    <link href="https://gulluk.net/de/ratgeber/hermias-delfin-legende/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="Geschichte, Legende und Antike"/>
+    <summary>Die Legende von Hermias und dem Delfin bei Halikarnas Balıkçısı (1954): warum Güllük und Iasos sie beanspruchen, Münzen und Statue.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/euromos-und-labraunda-ab-gulluk/</id>
+    <title>Euromos und Labraunda: zwei karische Zeus-Stätten ab Güllük</title>
+    <link href="https://gulluk.net/de/ratgeber/euromos-und-labraunda-ab-gulluk/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="Geschichte, Legende und Antike"/>
+    <summary>Tagesausflug ab Güllük über Milas nach Euromos (16 Säulen des Zeustempels, Funde 2021) und ins Bergheiligtum Labraunda samt praktischen Hinweisen.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/milas-altstadt-und-museen-reisefuehrer/</id>
+    <title>Altstadt von Milas (Mylasa), Moscheen und Museen</title>
+    <link href="https://gulluk.net/de/ratgeber/milas-altstadt-und-museen-reisefuehrer/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="Geschichte, Legende und Antike"/>
+    <summary>Stadtrundgang in Milas (~24 km ab Güllük): UNESCO-Stätte Hekatomnos, Baltalıkapı, Gümüşkesen, Firuz-Bey-Moschee (1394), Museen und Dienstagsmarkt.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/comakdag-kizilagac-und-milas-doerfer/</id>
+    <title>Çomakdağ Kızılağaç und die Bergdörfer von Milas</title>
+    <link href="https://gulluk.net/de/ratgeber/comakdag-kizilagac-und-milas-doerfer/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="Geschichte, Legende und Antike"/>
+    <summary>Das Bergdorf Çomakdağ Kızılağaç (14 km ab Milas): ~500 Jahre Yörük-Tradition, verzierte Schornsteine, Seidentrachten, Hochzeitsbräuche und Praxistipps.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-fisch-und-meeresfruechte/</id>
+    <title>Fisch und Meeresfrüchte in Güllük: Was bestellen?</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-fisch-und-meeresfruechte/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Küche, Hafen und Wirtschaft"/>
+    <summary>Fisch und Meze in Güllük: Blaufisch (Lüfer), Meeräsche, Aal, Wolfsbarsch, Dorade und Dalyan-Rogen – Tipps zum Bestellen im Hafen.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/kueche-von-milas-und-regionale-spezialitaeten/</id>
+    <title>Küche von Milas: Olivenöl (g.U.), Teigwaren und Pinienhonig</title>
+    <link href="https://gulluk.net/de/ratgeber/kueche-von-milas-und-regionale-spezialitaeten/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Küche, Hafen und Wirtschaft"/>
+    <summary>Kulinarik in Güllük und Milas: EU-geschütztes Milas-Olivenöl &amp; Tafeloliven, Muğla-Pinienhonig, Kräutergebäck Çaykama, Tepsi Böreği und Ekşili Köfte.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/donnerstagsmarkt-und-milas-olivenoel/</id>
+    <title>Donnerstagsmarkt in Güllük und Milas-Olivenöl</title>
+    <link href="https://gulluk.net/de/ratgeber/donnerstagsmarkt-und-milas-olivenoel/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Küche, Hafen und Wirtschaft"/>
+    <summary>Der Wochenmarkt am Donnerstag in Güllük (Gazhane Caddesi) sowie EU-geschütztes Milas-Olivenöl, Memecik-Oliven und Milas-Teppiche im Überblick.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/handelshafen-von-gulluk-und-wirtschaft/</id>
+    <title>Handelshafen von Güllük: Rohstoffe, Fischerei und Wirtschaft</title>
+    <link href="https://gulluk.net/de/ratgeber/handelshafen-von-gulluk-und-wirtschaft/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Küche, Hafen und Wirtschaft"/>
+    <summary>Warum Güllük ganzjährig aktiv bleibt: Handelshafen (TRGUL) für Feldspat- und Bauxitexport, Lagunenfischerei, Aquakultur, Marinas und Tourismus.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-marinas-segeln-und-gulets/</id>
+    <title>Marinas in Güllük, Segeln und Gulet-Tradition</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-marinas-segeln-und-gulets/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Küche, Hafen und Wirtschaft"/>
+    <summary>Überblick zur Egesu Güllük Marina (350 Liegeplätze), Port Iasos Marina in Gökliman, sommerlichen Bootstouren und dem Ursprung des Gulet-Baus in Güllük.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-im-winter-und-ganzjaehriges-leben/</id>
+    <title>Güllük im Winter: Alltag, Klima und Infrastruktur</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-im-winter-und-ganzjaehriges-leben/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Küche, Hafen und Wirtschaft"/>
+    <summary>Güllük außerhalb der Saison: 7.036 Einwohner, Winterwetter, Busverbindungen, Donnerstagsmarkt, Apotheken, Krankenhaus Milas und Notruf 112.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/ein-tag-in-gulluk-tagesplan/</id>
+    <title>Ein Tag in Güllük: entspannter Tagesplan</title>
+    <link href="https://gulluk.net/de/ratgeber/ein-tag-in-gulluk-tagesplan/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Reiseplanung und Unterkunft"/>
+    <summary>Ein ruhiger Tagesplan für Güllük: Morgentee am Anleger, Überfahrt oder Fahrt nach Iasos, Badehalt, Spaziergang zur Marina und Abendessen am Hafen.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/drei-tage-in-gulluk-reiseplan/</id>
+    <title>Drei Tage in Güllük: Reiseplan für Sommer und Nebensaison</title>
+    <link href="https://gulluk.net/de/ratgeber/drei-tage-in-gulluk-reiseplan/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Reiseplanung und Unterkunft"/>
+    <summary>Praxistauglicher 3-Tage-Plan ab Güllük: Tag 1 Hafen &amp; Iasos, Tag 2 Milas–Beçin–Euromos, Tag 3 Tuzla-Feuchtgebiet, Gökçeler-Schlucht oder Bafa-See.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/uebernachten-in-gulluk/</id>
+    <title>Übernachten in Güllük: Lagen und Unterkünfte</title>
+    <link href="https://gulluk.net/de/ratgeber/uebernachten-in-gulluk/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Reiseplanung und Unterkunft"/>
+    <summary>Unterkunftsführer für Güllük: Hafenviertel, Manastır-Küste, Marina-Straße und Kıyıkışlacık. Kleine Hotels, Flughafennähe und Direktbuchung.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-oder-bodrum/</id>
+    <title>Güllük oder Bodrum? Was besser zu Ihnen passt</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-oder-bodrum/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Reiseplanung und Unterkunft"/>
+    <summary>Güllük und Bodrum im Vergleich: ruhiger Hafenstadtteil oder belebter Badeort, Nähe zum Flughafen, Angebot und für wen welcher Ort geeignet ist.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/milas-tagesausfluege-ab-gulluk/</id>
+    <title>Tagesausflüge von Güllük ins Umland von Milas</title>
+    <link href="https://gulluk.net/de/ratgeber/milas-tagesausfluege-ab-gulluk/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Reiseplanung und Unterkunft"/>
+    <summary>Ausflüge ab Güllük im Kreis Milas: Stadt Milas, Beçin, Euromos, Labraunda, Gökçeler-Schlucht, Bafa-See und Iasos mit Entfernungen.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/de/ratgeber/gulluk-fuer-familien-und-ruhigen-urlaub/</id>
+    <title>Güllük für Familien und ruhige, entspannte Reisen</title>
+    <link href="https://gulluk.net/de/ratgeber/gulluk-fuer-familien-und-ruhigen-urlaub/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Reiseplanung und Unterkunft"/>
+    <summary>Eignet sich Güllük für Familien und Senioren? ~15 Min. Flughafentransfer, ebene Uferpromenade, ruhige Buchten, Apotheken und Hinweise zu Wegen &amp; Hitze.</summary>
+  </entry>
+</feed>

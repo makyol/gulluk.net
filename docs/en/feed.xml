@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://gulluk.net/en/feed.xml</id>
+  <title>Güllük guides: travel notes and tips · Güllük.net</title>
+  <subtitle>How to reach Güllük from BJV airport, when to visit, Iasos ferries, Milas ruins and local food. 36 sourced guides to Güllük and Mandalya Gulf.</subtitle>
+  <link href="https://gulluk.net/en/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://gulluk.net/en/guide/" rel="alternate" type="text/html"/>
+  <updated>2026-12-13T00:00:00Z</updated>
+  <author><name>Güllük.net</name><email>hi@gulluk.net</email></author>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-travel-guide/</id>
+    <title>Güllük travel guide: where it is and what to do</title>
+    <link href="https://gulluk.net/en/guide/gulluk-travel-guide/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Essentials and arrival"/>
+    <summary>Güllük is a quiet harbour neighbourhood of Milas on the Aegean coast. A short, plain guide to its location, port, fishing and things to do.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/how-to-get-to-gulluk/</id>
+    <title>How to get to Güllük: airport, Bodrum and Milas</title>
+    <link href="https://gulluk.net/en/guide/how-to-get-to-gulluk/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Essentials and arrival"/>
+    <summary>How to reach Güllük from Milas-Bodrum Airport, Bodrum and Milas by car, MUTTAŞ bus, dolmuş or taxi, with approximate distances.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/milas-bodrum-airport-to-gulluk-transfer/</id>
+    <title>Milas–Bodrum Airport (BJV) to Güllük transfer guide</title>
+    <link href="https://gulluk.net/en/guide/milas-bodrum-airport-to-gulluk-transfer/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Essentials and arrival"/>
+    <summary>How to reach Güllük (~10 km, ~15 min) from Milas–Bodrum Airport (BJV): Domestic vs International terminals, taxis and the Güllük Junction shuttle stop.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-buses-ferry-and-transport/</id>
+    <title>Güllük public transport: MUTTAŞ buses and boat</title>
+    <link href="https://gulluk.net/en/guide/gulluk-buses-ferry-and-transport/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Essentials and arrival"/>
+    <summary>Public transport in Güllük: MUTTAŞ bus 4-19 to Milas and 4-20 to Bodrum, the seasonal 0-4 sea bus to Iasos and the Güllük Junction airport stop.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-best-time-to-visit/</id>
+    <title>Best time to visit Güllük, month by month</title>
+    <link href="https://gulluk.net/en/guide/gulluk-best-time-to-visit/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Essentials and arrival"/>
+    <summary>When to go to Güllük: May–October boat and beach season, winter rain, nearby Milas station temperatures, a year-round harbour and the Thursday market.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-practical-visitor-guide/</id>
+    <title>Güllük practical visitor guide</title>
+    <link href="https://gulluk.net/en/guide/gulluk-practical-visitor-guide/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="essentials" label="Essentials and arrival"/>
+    <summary>Essential practical facts for Güllük: Milas postal address (48670), 0252 code, 112 emergency, on-duty pharmacies, bus cards and fish pricing etiquette.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-beaches-swimming/</id>
+    <title>Swimming and beaches around Güllük</title>
+    <link href="https://gulluk.net/en/guide/gulluk-beaches-swimming/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Coast, villages and islands"/>
+    <summary>Where to swim near Güllük: Manastır public beach, Zeytinlikuyu near Iasos, the May–November season, sea temperatures, safety basics and a fish-farm caveat.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-gulf-mandalya/</id>
+    <title>The Gulf of Güllük (Mandalya): geography and places</title>
+    <link href="https://gulluk.net/en/guide/gulluk-gulf-mandalya/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Coast, villages and islands"/>
+    <summary>The Gulf of Güllük (Mandalya): geography, districts, Güllük, Torba, Güvercinlik, Türkbükü, Iasos, lagoon, fish farms and coastal survey.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/kiyikislacik-village-guide/</id>
+    <title>Kıyıkışlacık village and fishing harbour guide</title>
+    <link href="https://gulluk.net/en/guide/kiyikislacik-village-guide/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Coast, villages and islands"/>
+    <summary>Inside Kıyıkışlacık (pop. 2,021) across the gulf from Güllük: village life beside ancient Iasos, summer MUTTAŞ 0-4 ferry, Gökliman Cove and Zeytinlikuyu.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-vs-bogazici-guvercinlik-torba/</id>
+    <title>Güllük vs Boğaziçi, Güvercinlik and Torba</title>
+    <link href="https://gulluk.net/en/guide/gulluk-vs-bogazici-guvercinlik-torba/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Coast, villages and islands"/>
+    <summary>Compare Güllük, Boğaziçi, Güvercinlik and Torba along the Gulf of Güllük: Milas vs Bodrum administration, airport distance and coastal character.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-boat-trips-and-gulf-islands/</id>
+    <title>Güllük boat trips, gulf islands and sea distances</title>
+    <link href="https://gulluk.net/en/guide/gulluk-boat-trips-and-gulf-islands/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Coast, villages and islands"/>
+    <summary>Summer excursion boats from Güllük pier (May–October), Salih Island (ancient Caryanda) and nearby gulf islands plus Port Iasos sea distances.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/kazikli-bozbuk-and-northern-gulf-coves/</id>
+    <title>Kazıklı, Bozbük and northern Gulf of Güllük coves</title>
+    <link href="https://gulluk.net/en/guide/kazikli-bozbuk-and-northern-gulf-coves/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="coast" label="Coast, villages and islands"/>
+    <summary>Explore the quiet northern coves of the Gulf of Güllük — Kazıklı, Bozbük and Gürçamlar in Milas district: long beaches, coastal walks and road access.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/bargylia-and-tuzla-wetland/</id>
+    <title>Bargylia and Tuzla Wetland: Boğaziçi guide</title>
+    <link href="https://gulluk.net/en/guide/bargylia-and-tuzla-wetland/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Nature, lagoons and walks"/>
+    <summary>Visit ancient Carian Bargylia and Tuzla Wetland near Boğaziçi, about 18 km south of Güllük: winter flamingos, birdwatching calendar and scattered ruins.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-lagoon-dalyan-and-wetland-fishery/</id>
+    <title>Güllük Lagoon (Dalyan) and traditional weir fishery</title>
+    <link href="https://gulluk.net/en/guide/gulluk-lagoon-dalyan-and-wetland-fishery/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Nature, lagoons and walks"/>
+    <summary>Explore Güllük Lagoon (Güllük Dalyanı) at the Sarıçay mouth (~800 ha): cooperative fishing, mullet roe (bottarga) and wetland ecology.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gokceler-canyon-and-incirliin-cave/</id>
+    <title>Gökçeler Canyon and İncirliin Cave near Güllük</title>
+    <link href="https://gulluk.net/en/guide/gokceler-canyon-and-incirliin-cave/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Nature, lagoons and walks"/>
+    <summary>Visit Gökçeler Canyon, Uyku Vadisi and İncirliin Cave near Milas-Bodrum Airport: a 155 m protected cave walkway and 8,000-year archaeology.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/lake-bafa-herakleia-and-becin/</id>
+    <title>Lake Bafa, Herakleia and Milas UNESCO sites</title>
+    <link href="https://gulluk.net/en/guide/lake-bafa-herakleia-and-becin/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Nature, lagoons and walks"/>
+    <summary>Cultural route from Güllük: Lake Bafa Nature Park, ancient Herakleia at Kapıkırı, and Milas’s two UNESCO Tentative sites at Beçin and Hecatomnus.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/walking-around-gulluk-and-carian-trail/</id>
+    <title>Walking around Güllük and the Carian Trail</title>
+    <link href="https://gulluk.net/en/guide/walking-around-gulluk-and-carian-trail/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Nature, lagoons and walks"/>
+    <summary>Walks from Güllük: flat harbourfront, Gökçeler Canyon &amp; Uyku Vadisi, Kazıklı–Bozbük path and the ~820 km Carian Trail via Milas and Bafa.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-sunset-and-photography-spots/</id>
+    <title>Güllük sunsets and coastal photography spots</title>
+    <link href="https://gulluk.net/en/guide/gulluk-sunset-and-photography-spots/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="nature" label="Nature, lagoons and walks"/>
+    <summary>Best sunset viewpoints and photography spots around Güllük: west-facing harbour pier and stone warehouses, Iasos walls, Tuzla flamingos and Lake Bafa.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/iasos-ancient-city/</id>
+    <title>Visiting Iasos ancient city from Güllük</title>
+    <link href="https://gulluk.net/en/guide/iasos-ancient-city/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="History, legend and ancient sites"/>
+    <summary>How to reach Iasos (Kıyıkışlacık) from Güllük by boat or road, opening hours per the Ministry, ruins, Baldaken tomb and Zeytinlikuyu beach.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-history/</id>
+    <title>Güllük history: from Küllük to today</title>
+    <link href="https://gulluk.net/en/guide/gulluk-history/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="History, legend and ancient sites"/>
+    <summary>The history of Güllük: the Mandalya Gulf, Iasos, Byzantine sources, Ottoman Greek merchants, the 1923 exchange, the port and gulet building.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/hermias-dolphin-legend/</id>
+    <title>The legend of Hermias and the dolphin: Güllük or Iasos?</title>
+    <link href="https://gulluk.net/en/guide/hermias-dolphin-legend/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="History, legend and ancient sites"/>
+    <summary>The Hermias and dolphin legend as told by Halikarnas Balıkçısı in 1954: why Iasos and Güllük both claim it, the dolphin coins and the statue in Güllük.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/euromos-and-labraunda-from-gulluk/</id>
+    <title>Euromos and Labraunda: two Carian Zeus sites from Güllük</title>
+    <link href="https://gulluk.net/en/guide/euromos-and-labraunda-from-gulluk/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="History, legend and ancient sites"/>
+    <summary>Combine Euromos (16 standing Temple of Zeus columns, 2021 lion statues) and mountain Labraunda sanctuary from Güllük via Milas: history and distances.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/milas-old-town-and-museums-guide/</id>
+    <title>Milas old town and museums guide (ancient Mylasa)</title>
+    <link href="https://gulluk.net/en/guide/milas-old-town-and-museums-guide/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="History, legend and ancient sites"/>
+    <summary>Walking Milas old town ~24 km from Güllük: UNESCO Hecatomnus Mausoleum, Baltalıkapı, Gümüşkesen, 1394 Firuz Bey Mosque, Milas museums and Tuesday market.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/comakdag-kizilagac-and-milas-villages/</id>
+    <title>Çomakdağ Kızılağaç and Milas mountain villages</title>
+    <link href="https://gulluk.net/en/guide/comakdag-kizilagac-and-milas-villages/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="heritage" label="History, legend and ancient sites"/>
+    <summary>Visiting Çomakdağ Kızılağaç (14 km from Milas): 500-year Yörük heritage, carved chimneys, floral silk headscarves, 4-day weddings and practical tips.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-fish-and-seafood/</id>
+    <title>Fish and seafood in Güllük: what to order</title>
+    <link href="https://gulluk.net/en/guide/gulluk-fish-and-seafood/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Food, harbour and working life"/>
+    <summary>Which fish to eat in Güllük, how to tell wild from farmed, and how to order: bluefish, grey mullet, eel, sea bass, bream and lagoon roe.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/milas-cuisine-and-local-specialties/</id>
+    <title>Milas and Aegean cuisine: PDO olive oil, pastries and honey</title>
+    <link href="https://gulluk.net/en/guide/milas-cuisine-and-local-specialties/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Food, harbour and working life"/>
+    <summary>Milas and Güllük food culture: EU-PDO olive oil and table olives, Muğla pine honey, Milas Çaykama pastry, Tepsi Böreği and Ekşili Köfte.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-thursday-market-and-milas-olive-oil/</id>
+    <title>Güllük Thursday market and Milas olive oil</title>
+    <link href="https://gulluk.net/en/guide/gulluk-thursday-market-and-milas-olive-oil/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Food, harbour and working life"/>
+    <summary>Guide to Güllük’s weekly Thursday market on Gazhane Caddesi and the wider Milas region’s EU PDO Memecik olive oil, table olives and woven carpets.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-commercial-port-and-working-harbour/</id>
+    <title>Güllük commercial port, minerals and working harbour economy</title>
+    <link href="https://gulluk.net/en/guide/gulluk-commercial-port-and-working-harbour/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Food, harbour and working life"/>
+    <summary>Why Güllük stays active year-round: Port of Güllük (TRGUL) exporting regional feldspar &amp; bauxite, dalyan lagoon fishing, aquaculture and marinas.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-marinas-sailing-and-gulets/</id>
+    <title>Güllük marinas, sailing and gulet heritage</title>
+    <link href="https://gulluk.net/en/guide/gulluk-marinas-sailing-and-gulets/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Food, harbour and working life"/>
+    <summary>Guide to Egesu Güllük Marina (350 berths), Port Iasos Marina in Gökliman Cove, seasonal boat trips and Güllük’s wooden gulet-building roots.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-in-winter-and-year-round-life/</id>
+    <title>Güllük in winter and year-round practicals</title>
+    <link href="https://gulluk.net/en/guide/gulluk-in-winter-and-year-round-life/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="food-economy" label="Food, harbour and working life"/>
+    <summary>What Güllük is like outside summer: 7,036 permanent residents, winter weather, buses, Thursday market, pharmacies, Milas hospital and local essentials.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/one-day-in-gulluk-itinerary/</id>
+    <title>One day in Güllük: a relaxed harbour itinerary</title>
+    <link href="https://gulluk.net/en/guide/one-day-in-gulluk-itinerary/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Planning and stays"/>
+    <summary>A realistic one-day itinerary in Güllük: morning tea on the pier, Iasos by seasonal boat or road, a swim, marina sunset walk and harbour fish dinner.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/three-days-in-gulluk-itinerary/</id>
+    <title>Three days in Güllük: summer and off-season itinerary</title>
+    <link href="https://gulluk.net/en/guide/three-days-in-gulluk-itinerary/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Planning and stays"/>
+    <summary>A realistic 3-day or long-weekend itinerary based in Güllük: Day 1 harbour &amp; Iasos, Day 2 Milas–Beçin–Euromos, Day 3 Tuzla Wetland, Gökçeler or Lake Bafa.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/where-to-stay-in-gulluk/</id>
+    <title>Where to stay in Güllük: areas and options</title>
+    <link href="https://gulluk.net/en/guide/where-to-stay-in-gulluk/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Planning and stays"/>
+    <summary>Accommodation guide to Güllük: harbour centre, Manastır shore, the marina road and Kıyıkışlacık. Small hotels, airport proximity and direct booking.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-or-bodrum/</id>
+    <title>Güllük or Bodrum? Which one suits you</title>
+    <link href="https://gulluk.net/en/guide/gulluk-or-bodrum/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Planning and stays"/>
+    <summary>Güllük compared with Bodrum: quiet harbour neighbourhood versus busy resort town, airport proximity, services, and who each place suits best.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/milas-day-trips-from-gulluk/</id>
+    <title>Day trips from Güllük around Milas</title>
+    <link href="https://gulluk.net/en/guide/milas-day-trips-from-gulluk/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Planning and stays"/>
+    <summary>Day trips from Güllük into Milas district: Milas town, Beçin, Euromos, Labraunda, Gökçeler Canyon, Lake Bafa and Iasos, with distances.</summary>
+  </entry>
+  <entry>
+    <id>https://gulluk.net/en/guide/gulluk-for-families-and-relaxed-travel/</id>
+    <title>Güllük for families and relaxed, slow-paced travel</title>
+    <link href="https://gulluk.net/en/guide/gulluk-for-families-and-relaxed-travel/" rel="alternate" type="text/html"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="planning" label="Planning and stays"/>
+    <summary>Is Güllük good for families and older travellers? ~15-min BJV airport link, level waterfront promenade, sheltered beaches, pharmacies and terrain caveats.</summary>
+  </entry>
+</feed>

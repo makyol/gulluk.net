@@ -1,13 +1,13 @@
 {
   "id": "mandalya-gulf",
-  "category": "places",
+  "category": "coast",
   "published": "2026-12-13",
   "modified": "2026-12-13",
   "related": [
-    "marina-sailing-gulets",
-    "bargylia-tuzla-wetland",
-    "iasos",
-    "seafood"
+    "gulluk-boat-trips-islands",
+    "gulluk-vs-nearby-bays",
+    "kazikli-bozbuk-northern-shore",
+    "marina-sailing-gulets"
   ],
   "places": [
     "iasos",

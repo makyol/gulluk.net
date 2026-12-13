@@ -1,0 +1,246 @@
+{
+  "id": "milas-old-town",
+  "category": "heritage",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "milas-day-trips",
+    "euromos-and-labraunda",
+    "lake-bafa-herakleia-becin",
+    "comakdag-milas-villages"
+  ],
+  "places": [
+    "milas-muzesi",
+    "becin-kalesi",
+    "euromos-antik-kenti",
+    "persembe-pazari"
+  ],
+  "sources": [
+    [
+      "Milas (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Milas"
+    ],
+    [
+      "Mausoleum and Sacred Area of Hecatomnus (UNESCO Tentative List)",
+      "https://whc.unesco.org/en/tentativelists/5729/"
+    ],
+    [
+      "Firuz Bey Camii (Archnet / Vikipedi)",
+      "https://tr.wikipedia.org/wiki/Firuzbey_Camii"
+    ],
+    [
+      "Milas Taş Eserler Müzesi (T.C. Kültür ve Turizm Bakanlığı)",
+      "https://muze.gov.tr/muze-detay?SectionId=MTE01&DistId=MRK"
+    ]
+  ],
+  "tr": {
+    "slug": "milas-merkez-gezi-rehberi",
+    "title": "Milas merkez gezi rehberi: Mylasa, camiler ve müzeler",
+    "description": "Güllük’ten ~24 km uzaktaki Milas merkez rehberi: Hekatomnos UNESCO alanı, Baltalıkapı, Gümüşkesen, 1394 Firuz Bey Camii, müzeler ve Salı Pazarı.",
+    "answer": "Güllük’ün bağlı olduğu Milas ilçe merkezi yaklaşık 24 km içeridedir ve MUTTAŞ 4-19 otobüsüyle doğrudan ulaşılır. Eski adı Mylasa olan kentte Roma dönemi Baltalıkapı ve Gümüşkesen Anıtı, UNESCO Geçici Listesi’ndeki Hekatomnos Anıt Mezarı, 14. yüzyıl camileri, Milas ve Halı müzeleri ile Salı Pazarı yürüyerek gezilir.",
+    "facts": [
+      ["Uzaklık ve ulaşım", "Güllük’ten ~24 km · MUTTAŞ 4-19 ve dolmuşlar"],
+      ["Tarihî kimlik", "Karya’nın ve Menteşe Beyliği’nin ilk başkenti (Mylasa)"],
+      ["UNESCO Geçici Listesi", "Hekatomnos Anıt Mezarı (Hisarbaşı, 2012) & Beçin (~5 km)"],
+      ["Başlıca camiler", "Orhan Bey (1330), Ulu Cami (1378), Firuz Bey (21 Aralık 1394)"],
+      ["Müzeler", "Milas Müzesi, Halı Müzesi & Beçin’deki Taş Eserler Müzesi"]
+    ],
+    "sections": [
+      {
+        "h": "Antik Mylasa: Baltalıkapı, Gümüşkesen ve Hekatomnos",
+        "p": [
+          "Karya’nın ilk başkenti Mylasa’dan bugüne ulaşan en bilinen Roma yapısı, kilit taşında çift başlı Karya baltası (labrys) kabartması taşıyan tek kemerli Baltalıkapı’dır. MS 2. yüzyıla tarihlenen iki katlı Gümüşkesen Anıt Mezarı ise Halikarnas Mozolesi’nin küçültülmüş bir benzeri sayılır.",
+          "Hisarbaşı Tepesi’ndeki Hekatomnos Anıt Mezarı ve Kutsal Alanı (Uzunyuva), 2012’den beri UNESCO Dünya Mirası Geçici Listesi’ndedir; Halikarnas Mozolesi’nin mimari öncülü olarak değerlendirilen alanda mermer lahit frizi, duvar resimleri ve Menandros Sütunu yer alır."
+        ]
+      },
+      {
+        "h": "Menteşe ve erken Osmanlı camileri",
+        "p": [
+          "Milas daha sonra Menteşe Beyliği’nin de ilk başkenti oldu. 1330 tarihli Orhan Bey Camii ve 1378 tarihli Ulu Cami beylik döneminden kalan yapılardır.",
+          "Burgaz Mahallesi’ndeki mermer işçilikli Firuz Bey Camii (Kurşunlu Cami) ise kaynaklara göre 21 Aralık 1394’te Osmanlı’nın Menteşe sancak beyi Firuz Bey tarafından mimar Hasan bin Abdullah’a yaptırılmıştır."
+        ]
+      },
+      {
+        "h": "Müzeler, Beçin bağlantısı ve Salı Pazarı",
+        "p": [
+          "Hisarbaşı Tabakhane Caddesi No:30’daki Milas Müzesi ilçedeki 27 antik kentten derlenen eserleri sergiler; Arkeopark alanı içindeki Halı Müzesi’nde ise yörenin özgün Milas dokumaları tanıtılır. 5 km güneydeki Beçin Kalesi içinde bulunan 1375 tarihli Ahmet Gazi Medresesi de Milas Taş Eserler Müzesi olarak Beylikler ve Osmanlı taş eserlerini sunar.",
+          "Kent merkezinde kurulan haftalık Salı Pazarı Güllük’ün Perşembe pazarını tamamlayan yerel bir alışveriş günüdür. Tüm müze ve örenyerlerinin güncel saatlerini gitmeden muze.gov.tr üzerinden teyit edin."
+        ]
+      }
+    ],
+    "faq": [
+      ["Güllük’ten Milas merkeze otobüsle gidilir mi?", "Evet, MUTTAŞ 4-19 hattı Güllük ile Milas Semt Garajı arasında yıl boyu günlük sefer yapar."],
+      ["Milas’ta görülmesi gereken başlıca tarihi yapılar neler?", "Baltalıkapı, Gümüşkesen, UNESCO Geçici Listesi’ndeki Hekatomnos alanı, Orhan Bey, Ulu Cami, 1394 Firuz Bey Camii ve Milas Müzesi öne çıkar."],
+      ["Milas’ta haftalık büyük pazar hangi gün kurulur?", "Milas’ta haftalık pazar salı günleri (Salı Pazarı) kurulur; Güllük’ün pazarı ise perşembe günleridir."],
+      ["Milas Taş Eserler Müzesi nerededir?", "Milas’ın yaklaşık 5 km güneyindeki Beçin Kalesi örenyerinin içindeki 1375 tarihli Ahmet Gazi Medresesi’nde yer alır."]
+    ]
+  },
+  "en": {
+    "slug": "milas-old-town-and-museums-guide",
+    "title": "Milas old town and museums guide (ancient Mylasa)",
+    "description": "Walking Milas old town ~24 km from Güllük: UNESCO Hecatomnus Mausoleum, Baltalıkapı, Gümüşkesen, 1394 Firuz Bey Mosque, Milas museums and Tuesday market.",
+    "answer": "Around 24 km inland by road or daily MUTTAŞ Line 4-19 bus, Milas — ancient Mylasa, capital of Caria and later the Menteşe principality — packs walkable monuments into a compact centre: Roman Baltalıkapı, Gümüşkesen, the UNESCO Tentative Hecatomnus Mausoleum, 14th-century mosques, Milas museums and the Tuesday market.",
+    "facts": [
+      ["Distance & transit", "~24 km from Güllük · daily MUTTAŞ Line 4-19 & dolmuş"],
+      ["Ancient & Beylik capital", "Ancient Mylasa; first capital of Caria & Menteşe beylik"],
+      ["UNESCO Tentative sites", "Hecatomnus Mausoleum (2012) & Beçin (~5 km south)"],
+      ["Historic mosques", "Orhan Bey (1330), Ulu Cami (1378), Firuz Bey (1394)"],
+      ["Museums & market", "Milas Museum, Carpet Museum, Beçin Stone Museum · Tuesday market"]
+    ],
+    "sections": [
+      {
+        "h": "Mylasa’s ancient gates and tombs",
+        "p": [
+          "Mylasa's most recognizable Roman survivor is Baltalıkapı (Axe Gate), whose keystone bears a carved double-headed axe (labrys), while the two-storey 2nd-century AD Gümüşkesen monumental tomb was built on proportions echoing the Mausoleum at Halicarnassus.",
+          "Up on Hisarbaşı Hill, the Mausoleum and Sacred Area of Hecatomnus (on UNESCO's Tentative List since 2012) marks the early 4th-century BC tomb of Mausolus's father, complete with marble frieze sarcophagus, wall paintings and the Menandros Column."
+        ]
+      },
+      {
+        "h": "Menteşe and early Ottoman mosques",
+        "p": [
+          "As first capital of the Menteşe beylik, Milas retains the 1330 Orhan Bey Mosque and 1378 Great Mosque (Ulu Cami) among older quarters.",
+          "Nearby in Burgaz neighbourhood stands the marble-faced Firuz Bey Mosque (Kurşunlu Cami), dated to 21 December 1394 by Ottoman governor Firuz Bey and architect Hasan bin Abdullah — just years after Ottoman rule arrived in the region."
+        ]
+      },
+      {
+        "h": "Museums, nearby Beçin and Tuesday market",
+        "p": [
+          "Milas Museum (Tabakhane Caddesi No:30, Hisarbaşı) gathers finds from Milas district's 27 ancient sites, complemented by the Milas Carpet Museum displaying regional wool weaving and the Milas Stone Works Museum inside Beçin Castle's 1375 Ahmet Gazi Madrasa (~5 km south).",
+          "On Tuesdays, Milas hosts its busy traditional Salı Pazarı market — a larger inland counterpart to Güllük's Thursday market. Verify museum opening hours on muze.gov.tr beforehand."
+        ]
+      }
+    ],
+    "faq": [
+      ["Can I get to Milas old town from Güllük by public bus?", "Yes. MUTTAŞ Line 4-19 runs daily year-round between Güllük and Milas (~24–28 km route); contactless cards are accepted."],
+      ["What are the main sights in central Milas?", "Baltalıkapı Gate, Gümüşkesen Tomb, the UNESCO Tentative Hecatomnus complex, 14th-century mosques (Orhan Bey, Ulu Cami, Firuz Bey) and Milas Museum."],
+      ["What day is the market in Milas town?", "Tuesday (Salı Pazarı), complementing Güllük's weekly market held on Thursdays."],
+      ["Where is the Milas Stone Works Museum located?", "Inside the 1375 Ahmet Gazi Madrasa at medieval Beçin Castle, roughly 5 km south of Milas town."]
+    ]
+  },
+  "de": {
+    "slug": "milas-altstadt-und-museen-reisefuehrer",
+    "title": "Altstadt von Milas (Mylasa), Moscheen und Museen",
+    "description": "Stadtrundgang in Milas (~24 km ab Güllük): UNESCO-Stätte Hekatomnos, Baltalıkapı, Gümüşkesen, Firuz-Bey-Moschee (1394), Museen und Dienstagsmarkt.",
+    "answer": "Rund 24 km landeinwärts von Güllük und direkt mit der MUTTAŞ-Linie 4-19 erreichbar liegt die Kreisstadt Milas – das antike Mylasa und erste Hauptstadt der Menteşe. Auf kleinem Raum versammelt sie Baltalıkapı, Gümüşkesen, das UNESCO-Tentativmausoleum des Hekatomnos, Moscheen des 14. Jahrhunderts, Museen und den Dienstagsmarkt.",
+    "facts": [
+      ["Entfernung & Bus", "~24 km ab Güllük · MUTTAŞ-Linie 4-19 & Dolmuş"],
+      ["Historische Rolle", "Antikes Mylasa · erste Hauptstadt Kariens & der Menteşe"],
+      ["UNESCO-Tentativliste", "Hekatomnos-Mausoleum (2012) & Beçin (~5 km südlich)"],
+      ["Moscheen", "Orhan Bey (1330), Ulu Cami (1378), Firuz Bey (21. Dez. 1394)"],
+      ["Museen & Markt", "Milas-Museum, Teppichmuseum, Steinmuseum Beçin · Dienstagsmarkt"]
+    ],
+    "sections": [
+      {
+        "h": "Antikes Mylasa: Baltalıkapı, Gümüşkesen und Hekatomnos",
+        "p": [
+          "Wahrzeichen aus römischer Zeit sind das Stadttor Baltalıkapı mit eingemeißelter Doppelaxt (Labrys) am Schlussstein sowie das zweigeschossige Grabmal Gümüşkesen aus dem 2. Jh. n. Chr., das stilistisch an das Mausoleum von Halikarnassos erinnert.",
+          "Auf dem Hügel Hisarbaşı steht seit 2012 das Grabmal des Hekatomnos samt heiligem Bezirk auf der UNESCO-Tentativliste – Vorläuferbau des Mausoleums von Halikarnassos mit Marmor-Sarkophagrelief, Wandmalereien und Menandros-Säule."
+        ]
+      },
+      {
+        "h": "Moscheen der Menteşe- und frühen Osmanenzeit",
+        "p": [
+          "Aus der Rolle von Milas als frühe Hauptstadt des Fürstentums Menteşe stammen die Orhan-Bey-Moschee (1330) und die Große Moschee Ulu Cami (1378).",
+          "Im Viertel Burgaz entstand zudem am 21. Dezember 1394 die mit Marmor geschmückte Firuz-Bey-Moschee (Kurşunlu Cami) durch den osmanischen Statthalter Firuz Bey und Baumeister Hasan bin Abdullah."
+        ]
+      },
+      {
+        "h": "Museen, Burg Beçin und der Dienstagsmarkt",
+        "p": [
+          "Das Museum von Milas (Tabakhane Caddesi Nr. 30, Hisarbaşı) präsentiert Funde aus den 27 antiken Stätten des Landkreises, ergänzt durch das Teppichmuseum mit regionalen Milas-Knüpfarbeiten sowie das Steinwerk-Museum in der 1375 errichteten Ahmet-Gazi-Medrese auf Burg Beçin (~5 km südlich).",
+          "Jeden Dienstag findet in Milas der große Wochenmarkt (Salı Pazarı) statt – als Ergänzung zum Donnerstagsmarkt in Güllük. Öffnungszeiten stets vorab über muze.gov.tr prüfen."
+        ]
+      }
+    ],
+    "faq": [
+      ["Fährt ein Linienbus von Güllük nach Milas?", "Ja, die Linie MUTTAŞ 4-19 verbindet Güllük ganzjährig täglich mit dem Busbahnhof in Milas."],
+      ["Welche Sehenswürdigkeiten lohnen im Zentrum von Milas?", "Baltalıkapı, Gümüşkesen, der Hekatomnos-Komplex, die Moscheen des 14. Jahrhunderts sowie die Museen von Milas."],
+      ["Wann ist Wochenmarkt in Milas?", "Immer dienstags (Salı Pazarı) – zwei Tage vor dem Donnerstagsmarkt in Güllük."],
+      ["Wo befindet sich das Steinwerk-Museum von Milas?", "Etwa 5 km südlich der Stadt innerhalb der mittelalterlichen Zitadelle Beçin in der Ahmet-Gazi-Medrese von 1375."]
+    ]
+  },
+  "fr": {
+    "slug": "milas-vieille-ville-et-musees",
+    "title": "Vieille ville de Milas (Mylasa), mosquées et musées",
+    "description": "Visiter le centre de Milas (~24 km de Güllük) : mausolée UNESCO d’Hécatomnos, Baltalıkapı, Gümüşkesen, mosquée Firuz Bey (1394), musées et marché.",
+    "answer": "À environ 24 km dans les terres en bus MUTTAŞ 4-19 ou en voiture, le chef-lieu de Milas — antique Mylasa puis capitale des Menteşe — rassemble à pied porte romaine de Baltalıkapı, monument de Gümüşkesen, mausolée d’Hécatomnos (liste indicative UNESCO), mosquées du XIVe siècle, musées et marché du mardi.",
+    "facts": [
+      ["Distance et bus", "~24 km de Güllük · ligne MUTTAŞ 4-19 et dolmuş"],
+      ["Capitale historique", "Antique Mylasa · première capitale de Carie et des Menteşe"],
+      ["Liste indicative UNESCO", "Mausolée d’Hécatomnos (2012) et Beçin (~5 km au sud)"],
+      ["Mosquées anciennes", "Orhan Bey (1330), Ulu Cami (1378), Firuz Bey (21 déc. 1394)"],
+      ["Musées et marché", "Musée de Milas, musée du Tapis, musée de Beçin · mardi"]
+    ],
+    "sections": [
+      {
+        "h": "Mylasa antique : Baltalıkapı, Gümüşkesen et Hécatomnos",
+        "p": [
+          "L’arc romain de Baltalıkapı conserve sur sa clef de voûte la double hache carienne (labrys), tandis que le tombeau de Gümüşkesen à deux niveaux (IIe siècle) reprend les proportions réduites du mausolée d’Halicarnasse.",
+          "Sur la colline d’Hisarbaşı, le mausolée et sanctuaire d’Hécatomnos — sur la liste indicative de l’UNESCO depuis 2012 — témoigne de la tombe monumentale du père de Mausole, avec sarcophage sculpté, peintures murales et colonne de Ménandre."
+        ]
+      },
+      {
+        "h": "Mosquées des émirs de Menteşe et début ottomans",
+        "p": [
+          "Capitale initiale du beylik de Menteşe, Milas préserve la mosquée d’Orhan Bey (1330) et la Grande Mosquée Ulu Cami (1378).",
+          "Dans le quartier de Burgaz, la mosquée de marbre de Firuz Bey (Kurşunlu Cami) fut achevée le 21 décembre 1394 par le gouverneur Firuz Bey et l’architecte Hasan bin Abdullah."
+        ]
+      },
+      {
+        "h": "Musées, château de Beçin et marché du mardi",
+        "p": [
+          "Le musée de Milas (Tabakhane Caddesi n° 30, Hisarbaşı) rassemble des pièces des 27 sites antiques du district, complété par le musée du Tapis à Arkeopark et le musée des Œuvres lapidaires aménagé dans la médersa Ahmet Gazi (1375) au château de Beçin (~5 km au sud).",
+          "Chaque mardi se tient en ville le grand marché hebdomadaire (Salı Pazarı), pendant du marché du jeudi à Güllük. Consultez muze.gov.tr pour les horaires des musées."
+        ]
+      }
+    ],
+    "faq": [
+      ["Existe-t-il un bus entre Güllük et le centre de Milas ?", "Oui, la ligne MUTTAŞ 4-19 circule toute l’année entre Güllük et Milas (~24–28 km), avec paiement sans contact accepté."],
+      ["Quels monuments voir au cœur de Milas ?", "Baltalıkapı, Gümüşkesen, le complexe d’Hécatomnos, les mosquées du XIVe siècle (Orhan Bey, Ulu Cami, Firuz Bey) et le musée de Milas."],
+      ["Quel jour a lieu le marché de Milas ?", "Le mardi (Salı Pazarı), deux jours avant le marché du jeudi à Güllük."],
+      ["Où se trouve le musée des œuvres lapidaires ?", "Dans la médersa Ahmet Gazi de 1375 au sein de la cité médiévale de Beçin, à ~5 km au sud de Milas."]
+    ]
+  },
+  "es": {
+    "slug": "milas-casco-antiguo-y-museos",
+    "title": "Casco antiguo de Milas (Mylasa), mezquitas y museos",
+    "description": "Guía del centro de Milas (~24 km desde Güllük): Mausoleo UNESCO de Hecatomno, Baltalıkapı, Gümüşkesen, mezquita Firuz Bey (1394), museos y mercado.",
+    "answer": "A unos 24 km hacia el interior en autobús MUTTAŞ 4-19 o coche, Milas — la antigua Mylasa, primera capital de Caria y de los beyes de Menteşe — reúne a poca distancia la puerta romana Baltalıkapı, Gümüşkesen, el Mausoleo de Hecatomno (Lista Indicativa UNESCO), mezquitas del siglo XIV, museos y el mercado del martes.",
+    "facts": [
+      ["Distancia y bus", "~24 km desde Güllük · línea MUTTAŞ 4-19 y dolmuş"],
+      ["Capital histórica", "Antigua Mylasa · primera capital de Caria y Menteşe"],
+      ["Lista Indicativa UNESCO", "Mausoleo de Hecatomno (2012) y Beçin (~5 km al sur)"],
+      ["Mezquitas históricas", "Orhan Bey (1330), Ulu Cami (1378), Firuz Bey (1394)"],
+      ["Museos y mercado", "Museo de Milas, Museo de Alfombras, Beçin · martes"]
+    ],
+    "sections": [
+      {
+        "h": "Mylasa antigua: Baltalıkapı, Gümüşkesen y Hecatomno",
+        "p": [
+          "La puerta romana de Baltalıkapı exhibe en su clave la doble hacha caria (labrys), mientras la tumba monumental de Gümüşkesen (siglo II d. C.) reproduce en escala menor el diseño del Mausoleo de Halicarnaso.",
+          "En la colina de Hisarbaşı, el Mausoleo y Área Sagrada de Hecatomno — en la Lista Indicativa UNESCO desde 2012 — conserva la cámara funeraria del padre de Mausolo con sarcófago esculpido, pinturas murales y la Columna de Menandro."
+        ]
+      },
+      {
+        "h": "Mezquitas de Menteşe y primeros otomanos",
+        "p": [
+          "De su etapa como primera capital del emirato de Menteşe permanecen la mezquita Orhan Bey (1330) y la Gran Mezquita Ulu Cami (1378).",
+          "En el barrio de Burgaz destaca la mezquita marmórea de Firuz Bey (Kurşunlu Cami), levantada el 21 de diciembre de 1394 por el gobernador Firuz Bey y el arquitecto Hasan bin Abdullah."
+        ]
+      },
+      {
+        "h": "Museos, castillo de Beçin y mercado del martes",
+        "p": [
+          "El Museo de Milas (Tabakhane Caddesi n.º 30, Hisarbaşı) reúne piezas de los 27 enclaves antiguos del distrito, junto al Museo de Alfombras de Milas en Arkeopark y el Museo de Obras en Piedra dentro de la madrasa Ahmet Gazi (1375) en el castillo de Beçin (~5 km al sur).",
+          "Los martes se celebra en la ciudad el concurrido mercado semanal (Salı Pazarı), complemento del mercado de los jueves en Güllük. Consulte los horarios vigentes en muze.gov.tr."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿Se puede ir en autobús desde Güllük al centro de Milas?", "Sí, la línea MUTTAŞ 4-19 opera a diario todo el año entre Güllük y Milas y admite tarjeta bancaria."],
+      ["¿Qué monumentos destacan en el casco antiguo de Milas?", "Baltalıkapı, Gümüşkesen, el recinto de Hecatomno, las mezquitas del siglo XIV (Orhan Bey, Ulu Cami, Firuz Bey) y el Museo de Milas."],
+      ["¿Qué día es el mercado semanal de Milas?", "Los martes (Salı Pazarı), mientras que el mercado de Güllük tiene lugar los jueves."],
+      ["¿Dónde queda el Museo de Obras en Piedra?", "Dentro de la madrasa Ahmet Gazi de 1375 en el castillo medieval de Beçin, unos 5 km al sur de Milas."]
+    ]
+  }
+}

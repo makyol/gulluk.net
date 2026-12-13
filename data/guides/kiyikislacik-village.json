@@ -1,0 +1,251 @@
+{
+  "id": "kiyikislacik-village",
+  "category": "coast",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "iasos",
+    "public-transport-ferry",
+    "marina-sailing-gulets",
+    "beaches-swimming"
+  ],
+  "places": [
+    "kiyikislacik",
+    "iasos",
+    "zeytinlikuyu-plaji",
+    "port-iasos-marina",
+    "kumkat-hotel-kiyikislacik"
+  ],
+  "sources": [
+    [
+      "Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)",
+      "https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK"
+    ],
+    [
+      "Iasos Balık Pazarı Açık Hava Müzesi (T.C. Kültür ve Turizm Bakanlığı)",
+      "https://muze.gov.tr/muze-detay?SectionId=MMI01&DistId=MRK"
+    ],
+    [
+      "MUTTAŞ 0-4 Güllük–Kıyıkışlacık",
+      "https://ulasim.muttas.com.tr/hat/0-4-gulluk-kiyikislacik-434"
+    ],
+    [
+      "Port Iasos Marina Location",
+      "https://www.portiasos.com/location.php"
+    ],
+    [
+      "Kıyıkışlacık Nüfus (TÜİK / Nüfusune)",
+      "https://www.nufusune.com/164207-mugla-milas-kiyikislacik-mahallesi-nufusu"
+    ]
+  ],
+  "tr": {
+    "slug": "kiyikislacik-koyu-ve-limani",
+    "title": "Kıyıkışlacık köyü, balıkçı limanı ve Gökliman rehberi",
+    "description": "Güllük’ün karşı kıyısındaki Kıyıkışlacık köyü (2.021 nüfus): Iasos çevresinde köy yaşamı, yazlık MUTTAŞ 0-4 teknesi, Gökliman ve Zeytinlikuyu.",
+    "answer": "Kıyıkışlacık, Güllük Körfezi’nin kuzeydoğu kıyısında antik Iasos yarımadasıyla iç içe kurulmuş sakin bir Milas balıkçı köyüdür (TÜİK 2025 nüfusu 2.021). Yaz sezonunda Güllük’ten MUTTAŞ 0-4 deniz otobüsüyle yaklaşık 30 dakikada doğrudan köy iskelesine geçilir; karayoluyla ise körfezin etrafından yaklaşık 35 km tutar.",
+    "facts": [
+      ["Nüfus", "2.021 (TÜİK 2025; 2013’te 1.492 idi)"],
+      ["Bağlı olduğu ilçe", "Milas, Muğla · Posta kodu 48200"],
+      ["Güllük’ten ulaşım", "Yazın MUTTAŞ 0-4 teknesi (~30 dk) · Kara ~35 km"],
+      ["Yat limanı", "Port Iasos Marina, Gökliman Koyu (150 bağlama)"],
+      ["BJV Havalimanı", "Karayoluyla 32 km (Port Iasos verisi)"]
+    ],
+    "sections": [
+      {
+        "h": "Antik surlarla iç içe bir balıkçı köyü",
+        "p": [
+          "Birçok antik kentin aksine Iasos yerleşimden ayrı bir örenyeri değildir: Kıyıkışlacık evleri, küçük balıkçı barınağı ve köy yolu yarımadadaki sur duvarlarının, mezarların ve zeytinliklerin hemen yanından geçer. 2013’te 1.492 olan mahalle nüfusu 2025 TÜİK kayıtlarına göre 2.021’e ulaşmıştır.",
+          "Yarımadanın hemen dışında kalan Roma dönemine ait Balık Pazarı anıt mezarı ve iki katlı Baldaken Anıt Mezar köy çevresindeki kısa yürüyüşlerde görülür. Ancak Balık Pazarı Açık Hava Müzesi dönemsel olarak ziyarete kapalı görünebildiğinden gitmeden önce muze.gov.tr kontrolü şarttır."
+        ]
+      },
+      {
+        "h": "Tekneyle geçiş mi, karayolu mu?",
+        "p": [
+          "Yaz aylarında Güllük belediye çay bahçesi yanındaki iskeleden kalkan MUTTAŞ 0-4 deniz otobüsü, arabayla yaklaşık 35 km süren kuzey koyları çevresini yarım saatlik sakin bir körfez geçişine indirir.",
+          "Kışın ve ara sezonda deniz otobüsü sefere ara verdiği için karayolu veya aktarmalı kara ulaşımı gerekir. Milas merkezden Iasos’a olan karayolu uzaklığı kaynaklara göre yaklaşık 28–31 km, Milas–Bodrum Havalimanı’na ise yaklaşık 32 km’dir."
+        ]
+      },
+      {
+        "h": "Zeytinlikuyu, Gökliman Koyu ve köyde konaklama",
+        "p": [
+          "Iasos örenyerinin komşusundaki Zeytinlikuyu plajı köyün yazlık deniz noktasıdır; mevsim dışında oldukça tenhadır. Yakındaki Gökliman Koyu’nda ise 2013’te açılan 150 yat kapasiteli Port Iasos Marina yer alır.",
+          "Güllük yerine geceyi karşı kıyıda geçirmek isteyenler için Kumkat Hotel gibi köy içi küçük işletmeler bulunur; mevsimlik açıklık durumunu doğrudan teyit etmek gerekir."
+        ]
+      }
+    ],
+    "faq": [
+      ["Kıyıkışlacık ve Iasos aynı yer mi?", "Iasos, Kıyıkışlacık köyünün hemen ucundaki yarımadada bulunan antik kenttir; köy günlük yaşamıyla örenyerini çevreler."],
+      ["Güllük’ten Kıyıkışlacık’a vapur kışın çalışır mı?", "Hayır, MUTTAŞ 0-4 deniz otobüsü mevsimlik çalışır ve kış aylarında ara verir; güncel durumu muttas.com.tr üzerinden kontrol edin."],
+      ["Iasos Balık Pazarı açık hava müzesi her zaman açık mı?", "Zaman zaman geçici kapalı duyuruları yer alabildiği için gitmeden önce mutlaka muze.gov.tr üzerinden teyit edin."],
+      ["Köyde nerede denize girilir?", "Yaz sezonunda Kıyıkışlacık yanındaki Zeytinlikuyu plajı yüzme için öne çıkar; olanaklar sezona göre değişir."]
+    ]
+  },
+  "en": {
+    "slug": "kiyikislacik-village-guide",
+    "title": "Kıyıkışlacık village and fishing harbour guide",
+    "description": "Inside Kıyıkışlacık (pop. 2,021) across the gulf from Güllük: village life beside ancient Iasos, summer MUTTAŞ 0-4 ferry, Gökliman Cove and Zeytinlikuyu.",
+    "answer": "Directly opposite Güllük on the northeast shore of the gulf, Kıyıkışlacık is a quiet Milas fishing village of 2,021 permanent residents (TÜİK 2025) wrapped around the peninsula ruins of ancient Iasos. In summer, the MUTTAŞ 0-4 sea bus crosses from Güllük in about 30 minutes, saving a ~35 km road detour.",
+    "facts": [
+      ["Population", "2,021 (TÜİK 2025; up from 1,492 in 2013)"],
+      ["District", "Milas district, Muğla · Postcode 48200"],
+      ["From Güllük", "~30 min seasonal MUTTAŞ 0-4 boat · ~35 km by road"],
+      ["Marina", "Port Iasos Marina in Gökliman Cove (150 berths)"],
+      ["Distance to BJV", "32 km by road (Port Iasos figure)"]
+    ],
+    "sections": [
+      {
+        "h": "A fishing village woven into ancient Iasos",
+        "p": [
+          "Unlike enclosed archaeological parks set far from settlements, Kıyıkışlacık lives shoulder to shoulder with ancient Iasos. Village houses, olive groves and the small fishing harbour border the peninsula where Bronze Age, Carian, Greek and Roman remains stand. Registered population rose from 1,492 in 2013 to 2,021 in 2025.",
+          "Outside the peninsula walls along the village approach lie the 2nd-century AD Roman Fish Market mausoleum — historically holding the 196/195 BC wheat-aid stele of Queen Laodice — and the two-storey Baldaken tomb. Check muze.gov.tr before going, as the Fish Market building has periodically been marked temporarily closed."
+        ]
+      },
+      {
+        "h": "Crossing by seasonal ferry versus driving around",
+        "p": [
+          "From late spring through early autumn, the MUTTAŞ 0-4 sea bus departs Güllük pier beside the municipal tea garden and lands directly at Kıyıkışlacık's fishing shelter, turning a ~35 km drive around shallow bays into a ~30-minute crossing.",
+          "Outside the summer schedule the ferry pauses, leaving the ~35 km road from Güllük (or ~28–31 km from Milas town, 32 km from Milas–Bodrum Airport) as the route in."
+        ]
+      },
+      {
+        "h": "Zeytinlikuyu beach, Gökliman Cove and staying overnight",
+        "p": [
+          "Just beside Kıyıkışlacık lies Zeytinlikuyu beach, used for summer swimming once visitors finish walking the peninsula ruins. Nearby Gökliman Cove shelters 150-berth Port Iasos Marina, opened in 2013.",
+          "Although most day-trippers return to Güllük by afternoon boat, small local stays in Kıyıkışlacık such as Kumkat Hotel allow visitors to stay in the village itself; check seasonal opening directly."
+        ]
+      }
+    ],
+    "faq": [
+      ["What is the difference between Kıyıkışlacık and Iasos?", "Kıyıkışlacık is the living Milas fishing village; ancient Iasos occupies the rocky peninsula and surrounds at its waterfront edge."],
+      ["Does the Güllük boat run to Kıyıkışlacık in winter?", "No, MUTTAŞ 0-4 is seasonal and suspends in winter; always confirm live dates on muttas.com.tr."],
+      ["Can you enter the Fish Market Open Air Museum?", "It has periodically been listed as closed to visitors, so verify current status on muze.gov.tr before travelling."],
+      ["Where can you swim in Kıyıkışlacık?", "Zeytinlikuyu beach near the village is the main swimming spot during the May–October season."]
+    ]
+  },
+  "de": {
+    "slug": "kiyikislacik-fischerdorf-reisefuehrer",
+    "title": "Kıyıkışlacık: Fischerdorf, Hafen und Bucht von Gökliman",
+    "description": "Das Fischerdorf Kıyıkışlacık gegenüber von Güllük (2.021 Einw.): Dorfleben bei Iasos, Sommerfähre MUTTAŞ 0-4, Marina Gökliman und Strand Zeytinlikuyu.",
+    "answer": "Gegenüber von Güllük am Nordostufer des Golfs liegt das Fischerdorf Kıyıkışlacık im Kreis Milas (2.021 Einwohner laut TÜİK 2025), unmittelbar verflochten mit den Ruinen von Iasos. Im Sommer verbindet das MUTTAŞ-Boot 0-4 beide Ufer in rund 30 Minuten statt etwa 35 km Straßenfahrt.",
+    "facts": [
+      ["Einwohnerzahl", "2.021 (TÜİK 2025; 2013 noch 1.492)"],
+      ["Landkreis", "Milas, Provinz Muğla · PLZ 48200"],
+      ["Ab Güllük", "Saisonboot MUTTAŞ 0-4 (~30 Min.) · Straße ~35 km"],
+      ["Yachthafen", "Port Iasos Marina in Gökliman (150 Liegeplätze)"],
+      ["Flughafen BJV", "32 km Straßenstrecke (Angabe Port Iasos)"]
+    ],
+    "sections": [
+      {
+        "h": "Alltagsdorf inmitten antiker Mauern",
+        "p": [
+          "Anders als abgelegene Ruinenfelder gehen im Dorf Kıyıkışlacık Wohnhäuser, Olivenhaine und Fischerhafen direkt in die Halbinsel des antiken Iasos über. Die registrierte Einwohnerzahl stieg zwischen 2013 und 2025 von 1.492 auf 2.021.",
+          "Außerhalb der Stadtmauer stehen entlang der Zufahrt das römische Grabbau-Ensemble „Fischmarkt“ aus dem 2. Jh. n. Chr. sowie das zweigeschossige Baldachin-Grab. Da der Fischmarkt teils zeitweise geschlossen gemeldet ist, vorab auf muze.gov.tr prüfen."
+        ]
+      },
+      {
+        "h": "Überfahrt per Saisonboot oder Landweg",
+        "p": [
+          "Während der Sommersaison legt das Linienboot MUTTAŞ 0-4 beim städtischen Teegarten in Güllük ab und erreicht den kleinen Fischerhafen von Kıyıkışlacık in etwa einer halben Stunde.",
+          "In der kühleren Jahreshälfte ruht die Fährlinie; dann führt nur der etwa 35 km lange Landweg um den Golf (bzw. rund 28–31 km ab Milas und 32 km ab Flughafen BJV) ins Dorf."
+        ]
+      },
+      {
+        "h": "Strand Zeytinlikuyu, Gökliman und Übernachten",
+        "p": [
+          "Nach dem Rundgang über die antike Halbinsel bietet der nahe Strand von Zeytinlikuyu eine Bademöglichkeit im Sommer. In der Nachbarbucht Gökliman liegt die 2013 eröffnete Port Iasos Marina mit 150 Yachtplätzen.",
+          "Wer abends im Dorf bleiben möchte, findet kleine Häuser wie das Kumkat Hotel vor Ort; saisonale Öffnungszeiten direkt anfragen."
+        ]
+      }
+    ],
+    "faq": [
+      ["Sind Kıyıkışlacık und Iasos derselbe Ort?", "Kıyıkışlacık ist das heutige Fischerdorf von Milas; die antike Stätte Iasos erstreckt sich unmittelbar auf seiner Halbinsel."],
+      ["Fährt das Boot ab Güllük das ganze Jahr?", "Nein, die Linie MUTTAŞ 0-4 fährt nur saisonal im Sommer; aktuelle Zeiten stehen auf muttas.com.tr."],
+      ["Ist das Freilichtmuseum Fischmarkt geöffnet?", "Es wird wiederholt als vorübergehend geschlossen geführt – vor der Fahrt auf muze.gov.tr kontrollieren."],
+      ["Wo kann man in Kıyıkışlacık baden?", "Am Strand von Zeytinlikuyu unweit des Dorfes während der Badesaison."]
+    ]
+  },
+  "fr": {
+    "slug": "kiyikislacik-guide-du-village",
+    "title": "Kıyıkışlacık : village de pêcheurs, port et anse de Gökliman",
+    "description": "Découvrir Kıyıkışlacık face à Güllük (2 021 hab.) : vie villageoise autour d’Iasos, bateau d’été MUTTAŞ 0-4, Port Iasos Marina et plage Zeytinlikuyu.",
+    "answer": "Sur la rive nord-est face à Güllük, Kıyıkışlacık est un village de pêcheurs du district de Milas (2 021 habitants, TÜİK 2025) imbriqué dans le site antique d’Iasos. En été, la navette maritime MUTTAŞ 0-4 relie les deux rives en environ 30 minutes au lieu de ~35 km par la route.",
+    "facts": [
+      ["Population", "2 021 habitants (TÜİK 2025 ; 1 492 en 2013)"],
+      ["District", "Milas, Muğla · Code postal 48200"],
+      ["Depuis Güllük", "~30 min en bateau d’été (0-4) · ~35 km par route"],
+      ["Marina", "Port Iasos Marina, anse de Gökliman (150 places)"],
+      ["Aéroport BJV", "32 km par la route (donnée Port Iasos)"]
+    ],
+    "sections": [
+      {
+        "h": "Un village de pêcheurs au cœur d’Iasos",
+        "p": [
+          "À Kıyıkışlacık, les maisons blanches, oliveraies et barques côtoient directement les remparts et vestiges de la presqu’île d’Iasos. La population recensée du quartier est passée de 1 492 habitants en 2013 à 2 021 en 2025.",
+          "À l’entrée terrestre se trouvent le mausolée romain dit « marché aux poissons » du IIe siècle (ayant abrité la stèle de Laodice de 196/195 av. J.-C.) et la tombe à baldaquin ; vérifiez sur muze.gov.tr d’éventuelles fermetures temporaires."
+        ]
+      },
+      {
+        "h": "Traversée estivale ou contournement routier",
+        "p": [
+          "À la belle saison, la navette MUTTAŞ 0-4 quitte la jetée voisine du jardin de thé de Güllük et accoste directement au port de pêche de Kıyıkışlacık en une trentaine de minutes.",
+          "Hors saison, le bateau est suspendu : il faut contourner les baies du nord par la route (~35 km depuis Güllük, ~28–31 km depuis Milas ou 32 km depuis l’aéroport)."
+        ]
+      },
+      {
+        "h": "Plage de Zeytinlikuyu, Gökliman et séjour sur place",
+        "p": [
+          "Tout près du village, la plage de Zeytinlikuyu offre une halte baignade en été après la visite des ruines. Plus loin dans l’anse abritée de Gökliman s’étend Port Iasos Marina (150 places, ouverte en 2013).",
+          "Des adresses locales comme Kumkat Hotel permettent également de dormir au village plutôt que de rentrer l’après-midi à Güllük."
+        ]
+      }
+    ],
+    "faq": [
+      ["Quelle est la différence entre Kıyıkışlacık et Iasos ?", "Kıyıkışlacık est le village habité aujourd’hui ; Iasos désigne la cité antique occupant la presqu’île attenante."],
+      ["Le bateau Güllük–Kıyıkışlacık circule-t-il en hiver ?", "Non, la ligne MUTTAŞ 0-4 est estivale et suspendue l’hiver ; consultez muttas.com.tr."],
+      ["Le musée en plein air du Marché aux Poissons est-il visitable ?", "Il fait parfois l’objet de fermetures temporaires : contrôlez toujours muze.gov.tr avant le trajet."],
+      ["Où se baigner près du village ?", "Sur la plage de Zeytinlikuyu, voisine de Kıyıkışlacık, pendant la saison estivale."]
+    ]
+  },
+  "es": {
+    "slug": "kiyikislacik-guia-del-pueblo",
+    "title": "Kıyıkışlacık: pueblo pesquero, puerto y cala de Gökliman",
+    "description": "Guía de Kıyıkışlacık frente a Güllük (2.021 hab.): vida diaria junto a la antigua Iasos, barco estival MUTTAŞ 0-4, Port Iasos Marina y Zeytinlikuyu.",
+    "answer": "En la orilla noreste frente a Güllük, Kıyıkışlacık es un tranquilo pueblo pesquero de Milas con 2.021 habitantes (TÜİK 2025) integrado alrededor de las ruinas de Iasos. En verano, el barco MUTTAŞ 0-4 cruza desde Güllük en unos 30 minutos frente a los ~35 km por carretera.",
+    "facts": [
+      ["Población", "2.021 (TÜİK 2025; 1.492 en 2013)"],
+      ["Distrito", "Milas, Muğla · Código postal 48200"],
+      ["Desde Güllük", "~30 min en barco de verano (0-4) · ~35 km ruta"],
+      ["Marina", "Port Iasos Marina en cala de Gökliman (150 amarres)"],
+      ["Aeropuerto BJV", "32 km por carretera (dato de Port Iasos)"]
+    ],
+    "sections": [
+      {
+        "h": "Un pueblo pesquero entre murallas antiguas",
+        "p": [
+          "En Kıyıkışlacık, las viviendas, olivares y barcas conviven directamente con la península de Iasos. La población registrada del núcleo pasó de 1.492 vecinos en 2013 a 2.021 en 2025.",
+          "Fuera de las murallas permanecen el mausoleo romano conocido como «Mercado de Pescado» del siglo II d. C. y la tumba abovedada (Baldaken); revise en muze.gov.tr si el recinto exterior admite visitas antes de acercarse."
+        ]
+      },
+      {
+        "h": "Barco de temporada frente a carretera",
+        "p": [
+          "En verano, la línea marítima MUTTAŞ 0-4 parte junto al jardín de té municipal de Güllük y atraca en el refugio pesquero de Kıyıkışlacık tras unos 30 minutos de travesía.",
+          "En invierno la línea queda suspendida y el acceso se realiza rodeando la bahía por carretera (~35 km desde Güllük, ~28–31 km desde Milas o 32 km desde el aeropuerto)."
+        ]
+      },
+      {
+        "h": "Playa de Zeytinlikuyu, Gökliman y alojamiento local",
+        "p": [
+          "Junto a Kıyıkışlacık se extiende la playa de Zeytinlikuyu para bañarse en los meses cálidos después de recorrer las ruinas. En la cercana cala abrigada de Gökliman opera Port Iasos Marina desde 2013 con 150 amarres.",
+          "Quienes prefieran pernoctar junto a las ruinas disponen de pequeños alojamientos en el pueblo como Kumkat Hotel; consulte disponibilidad estacional directamente."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿Kıyıkışlacık e Iasos son lo mismo?", "Kıyıkışlacık es el pueblo actual de Milas e Iasos es la ciudad antigua ubicada en su península y alrededores."],
+      ["¿Funciona en invierno el barco entre Güllük y Kıyıkışlacık?", "No, la línea MUTTAŞ 0-4 es estacional y cesa en invierno; verifique fechas en muttas.com.tr."],
+      ["¿Se puede visitar siempre el Museo al Aire Libre del Mercado de Pescado?", "A menudo figura cerrado temporalmente; conviene confirmarlo en muze.gov.tr antes de ir."],
+      ["¿Dónde bañarse en Kıyıkışlacık?", "En la playa de Zeytinlikuyu, junto al núcleo y al yacimiento durante la temporada de mayo a octubre."]
+    ]
+  }
+}

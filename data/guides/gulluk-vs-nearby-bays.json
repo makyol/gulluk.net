@@ -1,0 +1,297 @@
+{
+  "id": "gulluk-vs-nearby-bays",
+  "category": "coast",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "gulluk-or-bodrum",
+    "bargylia-tuzla-wetland",
+    "mandalya-gulf",
+    "where-to-stay"
+  ],
+  "places": [
+    "manastir-halk-plaji",
+    "bargylia-tuzla-sulak-alani",
+    "lagun-meze-balik-bogazici",
+    "egesu-gulluk-marina",
+    "kiyikislacik"
+  ],
+  "sources": [
+    [
+      "Güllük Gulf (Wikipedia)",
+      "https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk_Gulf"
+    ],
+    [
+      "Boğaziçi, Bargylia ve Tuzla Sulak Alanı (Milas Kaymakamlığı)",
+      "https://milas.gov.tr/bogazicibargilyatuzla-sulak-alani"
+    ],
+    [
+      "Milas–Bodrum Airport (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Milas%E2%80%93Bodrum_Airport"
+    ],
+    [
+      "Güllük, Milas (Vikipedi)",
+      "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"
+    ]
+  ],
+  "tr": {
+    "slug": "gulluk-bogazici-guvercinlik-torba-karsilastirma",
+    "title": "Güllük, Boğaziçi, Güvercinlik ve Torba karşılaştırması",
+    "description": "Güllük Körfezi’nin doğu ve güney kıyısındaki Güllük, Boğaziçi, Güvercinlik ve Torba’nın ilçe farkları, havalimanı uzaklığı ve tatil karakteri.",
+    "answer": "Milas–Bodrum Havalimanı ile Bodrum merkezi arasındaki koylar dışarıdan benzer görünse de idari olarak iki ilçeye ayrılır: Güllük ve Boğaziçi Milas’a, Güvercinlik ve Torba ise Bodrum ilçesine bağlıdır. Güllük yıl boyu yaşayan bir liman kasabası, Boğaziçi lagün ve kuş köyü, Güvercinlik ve Torba ise Bodrum yolundaki tatil koylarıdır.",
+    "facts": [
+      ["Milas ilçesi kıyıları", "Güllük ve Boğaziçi (Tuzla / Bargylia)"],
+      ["Bodrum ilçesi kıyıları", "Güvercinlik ve Torba"],
+      ["Güllük – BJV Havalimanı", "Yaklaşık 10 km (~15 dakika)"],
+      ["Güllük – Boğaziçi", "Yaklaşık 18 km güneyde"],
+      ["Güvercinlik – BJV", "Karayolunda yaklaşık 17 km (~20 dakika)"]
+    ],
+    "sections": [
+      {
+        "h": "Milas ve Bodrum sınırı kıyıyı nasıl ayırır?",
+        "p": [
+          "Güllük Körfezi’nin doğu ve güney sahili boyunca ilerlerken Güllük ile Boğaziçi Milas ilçesi sınırlarında kalır; ardından güneye inerken Güvercinlik ve yarımadanın kuzey kıvrımındaki Torba Bodrum ilçesine geçer.",
+          "Bu ayrım toplu taşımadan günlük yaşama kadar hissedilir: Güllük ve Boğaziçi yerel Milas mahalleleriyken, Güvercinlik ve Torba büyük Bodrum tatil otellerinin yoğunlaştığı karayolu hattına açılır."
+        ],
+        "table": {
+          "caption": "Güllük Körfezi’nin doğu ve güney koyları karşılaştırması",
+          "headers": ["Yerleşim", "İlçe", "BJV’ye uzaklık", "Karakter ve öne çıkan nokta"],
+          "rows": [
+            ["Güllük", "Milas", "~10 km (~15 dk)", "Yıl boyu çalışan balıkçı ve yük limanı, Perşembe pazarı, Iasos teknesi"],
+            ["Boğaziçi", "Milas", "Ana yola 2 km bağlantı", "Tuzla Sulak Alanı kuşları (~1.180 ha havza) ve antik Bargylia kalıntıları"],
+            ["Güvercinlik", "Bodrum", "~17 km (~20 dk)", "Karayolu kıyısı; küçük köy önü plajı ve çevrede büyük resort oteller"],
+            ["Torba", "Bodrum", "Bodrum yolunun devamı", "Bodrum merkeze en yakın kuzey yarımada koyu ve yoğun otel kuşağı"]
+          ]
+        }
+      },
+      {
+        "h": "Boğaziçi (Tuzla) ile Güllük arasındaki fark nedir?",
+        "p": [
+          "Güllük’ün yaklaşık 18 km güneyindeki Boğaziçi (Milas–Bodrum yolundan 2 km içeride), Tuzla Sulak Alanı ve antik Karya kenti Bargylia’nın hemen yanındadır. Kış aylarında flamingolar ve pelikanlar köy kıyısına kadar gelir; yerleşim ölçeği Güllük’ten daha küçüktür ve kışın da çok sakindir.",
+          "Güllük ise fırınları, eczaneleri, marketleri, haftalık pazarı ve Egesu Marina’sı ile yılın on iki ayı tam günlük kasaba işlevi görür."
+        ]
+      },
+      {
+        "h": "Güvercinlik ve Torba kimlere daha uygundur?",
+        "p": [
+          "Güvercinlik, Bodrum karayolu üzerindeki küçük kıyı şeridi (örneğin Güvercinlik Kafe Yanı halk plajı) ve çevresindeki büyük tesislerle bilinir; ancak bazı koylar otel arazilerine açıldığı için her kıyı kesimi serbest değildir. Torba ise Bodrum merkeze birkaç kilometre mesafede tatil köyü odaklı bir koydur.",
+          "Her şey dahil büyük oteller yerine yürüyüş yapılabilen sade bir kasaba limanı, Iasos teknesi ve Milas çevresi gezileri arayan gezginler genellikle Güllük’ü seçer."
+        ]
+      }
+    ],
+    "faq": [
+      ["Boğaziçi Bodrum’a mı Milas’a mı bağlı?", "Boğaziçi, Güllük gibi Muğla’nın Milas ilçesine bağlı bir mahalledir."],
+      ["Güvercinlik Güllük’ten daha mı yakın?", "Milas–Bodrum Havalimanı’na (BJV) Güllük ~10 km ile daha yakındır; Güvercinlik karayolu üzerinde ~17 km uzaklıktadır."],
+      ["Doğa ve kuş gözlemi için hangisi öne çıkar?", "Tuzla Sulak Alanı’na bitişik konumu nedeniyle Kasım–Mart döneminde Boğaziçi, yürüyüş olanakları açısından ise Güllük güçlü bir ikilidir."],
+      ["Büyük resort otel yerine kasaba yaşamı hangisinde bulunur?", "Güllük yıl boyu yaşayan yerel liman mahallesi dokusuyla dört yerleşim arasında en belirgin kasaba merkezine sahiptir."]
+    ]
+  },
+  "en": {
+    "slug": "gulluk-vs-bogazici-guvercinlik-torba",
+    "title": "Güllük vs Boğaziçi, Güvercinlik and Torba",
+    "description": "Compare Güllük, Boğaziçi, Güvercinlik and Torba along the Gulf of Güllük: Milas vs Bodrum administration, airport distance and coastal character.",
+    "answer": "Although these four bays sit in a short arc south of Milas–Bodrum Airport, they cross a clear district border: Güllük and Boğaziçi belong to Milas, whereas Güvercinlik and Torba fall within Bodrum. Güllük is a year-round working harbour town, Boğaziçi is a quiet wetland-and-ruin village, and Güvercinlik and Torba focus on highway-accessible Bodrum resorts.",
+    "facts": [
+      ["Milas district shore", "Güllük and Boğaziçi (Tuzla / Bargylia)"],
+      ["Bodrum district shore", "Güvercinlik and Torba"],
+      ["Güllük to BJV Airport", "About 10 km (~15 minutes)"],
+      ["Güllük to Boğaziçi", "About 18 km south"],
+      ["Güvercinlik to BJV", "About 17 km (~20 minutes)"]
+    ],
+    "sections": [
+      {
+        "h": "How the Milas and Bodrum boundary shapes the coast",
+        "p": [
+          "Following the eastern and southern curve of the Gulf of Güllük, Güllük and neighbouring Boğaziçi fall under Milas municipality, while Güvercinlik and Torba mark the northern shoreline of the Bodrum peninsula.",
+          "That administrative split mirrors how each settlement feels: Güllük and Boğaziçi remain small Milas harbour and wetland communities, whereas Güvercinlik and Torba sit directly along the resort corridor into Bodrum."
+        ],
+        "table": {
+          "caption": "Comparison of Güllük, Boğaziçi, Güvercinlik and Torba",
+          "headers": ["Bay / village", "District", "BJV Airport link", "Setting & main appeal"],
+          "rows": [
+            ["Güllük", "Milas", "~10 km (~15 min)", "Year-round fishing & cargo harbour, Thursday market, Iasos ferry"],
+            ["Boğaziçi", "Milas", "2 km off Milas–Bodrum road", "Tuzla Wetland winter birds (~1,180 ha basin) & ancient Bargylia"],
+            ["Güvercinlik", "Bodrum", "~17 km (~20 min)", "Bodrum-road bay mixing a small village beach with large resorts"],
+            ["Torba", "Bodrum", "Further west towards Bodrum", "Northern peninsula resort bay with quick access to Bodrum town"]
+          ]
+        }
+      },
+      {
+        "h": "Güllük vs neighbouring Boğaziçi (Tuzla)",
+        "p": [
+          "About 18 km south of Güllük and 2 km off the main highway, Boğaziçi borders Tuzla Wetland and the unexcavated Carian ruins of Bargylia. Flamingos and pelicans feed along its lagoons from November to early March, and village dining stays quiet.",
+          "Güllük is larger (7,036 residents vs a small village) with pharmacies, daily MUTTAŞ buses, weekly markets and year-round marine life, making it a more self-contained base."
+        ]
+      },
+      {
+        "h": "When Güvercinlik or Torba makes more sense",
+        "p": [
+          "Güvercinlik (~17 km from BJV) pairs a compact village frontage — including the public Güvercinlik Kafe Yanı stretch — with large self-contained hotels around surrounding headlands, meaning not all coves allow public beach access. Torba places visitors within easy reach of Bodrum town.",
+          "Travellers wanting a walkable local harbour town, boat access to Iasos and Milas inland ruins without large resort fences usually prefer Güllük."
+        ]
+      }
+    ],
+    "faq": [
+      ["Is Boğaziçi part of Bodrum or Milas?", "Like Güllük, Boğaziçi belongs to Milas district in Muğla Province."],
+      ["Which bay is closest to Milas–Bodrum Airport?", "Güllük is closest at roughly 10 km (~15 min), followed by Güvercinlik at about 17 km (~20 min) along the main highway."],
+      ["Where is best for winter birdwatching?", "Boğaziçi beside Tuzla Wetland attracts winter flamingos and pelicans between late October and early March, easily visited from Güllük."],
+      ["Which settlement has the most everyday town life year-round?", "Güllük has the fullest year-round harbour, weekly market, bus links and local services of the four."]
+    ]
+  },
+  "de": {
+    "slug": "gulluk-bogazici-guvercinlik-torba-vergleich",
+    "title": "Güllük, Boğaziçi, Güvercinlik und Torba im Vergleich",
+    "description": "Die Buchten zwischen Flughafen BJV und Bodrum im Vergleich: Güllük, Boğaziçi, Güvercinlik und Torba nach Landkreis, Flughafennähe und Charakter.",
+    "answer": "Die vier Küstenorte entlang der Ost- und Südküste des Golfs liegen zwar nah beieinander, teilen sich jedoch auf zwei Landkreise auf: Güllük und Boğaziçi gehören zu Milas, Güvercinlik und Torba bereits zu Bodrum. Güllük ist ein ganzjähriger Hafenort, Boğaziçi ein ruhiges Lagunendorf, während Güvercinlik und Torba stärker von großen Resorts geprägt sind.",
+    "facts": [
+      ["Küste im Kreis Milas", "Güllük und Boğaziçi (Tuzla / Bargylia)"],
+      ["Küste im Kreis Bodrum", "Güvercinlik und Torba"],
+      ["Güllük – Flughafen BJV", "Etwa 10 km (~15 Min.)"],
+      ["Güllük – Boğaziçi", "Etwa 18 km südlich"],
+      ["Güvercinlik – BJV", "Etwa 17 km (~20 Min.)"]
+    ],
+    "sections": [
+      {
+        "h": "Wo verläuft die Grenze zwischen Milas und Bodrum?",
+        "p": [
+          "Entlang des Golfs bleiben Güllük und das südlich anschließende Boğaziçi im Landkreis Milas; weiter südwestlich wechseln Güvercinlik und Torba in den Landkreis Bodrum.",
+          "Diese Grenze prägt auch das Ortsbild: Güllük und Boğaziçi bewahren kleinstädtischen bzw. dörflichen Charakter, während Güvercinlik und Torba in den Hotelgürtel der Halbinsel Bodrum übergehen."
+        ],
+        "table": {
+          "caption": "Güllük, Boğaziçi, Güvercinlik und Torba im Überblick",
+          "headers": ["Ort / Bucht", "Landkreis", "Weg zum BJV", "Profil & Besonderheit"],
+          "rows": [
+            ["Güllük", "Milas", "~10 km (~15 Min.)", "Ganzjähriger Fischerei- & Frachthafen, Donnerstagsmarkt, Iasos-Boot"],
+            ["Boğaziçi", "Milas", "2 km ab Schnellstraße", "Tuzla-Feuchtgebiet (~1.180 ha Becken) & antike Reste von Bargylia"],
+            ["Güvercinlik", "Bodrum", "~17 km (~20 Min.)", "Kleine Dorfpromenade (Strand Güvercinlik Kafe Yanı) plus große Resorts"],
+            ["Torba", "Bodrum", "Weiter Richtung Bodrum", "Badeort nahe Bodrum-Zentrum mit starker Hotelinfrastruktur"]
+          ]
+        }
+      },
+      {
+        "h": "Güllük gegenüber dem Nachbardorf Boğaziçi",
+        "p": [
+          "Rund 18 km südlich von Güllük liegt Boğaziçi am Tuzla-Feuchtgebiet direkt neben den nicht ausgegrabenen Ruinen von Bargylia. Im Winter rasten dort Flamingos und Pelikane; abgesehen von wenigen Fischlokalen ist das Dorf sehr ruhig.",
+          "Güllük bietet dagegen mit Apotheken, Läden, dem Donnerstagsmarkt und täglichen MUTTAŞ-Bussen eine deutlich vollständigere ganzjährige Infrastruktur."
+        ]
+      },
+      {
+        "h": "Wann Güvercinlik oder Torba besser passt",
+        "p": [
+          "In Güvercinlik (~17 km ab Flughafen) grenzen an den kleinen Ortsstrand teils größere Hotelanlagen, sodass nicht jede Bucht frei zugänglich ist. Torba eignet sich vor allem, wenn die Nähe zum Zentrum von Bodrum im Vordergrund steht.",
+          "Wer einen begehbaren Hafenort ohne große All-inclusive-Anlagen sucht und Iasos sowie das Hinterland von Milas erkunden will, wählt meist Güllük."
+        ]
+      }
+    ],
+    "faq": [
+      ["Gehört Boğaziçi zu Bodrum oder Milas?", "Wie Güllük gehört auch Boğaziçi zum Landkreis Milas in der Provinz Muğla."],
+      ["Welcher Ort liegt am nächsten am Flughafen BJV?", "Güllük liegt mit rund 10 km (~15 Min.) am nächsten, gefolgt von Güvercinlik an der Hauptstraße (~17 km)."],
+      ["Wo lassen sich im Winter am besten Vögel beobachten?", "In Boğaziçi am Tuzla-Feuchtgebiet zwischen spätem Oktober und Anfang März – von Güllük aus schnell erreichbar."],
+      ["Welcher der vier Orte bietet das meiste ganzjährige Ortsleben?", "Güllük verbindet Fischerei, Wochenmarkt, Linienbusse und Geschäfte über das gesamte Jahr."]
+    ]
+  },
+  "fr": {
+    "slug": "gulluk-bogazici-guvercinlik-torba-comparatif",
+    "title": "Güllük, Boğaziçi, Güvercinlik et Torba : comparatif des baies",
+    "description": "Comparaison de Güllük, Boğaziçi, Güvercinlik et Torba : limite Milas–Bodrum, distance de l’aéroport BJV, plages publiques et ambiance.",
+    "answer": "Bien que rapprochées sur la carte au sud de l’aéroport, ces quatre localités relèvent de deux districts distincts : Güllük et Boğaziçi appartiennent à Milas, alors que Güvercinlik et Torba se situent déjà à Bodrum. Güllük vit toute l’année autour de son port, Boğaziçi veille sur sa lagune d’oiseaux, et Güvercinlik comme Torba accueillent davantage de grands complexes hôteliers.",
+    "facts": [
+      ["Rive de Milas", "Güllük et Boğaziçi (Tuzla / Bargylia)"],
+      ["Rive de Bodrum", "Güvercinlik et Torba"],
+      ["Güllük – Aéroport BJV", "Environ 10 km (~15 min)"],
+      ["Güllük – Boğaziçi", "Environ 18 km au sud"],
+      ["Güvercinlik – BJV", "Environ 17 km (~20 min)"]
+    ],
+    "sections": [
+      {
+        "h": "La frontière entre Milas et Bodrum sur le littoral",
+        "p": [
+          "En suivant la côte est puis sud du golfe de Güllük, Güllük et le village de Boğaziçi dépendent de Milas, tandis que Güvercinlik puis Torba marquent l’entrée sur la péninsule touristique de Bodrum.",
+          "Cette limite correspond à un net changement d’atmosphère : petites communes portuaires et lagunaires côté Milas, grands hôtels côtiers vers Bodrum."
+        ],
+        "table": {
+          "caption": "Güllük, Boğaziçi, Güvercinlik et Torba face à face",
+          "headers": ["Localité", "District", "Accès aéroport BJV", "Caractère principal"],
+          "rows": [
+            ["Güllük", "Milas", "~10 km (~15 min)", "Port actif toute l’année, marché du jeudi, bateau vers Iasos"],
+            ["Boğaziçi", "Milas", "À 2 km de l’axe principal", "Zone humide de Tuzla (~1 180 ha) et vestiges cariens de Bargylia"],
+            ["Güvercinlik", "Bodrum", "~17 km (~20 min)", "Petite rive villageoise (plage Kafe Yanı) et grands resorts voisins"],
+            ["Torba", "Bodrum", "Plus loin sur l’axe de Bodrum", "Baie résidentielle et hôtelière proche du centre de Bodrum"]
+          ]
+        }
+      },
+      {
+        "h": "Güllük par rapport au village voisin de Boğaziçi",
+        "p": [
+          "À ~18 km au sud de Güllük, Boğaziçi jouxte la zone humide de Tuzla et le site antique de Bargylia. D’octobre à début mars, flamants et pélicans animent la lagune dans un calme presque total.",
+          "Plus peuplé, Güllük dispose en continu de pharmacies, commerces, lignes MUTTAŞ et d’une promenade portuaire vivante toute l’année."
+        ]
+      },
+      {
+        "h": "Quand choisir plutôt Güvercinlik ou Torba",
+        "p": [
+          "Güvercinlik (~17 km de BJV) associe une petite plage publique de village à de grands hôtels occupant plusieurs promontoires, si bien que toutes les anses ne sont pas publiques. Torba convient surtout à ceux qui souhaitent rester à quelques minutes du centre de Bodrum.",
+          "Les voyageurs préférant un bourg portuaire à pied sans grands complexes fermés, avec accès à Iasos et aux sites de Milas, retiennent en général Güllük."
+        ]
+      }
+    ],
+    "faq": [
+      ["Boğaziçi appartient-il à Bodrum ou à Milas ?", "Comme Güllük, Boğaziçi fait partie du district de Milas dans la province de Muğla."],
+      ["Quelle baie est la plus proche de l’aéroport BJV ?", "Güllük (~10 km, ~15 min), juste devant Güvercinlik (~17 km, ~20 min) sur la grand-route."],
+      ["Où observer les oiseaux migrateurs en hiver ?", "À Boğaziçi devant la zone humide de Tuzla entre fin octobre et début mars."],
+      ["Quel secteur garde une vraie vie locale hors été ?", "Güllük, avec son port actif, ses bus quotidiens, ses commerces et son marché du jeudi."]
+    ]
+  },
+  "es": {
+    "slug": "gulluk-bogazici-guvercinlik-torba-comparativa",
+    "title": "Comparativa: Güllük, Boğaziçi, Güvercinlik y Torba",
+    "description": "Diferencias entre Güllük, Boğaziçi, Güvercinlik y Torba en el golfo de Güllük: distrito de Milas o Bodrum, cercanía al aeropuerto y ambiente.",
+    "answer": "Aunque estas cuatro bahías se suceden en pocos kilómetros al sur del aeropuerto, cruzan la frontera entre dos distritos: Güllük y Boğaziçi pertenecen a Milas, mientras que Güvercinlik y Torba forman parte de Bodrum. Güllük es un puerto activo todo el año, Boğaziçi un pueblo junto a un humedal, y Güvercinlik y Torba concentran grandes complejos turísticos.",
+    "facts": [
+      ["Orilla de Milas", "Güllük y Boğaziçi (Tuzla / Bargylia)"],
+      ["Orilla de Bodrum", "Güvercinlik y Torba"],
+      ["Güllük – Aeropuerto BJV", "Unos 10 km (~15 minutos)"],
+      ["Güllük – Boğaziçi", "Unos 18 km al sur"],
+      ["Güvercinlik – BJV", "Unos 17 km (~20 minutos)"]
+    ],
+    "sections": [
+      {
+        "h": "Cómo divide la costa el límite entre Milas y Bodrum",
+        "p": [
+          "Recorriendo el arco oriental y meridional del golfo, Güllük y Boğaziçi siguen dentro del término de Milas, mientras Güvercinlik y Torba abren ya la costa norte de la península de Bodrum.",
+          "Esa divisoria se nota también en el carácter urbano: localidades portuarias y rurales de Milas frente al corredor hotelero hacia Bodrum."
+        ],
+        "table": {
+          "caption": "Güllük, Boğaziçi, Güvercinlik y Torba frente a frente",
+          "headers": ["Localidad", "Distrito", "Distancia a BJV", "Carácter principal"],
+          "rows": [
+            ["Güllük", "Milas", "~10 km (~15 min)", "Puerto pesquero y comercial todo el año, mercado del jueves, barco a Iasos"],
+            ["Boğaziçi", "Milas", "A 2 km de la vía rápida", "Humedal de Tuzla (~1.180 ha) y ruinas carias de Bargylia"],
+            ["Güvercinlik", "Bodrum", "~17 km (~20 min)", "Pequeña playa del pueblo (Kafe Yanı) rodeada de grandes resorts"],
+            ["Torba", "Bodrum", "Más cerca de Bodrum centro", "Bahía vacacional y hotelera próxima al centro de Bodrum"]
+          ]
+        }
+      },
+      {
+        "h": "Diferencias entre Güllük y la vecina Boğaziçi",
+        "p": [
+          "A ~18 km al sur de Güllük, Boğaziçi linda con el humedal de Tuzla y la antigua Bargylia. Entre noviembre y principios de marzo reúne flamencos y pelícanos en un entorno rural muy tranquilo.",
+          "Güllük ofrece en cambio farmacias, tiendas, mercado semanal, marinas y líneas de autobús diarias todo el año."
+        ]
+      },
+      {
+        "h": "Cuándo encajan mejor Güvercinlik o Torba",
+        "p": [
+          "Güvercinlik (~17 km de BJV) combina un breve tramo público junto al núcleo con extensos hoteles en los salientes próximos, de modo que no todas las calas son públicas. Torba acerca al viajero a escasos kilómetros del centro de Bodrum.",
+          "Quienes buscan pasear a pie por un puerto sencillo con vida cotidiana, cruzar a Iasos y visitar el interior de Milas suelen elegir Güllük."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿Boğaziçi pertenece a Bodrum o a Milas?", "Igual que Güllük, Boğaziçi pertenece al distrito de Milas en la provincia de Muğla."],
+      ["¿Qué bahía queda más cerca del aeropuerto de Milas–Bodrum?", "Güllük a unos 10 km (~15 min), seguida de Güvercinlik en la carretera general (~17 km)."],
+      ["¿Dónde ver aves migratorias en invierno?", "En Boğaziçi junto al humedal de Tuzla entre finales de octubre y principios de marzo."],
+      ["¿Cuál conserva más vida cotidiana todo el año?", "Güllük, gracias a su puerto pesquero y mercante, el mercado del jueves y las líneas diarias MUTTAŞ."]
+    ]
+  }
+}

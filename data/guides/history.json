@@ -1,13 +1,13 @@
 {
   "id": "history",
-  "category": "culture",
+  "category": "heritage",
   "published": "2026-12-13",
   "modified": "2026-12-13",
   "related": [
     "hermias-legend",
+    "gulluk-port-economy",
     "iasos",
-    "mandalya-gulf",
-    "marina-sailing-gulets"
+    "milas-old-town"
   ],
   "places": [
     "iasos",

@@ -1,0 +1,306 @@
+{
+  "id": "airport-transfer-bjv",
+  "category": "essentials",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "getting-there",
+    "public-transport-ferry",
+    "visitor-essentials-practical",
+    "where-to-stay"
+  ],
+  "places": [
+    "iskele-ve-tas-depolar",
+    "egesu-gulluk-marina",
+    "gulluk-uno-elegance-otel",
+    "port-iasos-marina"
+  ],
+  "sources": [
+    [
+      "Milas–Bodrum Airport (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Milas%E2%80%93Bodrum_Airport"
+    ],
+    [
+      "Güllük, Milas (Vikipedi)",
+      "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"
+    ],
+    [
+      "MUTTAŞ 4-19 Güllük–Milas",
+      "https://ulasim.muttas.com.tr/hat/4-19-gulluk-milas-161"
+    ],
+    [
+      "Port Iasos Marina Location",
+      "https://www.portiasos.com/location.php"
+    ]
+  ],
+  "tr": {
+    "slug": "milas-bodrum-havalimani-gulluk-ulasim",
+    "title": "Milas–Bodrum Havalimanı (BJV) – Güllük transfer rehberi",
+    "description": "Milas–Bodrum Havalimanı’ndan (BJV) Güllük’e ~10 km transfer seçenekleri: İç ve Dış Hatlar farkı, taksi, HAVAŞ/MUTTAŞ Güllük Kavşağı durağı.",
+    "answer": "Güllük, Milas–Bodrum Havalimanı’na (BJV) yaklaşık 10 km ve taksiyle ortalama 15 dakika mesafededir. Önemli pratik nokta şudur: HAVAŞ ve MUTTAŞ havalimanı servisleri çoğunlukla İç Hatlar önünden kalkar ve ana karayolu üzerindeki Güllük Kavşağı’nda yolcu indirir; Güllük merkezindeki 8 km’lik yan yol için taksi veya dolmuş gerekir.",
+    "facts": [
+      ["Havalimanı kodu", "BJV / LTFE (açılış: 1 Nisan 1997)"],
+      ["Güllük merkez uzaklığı", "Yaklaşık 10 km · ~15 dakika"],
+      ["Terminaller", "İç Hatlar ve Dış Hatlar ayrı binalar"],
+      ["Kavşaktan yan yol", "Güllük Kavşağı’ndan Güllük merkeze ~8 km"],
+      ["2025 yolcu sayısı", "4.357.902 (2,54M iç hat, 1,82M dış hat)"]
+    ],
+    "sections": [
+      {
+        "h": "İç Hatlar ve Dış Hatlar terminalleri nasıl konumlanır?",
+        "p": [
+          "1 Nisan 1997’de açılan ve TAV ile DHMİ tarafından işletilen Milas–Bodrum Havalimanı’nda (BJV) İç Hatlar ve Dış Hatlar ayrı binalardır. Wikipedia verilerine göre 2025 yılında havalimanını 2.540.757 iç hat ve 1.817.145 dış hat olmak üzere toplam 4.357.902 yolcu kullanmıştır.",
+          "Havalimanı servis otobüsleri genellikle İç Hatlar terminali çıkışında bekler. Dış Hatlar terminaline iniyorsanız aktarma veya taksi noktasını terminal içinde ve çıkışta görevlilerden teyit etmeniz zaman kazandırır."
+        ]
+      },
+      {
+        "h": "Güllük merkeze doğrudan transfer neden farklıdır?",
+        "p": [
+          "Milas–Bodrum karayolundaki Güllük Kavşağı ile Güllük sahil merkezi arasında yaklaşık 8 km’lik bir bağlantı yolu bulunur. HAVAŞ ve MUTTAŞ’ın havalimanı otobüsleri Bodrum–Milas ana güzergâhını izlediği için genellikle kasaba içine girmeden Güllük Kavşağı’nda durur.",
+          "Özellikle bagajlı gelişlerde veya akşam saatlerinde kavşaktan devam edecek yerel araç/dolmuş beklemek yerine kapıdan taksi veya önceden ayarlanmış transfer tercih edilir. Mesafe yalnızca ~10 km olduğu için doğrudan araç yolculuğu yaklaşık 15 dakika sürer."
+        ],
+        "table": {
+          "caption": "Milas–Bodrum Havalimanı’ndan (BJV) çevredeki noktalara yaklaşık karayolu mesafeleri",
+          "headers": ["Varış noktası", "Yaklaşık mesafe / süre", "Güzergâh ve pratik not"],
+          "rows": [
+            ["Güllük merkez & Egesu Marina", "~10 km · ~15 dk", "Doğrudan taksi/araç hızlıdır; havalimanı otobüsleri Güllük Kavşağı’nda durur"],
+            ["Milas merkez", "~16 km", "Kuzey yönü; geç varışlarda yakın konaklama seçeneği olarak da kullanılır"],
+            ["Güvercinlik (Bodrum)", "~17 km · ~20 dk", "Bodrum karayolu üzerinde güneydeki ilk büyük koy"],
+            ["Kıyıkışlacık (Port Iasos)", "32 km", "Körfezi dolaşan karayolu (Port Iasos verisi); alternatif yazlık deniz otobüsü Güllük’ten"],
+            ["Bodrum merkez", "~36–37 km", "HAVAŞ/MUTTAŞ ana hat otobüslerinin düzenli yönü"],
+            ["Yalıkavak", "~54 km", "Bodrum Yarımadası’nın batısına aktarmalı veya özel araç yolculuğu"]
+          ]
+        }
+      },
+      {
+        "h": "Gece geç varışlarda ve dönüşte nelere dikkat edilmeli?",
+        "p": [
+          "Dönüşte Güllük içinden havalimanına erken saatte geçecekseniz konaklama yerinizden veya yerel taksi durağından önceden araç ayarlamanız daha güvenlidir; gündüz ise MUTTAŞ 4-19 (Milas) veya 4-20 (Bodrum) hatlarının kavşaktan geçip geçmediğini güncel sefer listesinden kontrol edebilirsiniz.",
+          "Yaz zirvesinde gece geç saatte inen ve Güllük ya da Milas çevresinde konaklayan yolcular için Bodrum’un ~36–37 km’lik mesafesine kıyasla kısa transfer önemli avantajdır. Güncel taksi ve servis tarifelerini her zaman resmi kanallardan ve duraklardan doğrulayın."
+        ]
+      }
+    ],
+    "faq": [
+      ["Milas–Bodrum Havalimanı Güllük’e kaç dakika?", "Mesafe yaklaşık 10 km, doğrudan araç veya taksiyle ortalama 15 dakikadır."],
+      ["HAVAŞ veya MUTTAŞ havalimanı otobüsü Güllük merkeze girer mi?", "Havalimanı otobüsleri genellikle Güllük Kavşağı’nda durur; merkeze uzanan yaklaşık 8 km’lik yan yol için yerel dolmuş veya taksi gerekir."],
+      ["İç Hatlar ve Dış Hatlar aynı binada mı?", "Hayır, İç Hatlar ve Dış Hatlar ayrı terminal binalarındadır; havalimanı servisleri çoğunlukla İç Hatlar çıkışında bulunur."],
+      ["Havalimanından Kıyıkışlacık ve Iasos ne kadar uzak?", "Port Iasos Marina verilerine göre Kıyıkışlacık karayoluyla 32 km mesafededir."]
+    ]
+  },
+  "en": {
+    "slug": "milas-bodrum-airport-to-gulluk-transfer",
+    "title": "Milas–Bodrum Airport (BJV) to Güllük transfer guide",
+    "description": "How to reach Güllük (~10 km, ~15 min) from Milas–Bodrum Airport (BJV): Domestic vs International terminals, taxis and the Güllük Junction shuttle stop.",
+    "answer": "Güllük is roughly 10 km, or about 15 minutes by car or taxi, from Milas–Bodrum Airport (BJV). One crucial detail shapes arrivals: airport coaches (HAVAŞ and MUTTAŞ) stay on the main highway and stop at Güllük Junction rather than entering town along the ~8 km spur road.",
+    "facts": [
+      ["Airport code", "BJV / LTFE (opened 1 April 1997)"],
+      ["Distance to Güllük", "About 10 km · ~15 minutes"],
+      ["Terminals", "Separate Domestic and International buildings"],
+      ["Junction spur", "~8 km between Güllük Junction and harbourfront"],
+      ["2025 passenger volume", "4,357,902 (2.54M domestic, 1.82M international)"]
+    ],
+    "sections": [
+      {
+        "h": "Domestic and International terminals at BJV",
+        "p": [
+          "Opened on 1 April 1997 and operated by TAV and DHMİ, Milas–Bodrum Airport (BJV) has separate Domestic (İç Hatlar) and International (Dış Hatlar) terminal buildings. In 2025 the airport handled 4,357,902 passengers (2,540,757 domestic and 1,817,145 international).",
+          "Airport shuttle buses typically depart outside the Domestic terminal. If you arrive on an international flight, confirm transfer pickup points or walk/take a taxi directly from the International exit rather than assuming coaches stop right outside."
+        ]
+      },
+      {
+        "h": "Why direct transfer beats airport buses to town",
+        "p": [
+          "Güllük lies at the end of an approximately 8 km spur road branching off the Milas–Bodrum highway at Güllük Junction (Güllük Kavşağı). Because HAVAŞ and MUTTAŞ airport coaches travel the main highway corridor between Milas and Bodrum, they drop passengers at the junction rather than driving down into Güllük harbour.",
+          "With luggage or after dark, taking an airport taxi or pre-booked transfer straight to Güllük avoids waiting at the highway turnoff and takes only around 15 minutes across the ~10 km distance. This site does not list fixed taxi fares — check the current meter or tariff schedule at the terminal."
+        ],
+        "table": {
+          "caption": "Approximate road distances from Milas–Bodrum Airport (BJV)",
+          "headers": ["Destination", "Approx. distance / drive", "Practical route note"],
+          "rows": [
+            ["Güllük harbour & Egesu Marina", "~10 km · ~15 min", "Direct taxi/car avoids Güllük Junction transfer wait"],
+            ["Milas centre", "~16 km", "Inland to the north; sometimes used for late arrivals"],
+            ["Güvercinlik (Bodrum)", "~17 km · ~20 min", "First coastal bay south along the Bodrum road"],
+            ["Kıyıkışlacık (Port Iasos)", "32 km", "Road around the gulf (Port Iasos figure); summer ferry from Güllük"],
+            ["Central Bodrum", "~36–37 km", "Main terminus for HAVAŞ and MUTTAŞ airport buses"],
+            ["Yalıkavak", "~54 km", "Across the Bodrum Peninsula by car or connecting transit"]
+          ]
+        }
+      },
+      {
+        "h": "Return trips and late-night flights",
+        "p": [
+          "For early-morning departures back to BJV, arranging a taxi through your hotel or a local Güllük rank the evening before removes guesswork. During daytime hours, check MUTTAŞ Lines 4-19 and 4-20 schedules on muttas.com.tr if travelling lighter via highway junctions.",
+          "Because Güllük sits much closer to BJV than Bodrum (~36–37 km), travellers with late-evening or dawn flights often prefer staying in Güllük on their first or final night."
+        ]
+      }
+    ],
+    "faq": [
+      ["How far is Güllük from Milas–Bodrum Airport?", "About 10 km, taking roughly 15 minutes directly by taxi or car."],
+      ["Do airport shuttle buses drop off in central Güllük?", "No. Airport coaches typically stay on the main highway and stop at Güllük Junction, roughly 8 km from the waterfront."],
+      ["Are Domestic and International terminals in one building?", "No, BJV has separate Domestic and International terminal buildings; airport buses usually start at the Domestic terminal."],
+      ["How far is Kıyıkışlacık and Iasos from BJV?", "Port Iasos Marina puts Kıyıkışlacık at 32 km by road around the northern gulf."]
+    ]
+  },
+  "de": {
+    "slug": "flughafen-milas-bodrum-nach-gulluk-transfer",
+    "title": "Flughafen Milas–Bodrum (BJV) nach Güllük: Transfer-Guide",
+    "description": "Transfer vom Flughafen Milas–Bodrum (BJV) nach Güllük (~10 km): Inlands- und Auslandsterminal, Taxi, HAVAŞ/MUTTAŞ-Halt Güllük Kavşağı.",
+    "answer": "Güllük liegt rund 10 km bzw. etwa 15 Fahrminuten vom Flughafen Milas–Bodrum (BJV) entfernt. Entscheidend bei der Ankunft: Flughafenbusse (HAVAŞ und MUTTAŞ) bleiben auf der Schnellstraße und halten an der Abzweigung Güllük Kavşağı – für die rund 8 km lange Stichstraße ins Zentrum braucht man Taxi oder Dolmuş.",
+    "facts": [
+      ["Flughafencode", "BJV / LTFE (eröffnet am 1. April 1997)"],
+      ["Distanz nach Güllük", "Etwa 10 km · ~15 Minuten"],
+      ["Terminals", "Getrennte Gebäude für Inland und Ausland"],
+      ["Zufahrtsstraße", "~8 km zwischen Abzweigung (Kavşak) und Hafen"],
+      ["Passagiere 2025", "4.357.902 (2,54 Mio. Inland, 1,82 Mio. international)"]
+    ],
+    "sections": [
+      {
+        "h": "Inlandsterminal und Auslandsterminal am BJV",
+        "p": [
+          "Der am 1. April 1997 eröffnete Flughafen Milas–Bodrum (BJV), betrieben von TAV und DHMİ, verfügt über getrennte Gebäude für Inlandsflüge (İç Hatlar) und internationale Flüge (Dış Hatlar). 2025 nutzten insgesamt 4.357.902 Passagiere den Flughafen (2.540.757 im Inlands- und 1.817.145 im Auslandsverkehr).",
+          "Die Flughafenbusse fahren in der Regel vor dem Inlandsterminal ab. Wer international ankommt, sollte den jeweiligen Treffpunkt oder Taxistand direkt am Ausgang prüfen."
+        ]
+      },
+      {
+        "h": "Warum sich ein direkter Transfer nach Güllük meist lohnt",
+        "p": [
+          "Zwischen der Fernstraße Milas–Bodrum bei der Kreuzung Güllük Kavşağı und dem Hafenort liegt eine rund 8 km lange Seitenstraße. Da die Flughafenbusse von HAVAŞ und MUTTAŞ auf der Hauptachse Richtung Bodrum oder Milas bleiben, fahren sie nicht bis ins Zentrum von Güllük hinein.",
+          "Gerade mit Gepäck oder am Abend spart ein Taxi direkt vom Terminal Wartezeit an der Kreuzung und dauert über die ~10 km nur etwa 15 Minuten. Feste Tarife nennen wir nicht; prüfen Sie vor Fahrtantritt den offiziellen Taxitarif am Stand."
+        ],
+        "table": {
+          "caption": "Ungefähre Straßenentfernungen vom Flughafen Milas–Bodrum (BJV)",
+          "headers": ["Ziel", "Ungefähre Strecke / Zeit", "Praktischer Hinweis"],
+          "rows": [
+            ["Güllük Zentrum & Egesu Marina", "~10 km · ~15 Min.", "Direktes Taxi vermeidet Umsteigen an der Hauptstraße"],
+            ["Zentrum Milas", "~16 km", "Richtung Norden; Option für sehr späte Ankünfte"],
+            ["Güvercinlik (Bodrum)", "~17 km · ~20 Min.", "Erste Küstenbucht südlich auf dem Weg nach Bodrum"],
+            ["Kıyıkışlacık (Port Iasos)", "32 km", "Landweg um den Golf (Angabe Port Iasos); Sommerboot ab Güllük"],
+            ["Zentrum Bodrum", "~36–37 km", "Hauptziel der regelmäßigen HAVAŞ- und MUTTAŞ-Linien"],
+            ["Yalıkavak", "~54 km", "Weiterfahrt über die Bodrum-Halbinsel"]
+          ]
+        }
+      },
+      {
+        "h": "Rückreise und späte Flugzeiten",
+        "p": [
+          "Für frühe Abflüge empfiehlt es sich, über die Unterkunft oder einen lokalen Taxistand in Güllük am Vorabend vorzubestellen. Tagsüber lohnt ein Blick auf die aktuellen Fahrpläne von MUTTAŞ 4-19 und 4-20 auf muttas.com.tr.",
+          "Dank der kurzen Anbindung gegenüber Bodrum (~36–37 km) eignet sich Güllük auch als ruhige Basis für späte Abend- oder frühe Morgenflüge."
+        ]
+      }
+    ],
+    "faq": [
+      ["Wie weit ist der Flughafen BJV von Güllük entfernt?", "Etwa 10 km – mit dem Taxi oder Mietwagen rund 15 Minuten Fahrt."],
+      ["Fahren HAVAŞ- oder MUTTAŞ-Flughafenbusse direkt in den Hafen von Güllük?", "Nein, sie halten an der Abzweigung Güllük Kavşağı auf der Hauptstraße, rund 8 km vom Hafen entfernt."],
+      ["Liegen Inlands- und Auslandsterminal im selben Gebäude?", "Nein, am BJV gibt es zwei getrennte Terminals; die meisten Shuttlebusse starten am Inlandsterminal."],
+      ["Wie weit ist Kıyıkışlacık (Iasos) vom Flughafen entfernt?", "Laut Port Iasos Marina beträgt die Straßenstrecke rund um die Nordseite des Golfs 32 km."]
+    ]
+  },
+  "fr": {
+    "slug": "transfert-aeroport-milas-bodrum-gulluk",
+    "title": "Transfert de l’aéroport Milas–Bodrum (BJV) à Güllük",
+    "description": "Rejoindre Güllük (~10 km, ~15 min) depuis l’aéroport Milas–Bodrum (BJV) : terminaux domestique et international, taxi et arrêt HAVAŞ/MUTTAŞ.",
+    "answer": "Güllük se trouve à environ 10 km, soit près de 15 minutes en voiture ou taxi de l’aéroport de Milas–Bodrum (BJV). Détail essentiel : les navettes HAVAŞ et MUTTAŞ restent sur la grande route et s’arrêtent au carrefour Güllük Kavşağı, à environ 8 km en amont du port.",
+    "facts": [
+      ["Code aéroport", "BJV / LTFE (ouvert le 1er avril 1997)"],
+      ["Distance vers Güllük", "Environ 10 km · ~15 minutes"],
+      ["Terminaux", "Bâtiments domestique et international séparés"],
+      ["Bretelle d’accès", "~8 km du carrefour Güllük Kavşağı au centre"],
+      ["Trafic 2025", "4 357 902 passagers (2,54 M intérieurs, 1,82 M internat.)"]
+    ],
+    "sections": [
+      {
+        "h": "Terminaux domestique et international à BJV",
+        "p": [
+          "Inauguré le 1er avril 1997 et exploité par TAV et la DHMİ, l’aéroport de Milas–Bodrum (BJV) comprend deux bâtiments distincts : le terminal domestique (İç Hatlar) et le terminal international (Dış Hatlar). En 2025, 4 357 902 voyageurs y ont transité (2 540 757 nationaux et 1 817 145 internationaux).",
+          "Les autocars d’aéroport partent généralement devant le terminal domestique. En cas d’arrivée internationale, vérifiez la station de taxis ou le point de prise en charge dès la sortie."
+        ]
+      },
+      {
+        "h": "Pourquoi le transfert direct simplifie l’arrivée à Güllük",
+        "p": [
+          "Güllük se situe au bout d’une route secondaire d’environ 8 km quittant la grand-route Milas–Bodrum à Güllük Kavşağı. Les autocars HAVAŞ et MUTTAŞ assurant la liaison vers Bodrum ou Milas déposent à ce carrefour sans descendre jusqu’au front de mer.",
+          "Avec des bagages ou tard le soir, prendre un taxi ou un transfert réservé depuis le terminal évite une attente au bord de la grand-route et ne prend qu’environ 15 minutes. Nous ne donnons pas de tarifs : contrôlez la grille affichée au départ."
+        ],
+        "table": {
+          "caption": "Distances routières approximatives depuis l’aéroport Milas–Bodrum (BJV)",
+          "headers": ["Destination", "Distance / temps approx.", "Note pratique"],
+          "rows": [
+            ["Güllük centre et Egesu Marina", "~10 km · ~15 min", "Le taxi direct évite la correspondance au carrefour"],
+            ["Centre de Milas", "~16 km", "Vers le nord ; option courante pour arrivées nocturnes"],
+            ["Güvercinlik (Bodrum)", "~17 km · ~20 min", "Première baie côtière vers Bodrum sur la route"],
+            ["Kıyıkışlacık (Port Iasos)", "32 km", "Route contournant le golfe (donnée Port Iasos) ; bateau d’été depuis Güllük"],
+            ["Centre de Bodrum", "~36–37 km", "Terminus principal des cars HAVAŞ et MUTTAŞ"],
+            ["Yalıkavak", "~54 km", "Trajet prolongé à travers la péninsule de Bodrum"]
+          ]
+        }
+      },
+      {
+        "h": "Retours matinaux et arrivées tardives",
+        "p": [
+          "Pour un vol très matinal, demandez la veille à votre hébergement ou à une station locale de Güllük d’organiser un taxi. En journée, vérifiez sur muttas.com.tr les passages des lignes MUTTAŞ 4-19 et 4-20.",
+          "La proximité de BJV par rapport à Bodrum (~36–37 km) fait de Güllük une base reposante avant ou après un vol décalé."
+        ]
+      }
+    ],
+    "faq": [
+      ["Combien de temps dure le trajet entre l’aéroport BJV et Güllük ?", "Environ 10 km, soit près de 15 minutes en voiture ou en taxi direct."],
+      ["Les navettes HAVAŞ et MUTTAŞ entrent-elles dans le centre de Güllük ?", "Non, elles déposent en général sur l’axe principal à Güllük Kavşağı, à environ 8 km du port."],
+      ["Les vols nationaux et internationaux arrivent-ils au même terminal ?", "Non, les terminaux domestique et international sont deux bâtiments séparés."],
+      ["À quelle distance de l’aéroport se trouve Kıyıkışlacık (Iasos) ?", "À 32 km par la route contournant le nord du golfe selon Port Iasos Marina."]
+    ]
+  },
+  "es": {
+    "slug": "traslado-aeropuerto-milas-bodrum-gulluk",
+    "title": "Traslado del aeropuerto de Milas–Bodrum (BJV) a Güllük",
+    "description": "Cómo ir del aeropuerto de Milas–Bodrum (BJV) a Güllük (~10 km): terminales nacional e internacional, taxi y parada de HAVAŞ/MUTTAŞ.",
+    "answer": "Güllük está a unos 10 km, unos 15 minutos por carretera, del aeropuerto de Milas–Bodrum (BJV). Conviene saber que los autobuses del aeropuerto (HAVAŞ y MUTTAŞ) siguen la carretera principal y paran en el cruce Güllük Kavşağı, a unos 8 km antes del centro portuario.",
+    "facts": [
+      ["Código del aeropuerto", "BJV / LTFE (abierto el 1 de abril de 1997)"],
+      ["Distancia a Güllük", "Unos 10 km · ~15 minutos"],
+      ["Terminales", "Edificios nacional e internacional separados"],
+      ["Ramal de acceso", "~8 km desde el cruce Güllük Kavşağı hasta el puerto"],
+      ["Pasajeros en 2025", "4.357.902 (2,54 M nacionales, 1,82 M internacionales)"]
+    ],
+    "sections": [
+      {
+        "h": "Terminales nacional e internacional en BJV",
+        "p": [
+          "Inaugurado el 1 de abril de 1997 y operado por TAV y DHMİ, el aeropuerto de Milas–Bodrum (BJV) separa sus edificios en vuelos nacionales (İç Hatlar) e internacionales (Dış Hatlar). En 2025 registró 4.357.902 pasajeros (2.540.757 nacionales y 1.817.145 internacionales).",
+          "Los autobuses lanzadera suelen salir ante la terminal nacional. Si llega en un vuelo internacional, confirme la parada de taxis o la recogida directamente al salir."
+        ]
+      },
+      {
+        "h": "Por qué el traslado directo facilita llegar a Güllük",
+        "p": [
+          "Un ramal de unos 8 km une el cruce Güllük Kavşağı en la autovía Milas–Bodrum con el puerto de Güllük. Como los autobuses HAVAŞ y MUTTAŞ siguen la vía rápida hacia Bodrum o Milas, normalmente paran en ese cruce y no bajan hasta el paseo marítimo.",
+          "Con equipaje o de noche, tomar un taxi directo o un traslado acordado evita esperar en el desvío y cubre los ~10 km en unos 15 minutos. Esta guía no indica tarifas fijas; consulte el cuadro oficial en la parada."
+        ],
+        "table": {
+          "caption": "Distancias aproximadas por carretera desde el aeropuerto Milas–Bodrum (BJV)",
+          "headers": ["Destino", "Distancia / tiempo aprox.", "Nota práctica"],
+          "rows": [
+            ["Centro de Güllük y Egesu Marina", "~10 km · ~15 min", "El taxi directo evita esperar trasbordo en el cruce"],
+            ["Centro de Milas", "~16 km", "Hacia el norte; opción habitual en llegadas nocturnas"],
+            ["Güvercinlik (Bodrum)", "~17 km · ~20 min", "Primera bahía costera en ruta hacia Bodrum"],
+            ["Kıyıkışlacık (Port Iasos)", "32 km", "Carretera rodeando el golfo (Port Iasos); barco estival desde Güllük"],
+            ["Centro de Bodrum", "~36–37 km", "Destino principal de las líneas HAVAŞ y MUTTAŞ"],
+            ["Yalıkavak", "~54 km", "Cruce de la península en coche o trasbordo"]
+          ]
+        }
+      },
+      {
+        "h": "Vuelos tempranos y regresos",
+        "p": [
+          "Para vuelos de madrugada desde Güllük, conviene encargar el taxi la víspera a través del alojamiento o la parada local. De día, consulte muttas.com.tr para ver las frecuencias de las líneas MUTTAŞ 4-19 y 4-20.",
+          "Frente a los ~36–37 km hasta el centro de Bodrum, la cercanía de Güllük resulta muy práctica en llegadas tardías."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿Cuánto se tarda del aeropuerto BJV a Güllük?", "Unos 15 minutos de trayecto directo en taxi o coche para unos 10 km."],
+      ["¿Los autobuses HAVAŞ o MUTTAŞ entran al centro de Güllük?", "No, suelen detenerse en el cruce Güllük Kavşağı de la carretera general, a unos 8 km del puerto."],
+      ["¿Las terminales nacional e internacional están juntas?", "No, son dos edificios separados; los autobuses del aeropuerto suelen partir de la terminal nacional."],
+      ["¿A qué distancia queda Kıyıkışlacık (Iasos) del aeropuerto?", "Según Port Iasos Marina, a 32 km por carretera bordeando el norte del golfo."]
+    ]
+  }
+}

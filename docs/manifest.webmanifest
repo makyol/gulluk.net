@@ -1,0 +1,15 @@
+{
+  "name": "Güllük.net · Milas, Muğla",
+  "short_name": "Güllük.net",
+  "start_url": "/tr/",
+  "display": "standalone",
+  "background_color": "#f2f7fc",
+  "theme_color": "#102653",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

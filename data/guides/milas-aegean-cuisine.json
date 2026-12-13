@@ -1,0 +1,586 @@
+{
+  "id": "milas-aegean-cuisine",
+  "category": "food-economy",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "thursday-market-olive-oil",
+    "seafood",
+    "gulluk-dalyan-lagoon",
+    "comakdag-milas-villages"
+  ],
+  "places": [
+    "persembe-pazari",
+    "doga-cafe-restaurant",
+    "berkhan-restaurant",
+    "gulluk-ata-restoran",
+    "lagun-meze-balik-bogazici"
+  ],
+  "sources": [
+    [
+      "Milas Zeytinyağı (Türk Patent Coğrafi İşaretler)",
+      "https://ci.turkpatent.gov.tr/cografi-isaretler/detay/38126"
+    ],
+    [
+      "Milas Yağlı Zeytini AB Tescili (AB Türkiye Delegasyonu)",
+      "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/ab-mu%C4%9Fla%E2%80%99n%C4%B1n-milas-ya%C4%9Fl%C4%B1-zeytinini-tan%C4%B1d%C4%B1_tr"
+    ],
+    [
+      "Milas Çaykama (Türkiye Turizm Ansiklopedisi)",
+      "https://turkiyeturizmansiklopedisi.com/milas-caykama"
+    ],
+    [
+      "Milas Tepsi Böreği (Türk Patent #38455)",
+      "https://ci.turkpatent.gov.tr/cografi-isaretler/detay/38455"
+    ],
+    [
+      "Milas Ekşili Köfte (Türk Patent #4862)",
+      "https://ci.turkpatent.gov.tr/cografi-isaretler/detay/4862"
+    ]
+  ],
+  "tr": {
+    "slug": "milas-mutfagi-ve-yoresel-lezzetler",
+    "title": "Milas mutfağı, coğrafi işaretli tatlar ve yerel ürünler",
+    "description": "Milas ve Muğla mutfağı: AB tescilli Milas zeytinyağı ve yağlı zeytini, Muğla çam balı, Milas çaykaması, tepsi böreği, ekşili köfte ve keşkek.",
+    "answer": "Güllük sofraları kıyı balıklarının yanında doğrudan Milas ve Muğla’nın coğrafi işaretli tarım mirasına yaslanır: AB menşe adı alan Milas Zeytinyağı (2020) ile Milas Yağlı Zeytini (2023), Türk Patent tescilli Muğla Çam Balı, otlu Milas Çaykaması, Milas Tepsi Böreği, Milas Ekşili Köfte ve düğün keşkeği bölgenin temel lezzetleridir.",
+    "facts": [
+      [
+        "AB Menşe Korumalı (PDO)",
+        "Milas Zeytinyağı (2020) ve Milas Yağlı Zeytini (2023)"
+      ],
+      [
+        "Türk Patent tescilleri",
+        "Muğla Çam Balı (#379), Tepsi Böreği (#395), Çaykama (#1211), Ekşili Köfte"
+      ],
+      [
+        "Ot çeşitleri",
+        "Köremen, iğnelik, gelincik, labada, dalgan ve ıspanak"
+      ],
+      [
+        "Ana zeytin cinsi",
+        "Kireçli yamaçlarda yetişen yerel Memecik zeytini"
+      ],
+      [
+        "Kıyı ürünleri",
+        "Güllük Dalyanı kefali, dalyan havyarı, levrek ve çipura"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "AB tescilli zeytin ürünleri ve Muğla çam balı",
+        "p": [
+          "Milas Ticaret ve Sanayi Odası verilerine göre ilçe genelinde yaklaşık 13,18 milyon zeytin ağacı bulunur. Yöre zeytinciliği Aralık 2020’de AB Menşe Adı (PDO-TR-2379) alan Milas Zeytinyağı ve Eylül 2023’te ikinci AB tescilini alan Milas Yağlı Zeytini ile Türkiye’de aynı ilçeden iki AB tescilli ürüne imza atmıştır.",
+          "Bu iki ürüne, 15 Ağustos 2018’de Türk Patent tarafından 379 numarayla tescillenen ve Milas Çekişke Zeytini ile birlikte Avrupa tescil sürecine giren Muğla Çam Balı eşlik eder."
+        ],
+        "table": {
+          "caption": "Güllük ve Milas çevresinde öne çıkan coğrafi işaretli ürünler",
+          "headers": [
+            "Ürün",
+            "Tescil / statü",
+            "Ayırt edici özelliği"
+          ],
+          "rows": [
+            [
+              "Milas Zeytinyağı",
+              "AB PDO (23 Aralık 2020)",
+              "Ağırlıkla sulanmayan kireçli arazideki Memecik zeytinlerinden"
+            ],
+            [
+              "Milas Yağlı Zeytini",
+              "AB PDO (Eylül 2023)",
+              "Çizilerek kurulan ve Memecik zeytinyağında saklanan siyah sofralık zeytin"
+            ],
+            [
+              "Muğla Çam Balı",
+              "Türk Patent #379 (2018)",
+              "Kızılçam ormanlarından salgı balı · AB başvuru sürecinde"
+            ],
+            [
+              "Milas Tepsi Böreği",
+              "Türk Patent #395",
+              "İnce açılmış el yufkası, yöresel otlar, çökelek peyniri ve zeytinyağı"
+            ],
+            [
+              "Milas Çaykaması",
+              "Türk Patent #1211 (2022)",
+              "Yufkasız, un–mısır unu bulamacıyla doğrudan tepsiye dökülen otlu börek"
+            ],
+            [
+              "Milas Ekşili Köfte",
+              "Türk Patent tescilli",
+              "Sulu köfteli, ekşili yöresel Milas tencere yemeği"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Milas Çaykaması, Tepsi Böreği ve yabani otlar",
+        "p": [
+          "Adı yöresel „çalkalama” sözcüğünden gelen Milas Çaykaması, Milas Tepsi Böreği ile sık karıştırılsa da ayrı coğrafi işaretlere sahiptir: Tepsi Böreği ince açılmış kat kat yufkalarla hazırlanırken, Çaykama’da has un, mısır unu, su ve tuzdan oluşan bulamaç kıvamında hamur yağlanmış tepsiye doğrudan yayılır.",
+          "İç harçta doğadan ve pazarlardan toplanan köremen, iğnelik, gelincik, sığırdili, labada, turna dili ve dalgan gibi yabani otlar ıspanak, pazı, dereotu ve kırktokmak/çökelek peyniriyle birleşir. Güllük Perşembe pazarı ve Milas Salı Pazarı mevsimlik bu otları görmek için en canlı duraklardır."
+        ]
+      },
+      {
+        "h": "Güllük kıyısında nereden denenir?",
+        "p": [
+          "Güllük içinde ev yemekleri ve gözleme için Doğa Cafe & Restaurant gibi merkez noktalar, sahilde balık ve meze için ise Berkhan Restaurant, Güllük Ata Restoran veya Boğaziçi’nde Lagün Meze Balık Restaurant sorulabilir. Çomakdağ köyüne çıkıldığında çaykama genellikle önceden siparişle yapılır.",
+          "Menüler sezona göre değiştiği için günlük tepsi yemeklerini ve balık çeşitlerini her zaman yerinde sormak en doğrusudur."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Milas Çaykaması ile Milas Tepsi Böreği arasındaki fark nedir?",
+        "Tepsi Böreği ince açılan yufkalarla katlanır; Çaykama ise un ve mısır unuyla hazırlanan bulamaç hamurun doğrudan tepsiye dökülmesiyle pişirilir."
+      ],
+      [
+        "Milas’ın hangi ürünleri AB coğrafi işaretine sahiptir?",
+        "Milas Zeytinyağı (2020) ve Milas Yağlı Zeytini (2023) AB Menşe Adı (PDO) tescillidir."
+      ],
+      [
+        "Güllük ve Milas yöresinin öne çıkan diğer yemekleri neler?",
+        "Milas Ekşili Köfte, geleneksel keşkek, yabani ot yemekleri, Güllük Dalyanı kefali ve dalyan havyarı sayılır."
+      ],
+      [
+        "Yabani otlar ve zeytin ürünleri hangi gün alınabilir?",
+        "Güllük’te perşembe günleri Gazhane Caddesi pazarı, Milas merkezde ise Salı Pazarı kurulur."
+      ]
+    ]
+  },
+  "en": {
+    "slug": "milas-cuisine-and-local-specialties",
+    "title": "Milas and Aegean cuisine: PDO olive oil, pastries and honey",
+    "description": "Milas and Güllük food culture: EU-PDO olive oil and table olives, Muğla pine honey, Milas Çaykama pastry, Tepsi Böreği and Ekşili Köfte.",
+    "answer": "Güllük dining pairs coastal lagoon fish with the Geographical Indication pantry of Milas district and Muğla Province: EU-protected Milas Zeytinyağı (2020) and Milas Yağlı Zeytini (2023), Turkish-registered Muğla pine honey, herb-filled Milas Çaykaması and Tepsi Böreği pastries, Ekşili Köfte and wedding keşkek.",
+    "facts": [
+      [
+        "EU PDO products",
+        "Milas Zeytinyağı (2020) & Milas Yağlı Zeytini (2023)"
+      ],
+      [
+        "Turkish Patent GIs",
+        "Muğla Çam Balı (#379), Tepsi Böreği (#395), Çaykama (#1211), Ekşili Köfte"
+      ],
+      [
+        "Wild Aegean greens",
+        "Köremen, iğnelik, poppy greens, sorrel (labada), stinging nettle"
+      ],
+      [
+        "Olive cultivar",
+        "Unirrigated local Memecik olives across ~13.18M district trees"
+      ],
+      [
+        "Lagoon seafood",
+        "Güllük Dalyanı grey mullet, sea bass, sea bream & mullet roe"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "EU-protected Milas olives and Muğla pine honey",
+        "p": [
+          "Across roughly 13.18 million olive trees in Milas district, local Memecik cultivation yielded Turkey's first olive oil with EU Protected Designation of Origin status (Milas Zeytinyağı, Dec 2020) and later Milas Yağlı Zeytini (Sep 2023), making Milas Turkey's first district with two EU-registered GI food products.",
+          "Alongside olives sits Muğla pine honey (Muğla Çam Balı), registered with Turkish Patent Designation of Origin No. 379 on 15 August 2018 and entering the EU GI pipeline alongside Milas Çekişke olives."
+        ],
+        "table": {
+          "caption": "Registered geographical-indication foods from Milas and Muğla",
+          "headers": [
+            "Specialty",
+            "GI registration",
+            "Defining ingredients & method"
+          ],
+          "rows": [
+            [
+              "Milas Zeytinyağı",
+              "EU PDO (23 Dec 2020)",
+              "Cold-pressed from local Memecik olives on mostly unirrigated hills"
+            ],
+            [
+              "Milas Yağlı Zeytini",
+              "EU PDO (Sep 2023)",
+              "Slit black Memecik table olives cured in Milas Memecik olive oil"
+            ],
+            [
+              "Muğla Çam Balı",
+              "Turkish Patent #379 (2018)",
+              "Pine honeydew honey from Muğla red pine forests"
+            ],
+            [
+              "Milas Tepsi Böreği",
+              "Turkish Patent #395",
+              "Layered hand-rolled yufka sheets with wild greens, çökelek & olive oil"
+            ],
+            [
+              "Milas Çaykaması",
+              "Turkish Patent #1211 (2022)",
+              "No rolled dough: wheat & cornmeal batter poured over wild greens"
+            ],
+            [
+              "Milas Ekşili Köfte",
+              "Turkish Patent GI",
+              "Traditional sour broth meatball dish of Milas households"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Milas Çaykaması vs Tepsi Böreği and wild greens",
+        "p": [
+          "Though often confused by visitors, Milas Çaykaması and Milas Tepsi Böreği hold separate geographical registrations. Tepsi Böreği layers thin hand-rolled yufka pastry, whereas Çaykama spreads a pourable batter of wheat flour, cornmeal, water and salt directly into an oiled pan.",
+          "Both celebrate Milas's rich wild-greens foraging tradition — blending gathered köremen, iğnelik, young poppy greens, labada (dock) and nettles with spinach, herbs and local çökelek or kırktokmak cheese, sold fresh on weekly market stalls in Güllük (Thursday) and Milas (Tuesday)."
+        ]
+      },
+      {
+        "h": "Where to look locally",
+        "p": [
+          "In Güllük centre, home-cooking cafés such as Doğa Cafe & Restaurant serve daytime flatbreads and seasonal dishes, while harbourfront dining such as Berkhan Restaurant, Güllük Ata Restoran and Lagün Meze Balık in Boğaziçi focus on seafood and meze.",
+          "Because daily trays and wild greens depend closely on the month, ask at the table what was cooked or harvested that day."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "What is the difference between Milas Çaykama and Milas Tepsi Böreği?",
+        "Tepsi Böreği uses hand-rolled layered yufka sheets, while Çaykama uses a pourable wheat-and-cornmeal batter spread straight in the tray."
+      ],
+      [
+        "Which Milas products carry European Union PDO protection?",
+        "Milas Zeytinyağı (olive oil, 2020) and Milas Yağlı Zeytini (oil-cured table olives, 2023)."
+      ],
+      [
+        "What other local specialties belong to Milas and Güllük?",
+        "Milas Ekşili Köfte, ceremonial keşkek, Muğla pine honey, foraged Aegean greens and Güllük lagoon mullet roe."
+      ],
+      [
+        "When are local olive oils and seasonal greens easiest to browse?",
+        "At Güllük's Thursday market on Gazhane Caddesi and Milas's Tuesday market."
+      ]
+    ]
+  },
+  "de": {
+    "slug": "kueche-von-milas-und-regionale-spezialitaeten",
+    "title": "Küche von Milas: Olivenöl (g.U.), Teigwaren und Pinienhonig",
+    "description": "Kulinarik in Güllük und Milas: EU-geschütztes Milas-Olivenöl & Tafeloliven, Muğla-Pinienhonig, Kräutergebäck Çaykama, Tepsi Böreği und Ekşili Köfte.",
+    "answer": "Die Küche von Güllük stützt sich neben Lagunenfisch direkt auf geschützte Erzeugnisse aus Milas und Muğla: das EU-g.U.-Olivenöl Milas Zeytinyağı (2020) und Milas Yağlı Zeytini (2023), Muğla-Pinienhonig, die Kräuterpasteten Çaykama und Tepsi Böreği sowie Milas Ekşili Köfte.",
+    "facts": [
+      [
+        "EU-Ursprungs­schutz (g.U.)",
+        "Milas Zeytinyağı (2020) & Milas Yağlı Zeytini (2023)"
+      ],
+      [
+        "Türkisches Patentamt",
+        "Muğla Çam Balı (#379), Tepsi Böreği (#395), Çaykama (#1211), Ekşili Köfte"
+      ],
+      [
+        "Wildkräuter",
+        "Köremen, İğnelik, junger Klatschmohn, Sauerampfer (Labada)"
+      ],
+      [
+        "Olivensorte",
+        "Lokale Memecik-Oliven von rund 13,18 Mio. Bäumen im Kreis"
+      ],
+      [
+        "Küstenküche",
+        "Meeräsche, Rogen (dalyan havyarı), Wolfsbarsch und Dorade"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "EU-geschützte Olivenprodukte und Muğla-Pinienhonig",
+        "p": [
+          "Mit rund 13,18 Millionen Olivenbäumen im Landkreis erhielt Milas im Dezember 2020 die erste türkische EU-Ursprungsbezeichnung für Olivenöl (Milas Zeytinyağı) und im September 2023 eine zweite EU-Eintragung für geschlitzte, in Memecik-Öl eingelegte Tafeloliven (Milas Yağlı Zeytini).",
+          "Ergänzt wird die Speisekammer durch Muğla-Pinienhonig (Muğla Çam Balı, seit 15. August 2018 unter Nr. 379 eingetragen), der gemeinsam mit Milas Çekişke-Oliven ebenfalls im EU-Verfahren steht."
+        ],
+        "table": {
+          "caption": "Geschützte Spezialitäten aus Milas und der Provinz Muğla",
+          "headers": [
+            "Produkt",
+            "Schutzstatus",
+            "Charakteristik & Zutaten"
+          ],
+          "rows": [
+            [
+              "Milas Zeytinyağı",
+              "EU g.U. (23. Dez. 2020)",
+              "Kaltgepresst aus unbewässerten Memecik-Hainen auf Kalkstein"
+            ],
+            [
+              "Milas Yağlı Zeytini",
+              "EU g.U. (Sept. 2023)",
+              "Geschlitzte schwarze Memecik-Tafeloliven in Memecik-Öl"
+            ],
+            [
+              "Muğla Çam Balı",
+              "Türk. Patent Nr. 379 (2018)",
+              "Wald- bzw. Pinienhonigtauhonig aus Rotkiefernbeständen"
+            ],
+            [
+              "Milas Tepsi Böreği",
+              "Türk. Patent Nr. 395",
+              "Dünn ausgezogener Yufka-Teig mit Wildkräutern und Çökelek"
+            ],
+            [
+              "Milas Çaykaması",
+              "Türk. Patent Nr. 1211 (2022)",
+              "Ohne Yufka: flüssiger Weizen-Maismehl-Teig um Kräuter & Käse"
+            ],
+            [
+              "Milas Ekşili Köfte",
+              "Türk. Patent (g.A.)",
+              "Säuerlich abgeschmecktes Fleischbällchen-Schmorgericht"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Milas Çaykama, Tepsi Böreği und Wildkräuter",
+        "p": [
+          "Obwohl oft verwechselt, tragen Milas Çaykaması und Milas Tepsi Böreği eigene Siegel: Während Tepsi Böreği aus dünn ausgerollten Yufka-Blättern geschichtet wird, verteilt man bei Çaykama einen flüssigen Rührteig aus Weizen- und Maismehl direkt in der eingeölten Backform.",
+          "Die Füllung kombiniert gesammelte Wildkräuter wie Köremen, İğnelik, Labada, Mohnblätter und Brennnessel mit Spinat und Kırktokmak- bzw. Çökelek-Käse – im Frühling reichlich auf dem Donnerstagsmarkt in Güllük und dem Dienstagsmarkt in Milas zu finden."
+        ]
+      },
+      {
+        "h": "Wo man vor Ort danach fragt",
+        "p": [
+          "Für Hausmannskost, Gözleme und Frühstück im Ort lohnt etwa das Doğa Cafe & Restaurant, während Lokale wie Berkhan Restaurant, Güllük Ata Restoran oder Lagün Meze Balık in Boğaziçi auf Fisch und Meze setzen. In Çomakdağ wird Çaykama meist auf Vorbestellung gebacken.",
+          "Da Tagesgerichte saisonal wechseln, empfiehlt es sich, direkt nach der Tagesauswahl zu fragen."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Worin unterscheiden sich Çaykama und Milas Tepsi Böreği?",
+        "Tepsi Böreği besteht aus geschichtetem, dünn ausgerolltem Yufka-Teig; Çaykama nutzt einen flüssigen Rührteig aus Weizen- und Maismehl ohne Ausrollen."
+      ],
+      [
+        "Welche Spezialitäten aus Milas tragen das EU-g.U.-Siegel?",
+        "Das Olivenöl Milas Zeytinyağı (2020) sowie die Tafeloliven Milas Yağlı Zeytini (2023)."
+      ],
+      [
+        "Welche regionalen Klassiker gibt es neben Fisch noch?",
+        "Milas Ekşili Köfte, festliches Keşkek, Muğla-Pinienhonig, Wildkräuterteller und Meeräschen-Rogen aus der Lagune."
+      ],
+      [
+        "Wann lohnt sich der Marktbesuch für Olivenöl und Kräuter?",
+        "Donnerstags auf dem Markt in Güllük (Gazhane Caddesi) und dienstags auf dem großen Markt in Milas."
+      ]
+    ]
+  },
+  "fr": {
+    "slug": "cuisine-de-milas-et-specialites-locales",
+    "title": "Cuisine de Milas et de l’Égée : huile d’olive AOP, börek et miel",
+    "description": "Gastronomie de Milas et Güllük : huile d’olive et olives AOP Milas Zeytinyağı, miel de pin de Muğla, pâtisseries Çaykama et Tepsi Böreği, herbes sauvages.",
+    "answer": "À Güllük, les poissons du golfe s’accompagnent du terroir labellisé de Milas et de Muğla : l’huile d’olive Milas Zeytinyağı (AOP UE 2020) et les olives Milas Yağlı Zeytini (AOP UE 2023), le miel de pin de Muğla, le gâteau salé aux herbes Çaykama, le Tepsi Böreği et les boulettes acidulées Ekşili Köfte.",
+    "facts": [
+      [
+        "AOP européennes",
+        "Milas Zeytinyağı (2020) et Milas Yağlı Zeytini (2023)"
+      ],
+      [
+        "Indications géogr. TR",
+        "Miel Muğla (#379), Tepsi Böreği (#395), Çaykama (#1211), Ekşili Köfte"
+      ],
+      [
+        "Herbes cueillies",
+        "Köremen, iğnelik, jeune coquelicot, oseille sauvage (labada)"
+      ],
+      [
+        "Variété locale",
+        "Oliviers Memecik (~13,18 millions d’arbres dans le district)"
+      ],
+      [
+        "Produits marins",
+        "Mulet, poutargue de lagune (dalyan havyarı), bar et daurade"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Oliviers de Milas sous AOP et miel de pin de Muğla",
+        "p": [
+          "Selon la Chambre de commerce de Milas, le district compte environ 13,18 millions d’oliviers. Pressée à partir d’olives Memecik poussant sur des coteaux calcaires peu irrigués, Milas Zeytinyağı obtint en décembre 2020 la première AOP européenne pour une huile d’olive turque, rejointe en septembre 2023 par les olives noires Milas Yağlı Zeytini.",
+          "À ces produits s’ajoute le miel de miellat de pin Muğla Çam Balı, enregistré auprès de l’Office turc sous le n° 379 depuis le 15 août 2018."
+        ],
+        "table": {
+          "caption": "Produits de terroir protégés de Milas et Muğla",
+          "headers": [
+            "Spécialité",
+            "Enregistrement",
+            "Ingrédients et préparation"
+          ],
+          "rows": [
+            [
+              "Milas Zeytinyağı",
+              "AOP UE (23 déc. 2020)",
+              "Huile vierge d’olives Memecik locales de coteaux calcaires"
+            ],
+            [
+              "Milas Yağlı Zeytini",
+              "AOP UE (sept. 2023)",
+              "Olives noires incisées conservées dans l’huile Memecik de Milas"
+            ],
+            [
+              "Muğla Çam Balı",
+              "IG Turquie n° 379 (2018)",
+              "Miel de miellat issu des pinèdes de pin rouge de Muğla"
+            ],
+            [
+              "Milas Tepsi Böreği",
+              "IG Turquie n° 395",
+              "Feuilles fines de pâte yufka aux herbes sauvages et fromage çökelek"
+            ],
+            [
+              "Milas Çaykaması",
+              "IG Turquie n° 1211 (2022)",
+              "Sans pâte feuilletée : appareil fluide blé/maïs coulé sur herbes"
+            ],
+            [
+              "Milas Ekşili Köfte",
+              "IG Turquie",
+              "Boulettes mijotées dans un bouillon acidulé traditionnel"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Çaykama, Tepsi Böreği et cueillette d’herbes sauvages",
+        "p": [
+          "Souvent confondus, le Milas Çaykaması et le Milas Tepsi Böreği possèdent chacun leur propre indication géographique : le Tepsi Böreği monte de fines feuilles de yufka étalées au rouleau, tandis que le Çaykama coule une pâte fluide de farine de blé et de maïs directement dans le plat huilé.",
+          "Les deux garnitures mêlent herbes sauvages de saison (köremen, iğnelik, jeunes pousses de coquelicot, oseille labada, ortie) à des épinards et du fromage local çökelek — abondants sur les marchés hebdomadaires du jeudi à Güllük et du mardi à Milas."
+        ]
+      },
+      {
+        "h": "Où goûter cette cuisine localement",
+        "p": [
+          "Dans le centre de Güllük, Doğa Cafe & Restaurant sert cuisine familiale et gözleme en journée, tandis que Berkhan Restaurant, Güllük Ata Restoran ou Lagün Meze Balık à Boğaziçi privilégient poissons et mezze. À Çomakdağ, le çaykama se commande à l’avance.",
+          "Les plats du jour évoluant selon les arrivages, demandez directement en salle ce qui vient d’être préparé."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Quelle différence entre le Milas Çaykama et le Tepsi Böreği ?",
+        "Le Tepsi Böreği superpose de fines feuilles de yufka étalées ; le Çaykama utilise une pâte liquide blé-maïs versée directement dans le moule."
+      ],
+      [
+        "Quels produits de Milas bénéficient d’une AOP européenne ?",
+        "L’huile d’olive Milas Zeytinyağı (2020) et les olives de table Milas Yağlı Zeytini (2023)."
+      ],
+      [
+        "Quelles autres spécialités locales découvrir ?",
+        "Le Milas Ekşili Köfte, le keşkek de fête, le miel de pin de Muğla, les herbes sautées et la poutargue de lagune."
+      ],
+      [
+        "Quel jour trouver herbes fraîches et huile d’olive au marché ?",
+        "Le jeudi matin sur Gazhane Caddesi à Güllük, ou le mardi sur le marché de Milas."
+      ]
+    ]
+  },
+  "es": {
+    "slug": "cocina-de-milas-y-especialidades-locales",
+    "title": "Cocina de Milas y el Egeo: aceite DOP, pasteles salados y miel",
+    "description": "Gastronomía de Milas y Güllük: aceite de oliva y aceitunas con DOP europea, miel de pino de Muğla, Milas Çaykama, Tepsi Böreği y Ekşili Köfte.",
+    "answer": "La mesa de Güllük une el pescado de laguna con la despensa protegida de Milas y Muğla: el aceite Milas Zeytinyağı (DOP UE 2020), las aceitunas Milas Yağlı Zeytini (DOP UE 2023), la miel de pino de Muğla, las tortas de hierbas Çaykama y Tepsi Böreği y el guiso Ekşili Köfte.",
+    "facts": [
+      [
+        "DOP de la Unión Europea",
+        "Milas Zeytinyağı (2020) y Milas Yağlı Zeytini (2023)"
+      ],
+      [
+        "Sellos turcos (IG)",
+        "Miel Muğla (#379), Tepsi Böreği (#395), Çaykama (#1211), Ekşili Köfte"
+      ],
+      [
+        "Hierbas silvestres",
+        "Köremen, iğnelik, amapola tierna, acedera (labada), espinaca"
+      ],
+      [
+        "Variedad de oliva",
+        "Olivos Memecik (~13,18 millones de árboles en Milas)"
+      ],
+      [
+        "Despensa marina",
+        "Mújol, huevas curadas (dalyan havyarı), lubina y dorada"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Aceite de oliva DOP Milas y miel de pino de Muğla",
+        "p": [
+          "Según la Cámara de Comercio de Milas, el distrito reúne unos 13,18 millones de olivos. En diciembre de 2020, Milas Zeytinyağı — prensado de aceituna Memecik de laderas calcáreas — se convirtió en el primer aceite turco con DOP europea, seguido en septiembre de 2023 por las aceitunas Milas Yağlı Zeytini.",
+          "Completa esta despensa la miel de pino de Muğla (Muğla Çam Balı), con Indicación Geográfica turca n.º 379 desde el 15 de agosto de 2018."
+        ],
+        "table": {
+          "caption": "Productos con Indicación Geográfica de Milas y Muğla",
+          "headers": [
+            "Especialidad",
+            "Registro",
+            "Ingredientes y elaboración"
+          ],
+          "rows": [
+            [
+              "Milas Zeytinyağı",
+              "DOP UE (23 dic 2020)",
+              "Aceite virgen de aceituna Memecik de olivares en secano"
+            ],
+            [
+              "Milas Yağlı Zeytini",
+              "DOP UE (sep 2023)",
+              "Aceitunas negras rajadas curadas en aceite Memecik de Milas"
+            ],
+            [
+              "Muğla Çam Balı",
+              "IG Turquía n.º 379 (2018)",
+              "Miel de mielato procedente de pinares de pino rojo"
+            ],
+            [
+              "Milas Tepsi Böreği",
+              "IG Turquía n.º 395",
+              "Capas finas de masa yufka con hierbas silvestres y queso çökelek"
+            ],
+            [
+              "Milas Çaykaması",
+              "IG Turquía n.º 1211 (2022)",
+              "Sin yufka: masa líquida de trigo y maíz vertida sobre hierbas"
+            ],
+            [
+              "Milas Ekşili Köfte",
+              "IG Turquía",
+              "Albóndigas tradicionales guisadas en caldo acidulado"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Milas Çaykama frente a Tepsi Böreği y hierbas de campo",
+        "p": [
+          "Aunque suelen confundirse, Milas Çaykaması y Milas Tepsi Böreği tienen registros distintos: Tepsi Böreği emplea láminas finas de masa yufka estiradas a mano, mientras el Çaykama vierte directamente en la bandeja engrasada una masa fluida de harina de trigo, harina de maíz, agua y sal.",
+          "El relleno combina hierbas recolectadas en el campo (köremen, iğnelik, amapola tierna, labada, ortiga) con espinaca y queso local çökelek — productos habituales los jueves en Güllük y los martes en Milas."
+        ]
+      },
+      {
+        "h": "Dónde probar platos caseros en la zona",
+        "p": [
+          "En el centro de Güllük, locales como Doğa Cafe & Restaurant sirven comida casera y gözleme de día, mientras restaurantes como Berkhan Restaurant, Güllük Ata Restoran o Lagün Meze Balık en Boğaziçi se enfocan en pescado y mezze. En Çomakdağ, el çaykama suele encargarse con antelación.",
+          "Como los platos varían con la temporada, conviene preguntar cada día por las cazuelas y hierbas recién hechas."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "¿En qué se diferencian el Milas Çaykama y el Tepsi Böreği?",
+        "El Tepsi Böreği lleva láminas finas de yufka estirada; el Çaykama usa una masa líquida de trigo y maíz vertida en el molde."
+      ],
+      [
+        "¿Qué alimentos de Milas cuentan con DOP de la Unión Europea?",
+        "El aceite de oliva Milas Zeytinyağı (2020) y las aceitunas de mesa Milas Yağlı Zeytini (2023)."
+      ],
+      [
+        "¿Qué otras especialidades locales destacan además del pescado?",
+        "Milas Ekşili Köfte, keşkek ceremonial, miel de pino de Muğla, hierbas silvestres y huevas de mújol del dalyan."
+      ],
+      [
+        "¿Cuándo comprar hierbas silvestres y aceite local en el mercado?",
+        "Los jueves en Gazhane Caddesi en Güllük, o los martes en el gran mercado semanal de Milas."
+      ]
+    ]
+  }
+}

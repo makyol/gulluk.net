@@ -5,11 +5,33 @@
     "headline": "Güllük",
     "intro": "Balıkçı tekneleri, taş depolar ve körfezin öte yakasında Iasos. Güllük, Muğla’nın Milas ilçesine bağlı bir balıkçı limanı mahallesi. Güllük Körfezi’nin eski adı Mandalya.",
     "art": "Ege’de bir balıkçı limanı illüstrasyonu",
-    "nav": ["Yeme içme", "Konaklama", "Gezilecek yerler", "İşletmeler"],
+    "nav": [
+      "Yeme içme",
+      "Konaklama",
+      "Gezilecek yerler",
+      "İşletmeler"
+    ],
     "trip": "Iasos’a tekneyle",
-    "quick": ["Havalimanından yaklaşık 15 dk", "Perşembe pazarı", "Mayıs–ekim"],
+    "quick": [
+      "Havalimanından yaklaşık 15 dk",
+      "Perşembe pazarı",
+      "Mayıs–ekim"
+    ],
     "travelTitle": "Körfeze gel",
-    "travel": [["10 km · 15 dk", "Milas-Bodrum Havalimanı"], ["42 km · 40 dk", "Bodrum merkez"], ["24 km", "Milas merkez"]],
+    "travel": [
+      [
+        "10 km · 15 dk",
+        "Milas-Bodrum Havalimanı"
+      ],
+      [
+        "42 km · 40 dk",
+        "Bodrum merkez"
+      ],
+      [
+        "24 km",
+        "Milas merkez"
+      ]
+    ],
     "travelNote": "Mesafeler ve süreler yaklaşık. Güllük idari olarak Milas’a bağlıdır.",
     "season": "Tekne ve plaj sezonu mayıstan ekime. Liman yıl boyunca çalışır. Perşembe pazarı Gazhane Caddesi’nde kurulur.",
     "boatTitle": "Körfezin karşısında Iasos",
@@ -47,7 +69,12 @@
       "marina": "Güllük ve Kıyıkışlacık tarafındaki marinalar Milas-Bodrum Havalimanı’na yaklaşık 10 km veya yarım saatlik körfez çevresi mesafesindedir.",
       "village": "Kıyıkışlacık, Güllük’ün karşı kıyısında Iasos kalıntılarıyla iç içe küçük bir balıkçı köyüdür.",
       "wetland": "Boğaziçi’ndeki Tuzla Sulak Alanı göçmen kuşların, özellikle kış aylarında flamingoların uğrak yeridir.",
-      "canyon": "Gökçeler Kanyonu’ndaki İncirliin Mağarası, Milas ile havalimanı arasında yaklaşık 155 metrelik yürüyüş yoluyla gezilebilen koruma altındaki bir mağaradır."
+      "canyon": "Gökçeler Kanyonu’ndaki İncirliin Mağarası, Milas ile havalimanı arasında yaklaşık 155 metrelik yürüyüş yoluyla gezilebilen koruma altındaki bir mağaradır.",
+      "museum": "Milas Hisarbaşı’ndaki Milas Müzesi ilçe genelindeki arkeolojik buluntuları sergiler; ziyaret öncesi saatleri muze.gov.tr adresinden kontrol edin.",
+      "euromos": "Milas’ın yaklaşık 12 km kuzeybatısındaki Euromos’ta Hadrianus dönemine ait Zeus Lepsinos Tapınağı’nın 16 sütunu ayaktadır.",
+      "labraunda": "Ortaköy yakınında dağlık teraslar üzerine kurulu Labraunda, Hekatomnos hanedanının Zeus Labraundos kutsal alanıdır.",
+      "becin": "Milas’ın 5 km güneyindeki Beçin Ortaçağ Kenti ve Kalesi, UNESCO Dünya Mirası Geçici Listesi’nde yer alır ve 1375 tarihli Ahmet Gazi Medresesi’ni barındırır.",
+      "bafa": "Bafa Gölü Tabiat Parkı ve kıyısındaki Kapıkırı köyü, antik Latmos Herakleia’sı kalıntıları ve yürüyüş patikalarıyla tanınır."
     }
   },
   "en": {
@@ -56,11 +83,33 @@
     "headline": "Güllük",
     "intro": "Fishing boats, stone warehouses and Iasos across the water. Güllük is a fishing-harbor neighborhood of Milas, Muğla, on the Gulf of Güllük, once known as Mandalya.",
     "art": "Illustration of an Aegean fishing harbor",
-    "nav": ["Eat", "Stay", "Explore", "For businesses"],
+    "nav": [
+      "Eat",
+      "Stay",
+      "Explore",
+      "For businesses"
+    ],
     "trip": "Take the boat to Iasos",
-    "quick": ["About 15 min from the airport", "Thursday market", "May–October"],
+    "quick": [
+      "About 15 min from the airport",
+      "Thursday market",
+      "May–October"
+    ],
     "travelTitle": "Getting to Güllük",
-    "travel": [["10 km · 15 min", "Milas-Bodrum Airport"], ["42 km · 40 min", "Central Bodrum"], ["24 km", "Central Milas"]],
+    "travel": [
+      [
+        "10 km · 15 min",
+        "Milas-Bodrum Airport"
+      ],
+      [
+        "42 km · 40 min",
+        "Central Bodrum"
+      ],
+      [
+        "24 km",
+        "Central Milas"
+      ]
+    ],
     "travelNote": "Distances and times are approximate. Güllük belongs to the district of Milas.",
     "season": "Boat and beach season runs from May through October. The harbor works year-round. The Thursday market takes place on Gazhane Caddesi.",
     "boatTitle": "Across the gulf to Iasos",
@@ -98,7 +147,12 @@
       "marina": "The marinas on the Güllük and Kıyıkışlacık sides of the gulf lie roughly 10 km from Milas-Bodrum Airport or across the sheltered cove.",
       "village": "Kıyıkışlacık is a small fishing village built beside the ruins of ancient Iasos across the gulf from Güllük.",
       "wetland": "Tuzla Wetland near Boğaziçi is an Important Bird Area where migratory birds and winter flamingos gather.",
-      "canyon": "İncirliin Cave inside Gökçeler Canyon offers a 155-metre protected walkway in the valley roughly 10 km from the airport."
+      "canyon": "İncirliin Cave inside Gökçeler Canyon offers a 155-metre protected walkway in the valley roughly 10 km from the airport.",
+      "museum": "Milas Museum in Hisarbaşı displays archaeological finds from across the district; check current opening hours on muze.gov.tr.",
+      "euromos": "Roughly 12 km northwest of Milas, Euromos preserves 16 standing columns of the Hadrianic Temple of Zeus Lepsinos.",
+      "labraunda": "Built on mountain terraces near Ortaköy, Labraunda served as the Hecatomnid dynasty's sanctuary of Zeus Labraundos.",
+      "becin": "Five kilometres south of Milas, the medieval city and citadel of Beçin is on UNESCO's Tentative List and holds the 1375 Ahmet Gazi Madrasa.",
+      "bafa": "Lake Bafa Nature Park and lakeside Kapıkırı village combine ancient Heraclea by Latmus with mountain and lakeshore walking trails."
     }
   },
   "de": {
@@ -107,11 +161,33 @@
     "headline": "Güllük",
     "intro": "Fischerboote, steinerne Lagerhäuser und Iasos am anderen Ufer. Güllük ist ein Viertel mit Fischereihafen im Landkreis Milas, Muğla. Der Golf von Güllük hieß früher Mandalya.",
     "art": "Illustration eines ägäischen Fischereihafens",
-    "nav": ["Essen", "Übernachten", "Entdecken", "Für Betriebe"],
+    "nav": [
+      "Essen",
+      "Übernachten",
+      "Entdecken",
+      "Für Betriebe"
+    ],
     "trip": "Mit dem Boot nach Iasos",
-    "quick": ["Etwa 15 Min. vom Flughafen", "Donnerstagsmarkt", "Mai bis Oktober"],
+    "quick": [
+      "Etwa 15 Min. vom Flughafen",
+      "Donnerstagsmarkt",
+      "Mai bis Oktober"
+    ],
     "travelTitle": "Anreise nach Güllük",
-    "travel": [["10 km · 15 Min.", "Flughafen Milas-Bodrum"], ["42 km · 40 Min.", "Zentrum von Bodrum"], ["24 km", "Zentrum von Milas"]],
+    "travel": [
+      [
+        "10 km · 15 Min.",
+        "Flughafen Milas-Bodrum"
+      ],
+      [
+        "42 km · 40 Min.",
+        "Zentrum von Bodrum"
+      ],
+      [
+        "24 km",
+        "Zentrum von Milas"
+      ]
+    ],
     "travelNote": "Entfernungen und Fahrzeiten sind ungefähre Angaben. Güllük gehört zum Landkreis Milas.",
     "season": "Die Boots- und Strandsaison dauert von Mai bis Oktober. Der Hafen ist das ganze Jahr in Betrieb. Der Donnerstagsmarkt findet in der Gazhane Caddesi statt.",
     "boatTitle": "Über den Golf nach Iasos",
@@ -149,7 +225,12 @@
       "marina": "Die Marinas auf der Seite von Güllük und Kıyıkışlacık liegen rund 10 km vom Flughafen Milas-Bodrum entfernt beziehungsweise in einer geschützten Bucht.",
       "village": "Kıyıkışlacık ist ein kleines Fischerdorf direkt bei den Ruinen des antiken Iasos auf der anderen Seite des Golfs.",
       "wetland": "Das Tuzla-Feuchtgebiet bei Boğaziçi ist ein wichtiges Vogelschutzgebiet, in dem im Winter zahlreiche Zugvögel und Flamingos rasten.",
-      "canyon": "Die İncirliin-Höhle in der Gökçeler-Schlucht bietet einen 155 Meter langen, geschützten Besucherweg rund 10 km vom Flughafen entfernt."
+      "canyon": "Die İncirliin-Höhle in der Gökçeler-Schlucht bietet einen 155 Meter langen, geschützten Besucherweg rund 10 km vom Flughafen entfernt.",
+      "museum": "Das Museum von Milas im Viertel Hisarbaşı zeigt archäologische Funde aus dem Landkreis; Öffnungszeiten vorab auf muze.gov.tr prüfen.",
+      "euromos": "Rund 12 km nordwestlich von Milas stehen in Euromos noch 16 Säulen des hadrianischen Tempels des Zeus Lepsinos.",
+      "labraunda": "Auf Bergterrassen bei Ortaköy gelegen, diente Labraunda den Hekatomniden als Heiligtum des Zeus Labraundos.",
+      "becin": "Fünf Kilometer südlich von Milas steht die mittelalterliche Stadt Beçin mit der Ahmet-Gazi-Medrese von 1375 auf der UNESCO-Tentativliste.",
+      "bafa": "Der Naturpark Bafa-See und das Dorf Kapıkırı verbinden die Ruinen von Herakleia am Latmos mit Wanderwegen am Ufer und im Bergland."
     }
   }
 }
