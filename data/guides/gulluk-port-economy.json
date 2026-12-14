@@ -1,0 +1,381 @@
+{
+  "id": "gulluk-port-economy",
+  "category": "food-economy",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "winter-and-living",
+    "marina-sailing-gulets",
+    "gulluk-dalyan-lagoon",
+    "gulluk-or-bodrum"
+  ],
+  "places": [
+    "iskele-ve-tas-depolar",
+    "egesu-gulluk-marina",
+    "belediye-cay-bahcesi",
+    "sahil-aparts-gulluk"
+  ],
+  "sources": [
+    [
+      "Port of Güllük (Resmi Liman Sitesi)",
+      "https://portofgulluk.com/"
+    ],
+    [
+      "Güllük, Milas (Vikipedi)",
+      "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"
+    ],
+    [
+      "Güllük (Wikipedia)",
+      "https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk"
+    ],
+    [
+      "Port of Güllük TRGUL (MarineRadar)",
+      "https://www.marineradar.com/port/TRGUL"
+    ]
+  ],
+  "tr": {
+    "slug": "gulluk-limani-ve-ekonomisi",
+    "title": "Güllük Limanı, ticaret gemileri ve yerel ekonomi",
+    "description": "Güllük neden yıl boyu canlıdır? Boksit ve feldspat ihraç eden Güllük Limanı (TRGUL), dalyan ve kıyı balıkçılığı, marinalar ve ekonomi.",
+    "answer": "Bodrum yarımadasındaki sezonluk tatil beldelerinin aksine Güllük, yalnızca turizmle değil çevre madenlerden gelen boksit ve feldspatın ihraç edildiği ticari Güllük Limanı (TRGUL), kıyı/dalyan balıkçılığı, su ürünleri yetiştiriciliği ve yat marinalarıyla yılın on iki ayı işleyen çok katmanlı bir liman yerleşimidir.",
+    "facts": [
+      [
+        "Liman kodu",
+        "TRGUL (Port of Güllük · 50.000 DWT’ye kadar gemiler)"
+      ],
+      [
+        "Ana dökme yükler",
+        "Milas/Çine havzası feldspatı ve boksit"
+      ],
+      [
+        "Diğer yük türleri",
+        "Kuvars, kalsit, zımpara taşı, mermer ve genel kargo"
+      ],
+      [
+        "Deniz geçim kaynakları",
+        "Güllük Dalyanı, kıyı balıkçılığı, körfez balık çiftlikleri"
+      ],
+      [
+        "Tarihî kök",
+        "Osmanlı iskelesi ve limandaki eski taş depolar"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Boksit ve feldspat ihracatının Ege’deki kapısı",
+        "p": [
+          "Türkçe Vikipedi ve liman kayıtlarının aktardığı üzere Güllük’ü çevredeki pek çok koydan ayıran temel özellik, yıl boyunca aktif çalışan ticari yük limanıdır. Güllük ve Milas–Çine havzalarındaki ocaklardan çıkan sodyumlu feldspat ve alüminyum cevheri boksit başta olmak üzere kuvars, kalsit, zımpara taşı ve mermer ürünleri bu limandan gemilere yüklenir.",
+          "Port of Güllük işletme verileri ve denizcilik kayıtları (TRGUL), limanın yaklaşık 50.000 DWT’ye kadar dökme ve genel yük gemilerine yanaşma olanağı sunduğunu belirtir. Bu nedenle yazın tatil teknelerinin yanı sıra körfezde açıkta veya rıhtımda bekleyen yük gemileri de görülür."
+        ]
+      },
+      {
+        "h": "Balıkçılık, su ürünleri ve yatçılıkla yan yana yaşam",
+        "p": [
+          "Ticaret rıhtımının yanında Güllük’ün geleneksel kimliğini kıyı balıkçıları, Sarıçay ağzındaki ~800 hektarlık Güllük Dalyanı kooperatifi ve körfez koylarındaki kültür balıkçılığı kafesleri taşır. Öte yandan Türkçe Vikipedi’ye göre Bodrum çevresindeki ahşap gulet yapımı da geçmişte Güllük’te başlamıştır.",
+          "Bugün güneybatı uçtaki 350 kapasiteli Egesu Güllük Marina ile karşı kıyıdaki 150 kapasiteli Port Iasos Marina yat turizmini temsil eder; eski taş depo binaları ise iskele çevresinde restoran ve kafe işlevi görerek liman geçmişini günlük yaşama bağlar."
+        ]
+      },
+      {
+        "h": "Ziyaretçiler günlük hayatta ne görür?",
+        "p": [
+          "Çalışan bir liman kasabasına gelen ziyaretçiler, Milas–Bodrum karayolundan liman yönüne inen maden kamyonlarını ve rıhtımda yükleme yapan dökme yük gemilerini fark edebilir. Bunun karşılığında Güllük kışın bütünüyle kepenk kapatmaz; fırınlar, marketler, otobüs hatları (MUTTAŞ 4-19 ve 4-20) ve balıkçı kahveleri yıl boyu açık kalır.",
+          "Yazlık gezi tekneleri ile Iasos deniz otobüsü ise merkez iskeleden ayrılan ayrı bir yolcu düzeniyle çalışır."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Güllük Limanı’ndan hangi ürünler ihraç edilir?",
+        "Çevre bölgeden çıkarılan feldspat ve boksit başta olmak üzere dökme mineraller ile genel kargo yüklenir."
+      ],
+      [
+        "Güllük yalnızca turistik bir kasaba mıdır?",
+        "Hayır; ticari liman faaliyeti, dalyan ve kıyı balıkçılığı, su ürünleri ve yat marinalarıyla yıl boyu çalışan karma bir ekonomiye sahiptir."
+      ],
+      [
+        "Liman kış aylarında da açık mı?",
+        "Evet, ticari gemi trafiği, balıkçılık ve ilçe içi belediye otobüsleri yıl boyunca sürer."
+      ],
+      [
+        "Limandaki eski taş depolar ne amaçla yapılmıştı?",
+        "Küllük döneminde Osmanlı ticaret iskelesine ait depo yapılarıydı; bugün dükkân ve restoran olarak kullanılmaktadır."
+      ]
+    ]
+  },
+  "en": {
+    "slug": "gulluk-commercial-port-and-working-harbour",
+    "title": "Güllük commercial port, minerals and working harbour economy",
+    "description": "Why Güllük stays active year-round: Port of Güllük (TRGUL) exporting regional feldspar & bauxite, dalyan lagoon fishing, aquaculture and marinas.",
+    "answer": "Unlike purely seasonal beach resorts on the Bodrum Peninsula, Güllük stays busy all twelve months as a working coastal town. Alongside coastal and lagoon (dalyan) fishing, fish farming and yacht marinas, Port of Güllük (UN/LOCODE TRGUL) serves as a year-round bulk shipping gateway for regional bauxite and feldspar.",
+    "facts": [
+      [
+        "Port UN/LOCODE",
+        "TRGUL (Port of Güllük · vessels up to 50,000 DWT)"
+      ],
+      [
+        "Primary exports",
+        "Regional sodium feldspar (Milas/Çine basin) & bauxite"
+      ],
+      [
+        "Other cargoes",
+        "Quartz, calcite, emery stone, marble & general cargo"
+      ],
+      [
+        "Marine livelihoods",
+        "Coastal boats, Güllük Lagoon dalyan & bay fish farms"
+      ],
+      [
+        "Harbour heritage",
+        "Ottoman-era stone warehouses & wooden gulet roots"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Shipping bauxite and feldspar to the Aegean and beyond",
+        "p": [
+          "Both Turkish and English geographical summaries highlight commercial shipping as a cornerstone of Güllük's economy. Bulk minerals quarried inland across the Milas and Aydın–Çine basins — led by ceramic-grade sodium feldspar and bauxite, alongside quartz, calcite, emery and marble — move down highway corridors to Güllük's commercial terminal.",
+          "Maritime registries list Port of Güllük (TRGUL) as handling bulk and general cargo ships up to roughly 50,000 DWT, so freighters moored at the loading jetty or awaiting berths offshore are a normal year-round sight on the bay."
+        ]
+      },
+      {
+        "h": "Balancing fishing, aquaculture, marinas and stone warehouses",
+        "p": [
+          "Working cargo shares the gulf with traditional fishing skiffs, the Güllük Fisheries Cooperative operating the ~800-hectare Sarıçay lagoon (dalyan), and sea-bream/sea-bass aquaculture cages in sheltered eastern coves — a mix that has also prompted ongoing environmental scrutiny around gulf waters.",
+          "Meanwhile, 350-berth Egesu Güllük Marina anchors yacht traffic at the southwest end of town, while old harbour stone warehouses — dating back to Küllük's merchant-pier days — now house restaurants and shops."
+        ]
+      },
+      {
+        "h": "What visitors notice on the waterfront",
+        "p": [
+          "Because Güllük earns its living from shipping and fishing rather than resort hotels alone, visitors see freighters in the distance and mineral lorries along approach roads, yet benefit from bakeries, pharmacies, markets and daily MUTTAŞ buses running reliably even in winter.",
+          "Passenger boats — summer excursion craft and the seasonal MUTTAŞ 0-4 crossing to Iasos — operate cleanly from the separate central town pier."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "What cargo is shipped from Güllük Commercial Port?",
+        "Mainly regional bulk minerals — especially feldspar and bauxite — alongside quartz, calcite, marble and general cargo."
+      ],
+      [
+        "Does Güllük depend only on summer tourism?",
+        "No. Commercial bulk shipping, lagoon and coastal fishing, aquaculture and marinas keep town active throughout all seasons."
+      ],
+      [
+        "Can large cargo vessels dock at Güllük?",
+        "Maritime listings record Port of Güllük (TRGUL) accommodating bulk and general cargo vessels up to 50,000 DWT."
+      ],
+      [
+        "Do ferries and excursion boats leave from the cargo terminal?",
+        "No. Passenger boats use the central town pier beside the municipal tea garden, separate from the freight quay."
+      ]
+    ]
+  },
+  "de": {
+    "slug": "handelshafen-von-gulluk-und-wirtschaft",
+    "title": "Handelshafen von Güllük: Rohstoffe, Fischerei und Wirtschaft",
+    "description": "Warum Güllük ganzjährig aktiv bleibt: Handelshafen (TRGUL) für Feldspat- und Bauxitexport, Lagunenfischerei, Aquakultur, Marinas und Tourismus.",
+    "answer": "Anders als reine Saisonorte auf der Bodrum-Halbinsel lebt Güllük zwölf Monate im Jahr vom Meer: Neben Küsten- und Lagunenfischerei, Fischzucht und Yachthäfen arbeitet der Handelshafen Port of Güllük (TRGUL) ganzjährig als Umschlagplatz für regionalen Feldspat und Bauxit.",
+    "facts": [
+      [
+        "Hafencode",
+        "TRGUL (Port of Güllük · Schiffe bis 50.000 DWT)"
+      ],
+      [
+        "Hauptfracht",
+        "Natriumfeldspat (Becken Milas/Çine) und Bauxit"
+      ],
+      [
+        "Weitere Güter",
+        "Quarz, Kalzit, Schmirgel, Marmor und Stückgut"
+      ],
+      [
+        "Meereswirtschaft",
+        "Küstenfischer, Lagune (Dalyan) und Fischfarmen im Golf"
+      ],
+      [
+        "Hafenerbe",
+        "Steinerne Lagerhäuser & Ursprung des regionalen Gulet-Baus"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Umschlaghafen für Feldspat und Bauxit",
+        "p": [
+          "In enzyklopädischen Quellen wird der Güterumschlag neben Fischerei und Tourismus als prägender Wirtschaftszweig von Güllük genannt. Mineralien aus dem Umland von Milas und Çine — insbesondere Natriumfeldspat für die Keramikindustrie und Bauxit sowie Quarz, Kalzit, Schmirgel und Marmor — gelangen über die Straße zum Güterpier.",
+          "Seehafendaten führen Port of Güllük (TRGUL) für Schütt- und Stückgutschiffe bis etwa 50.000 DWT, weshalb auf der Bucht ganzjährig Frachtschiffe vor Anker oder am Kai zu sehen sind."
+        ]
+      },
+      {
+        "h": "Zusammenspiel mit Fischerei, Lagune und Yachthäfen",
+        "p": [
+          "Neben der Frachtschifffahrt prägen kleine Fischerboote, die Genossenschaft am ~800 Hektar großen Güllük Dalyanı sowie Fischzuchtkäfige in östlichen Buchten (die auch Umweltdebatten begleiten) das Küstengewässer.",
+          "Am südwestlichen Ortsrand ergänzt die Egesu Güllük Marina (350 Plätze) das maritime Bild, während in den alten steinernen Lagerhäusern der Küllük-Zeit heute Lokale und Geschäfte untergebracht sind."
+        ]
+      },
+      {
+        "h": "Was das für Reisende vor Ort bedeutet",
+        "p": [
+          "Gäste begegnen keinem reinen Feriendorf, sondern einem echten Arbeitshafen mit Frachtern am Horizont und Lkw-Verkehr entlang der Zufahrt. Der Vorteil liegt in einer stabilen Infrastruktur mit Bäckereien, Apotheken und täglichen MUTTAŞ-Bussen zu jeder Jahreszeit.",
+          "Ausflugsboote und die Sommerfähre nach Iasos verkehren getrennt vom Frachtterminal direkt vom zentralen Anleger beim Teegarten."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Was wird im Handelshafen von Güllük verladen?",
+        "Vor allem regional abgebauter Feldspat und Bauxit sowie Quarz, Kalzit, Marmor und Stückgut."
+      ],
+      [
+        "Ist Güllük ausschließlich vom Sommertourismus abhängig?",
+        "Nein. Frachthafen, Lagunen- und Küstenfischerei, Aquakultur sowie zwei Marinas tragen die Wirtschaft das ganze Jahr."
+      ],
+      [
+        "Bis zu welcher Größe laufen Schiffe den Hafen an?",
+        "Der Hafen TRGUL ist laut maritimen Verzeichnissen für Schiffe bis 50.000 DWT ausgelegt."
+      ],
+      [
+        "Legen Ausflugsboote am Frachtkai ab?",
+        "Nein, Ausflugsboote und das Iasos-Boot starten am zentralen Personenanleger beim städtischen Teegarten."
+      ]
+    ]
+  },
+  "fr": {
+    "slug": "port-commercial-de-gulluk-et-economie",
+    "title": "Port commercial de Güllük, minerais et économie maritime",
+    "description": "Pourquoi Güllük reste actif toute l’année : port de charge (TRGUL) exportant feldspath et bauxite, pêche en lagune, aquaculture, marinas et histoire.",
+    "answer": "À la différence des stations saisonnières voisines de Bodrum, Güllük reste actif toute l’année comme port de travail : aux pêcheurs côtiers, à la lagune (dalyan), à l’aquaculture et aux marinas s’ajoute le port commercial de Güllük (TRGUL) qui exporte la bauxite et le feldspath de la région.",
+    "facts": [
+      [
+        "Code portuaire",
+        "TRGUL (Port of Güllük · navires jusqu’à 50 000 TPL)"
+      ],
+      [
+        "Principaux chargements",
+        "Feldspath sodique (bassin Milas/Çine) et bauxite"
+      ],
+      [
+        "Autres cargaisons",
+        "Quartz, calcite, émeri, marbre et vracs divers"
+      ],
+      [
+        "Filière pêche",
+        "Pêcheurs locaux, dalyan du Sarıçay et fermes en baies"
+      ],
+      [
+        "Patrimoine",
+        "Entrepôts portuaires en pierre & tradition des gulets"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Port d’exportation de la bauxite et du feldspath",
+        "p": [
+          "Les monographies sur Güllük soulignent le rôle moteur du terminal marchand, débouché maritime des gisements miniers de Milas et du bassin d’Aydın–Çine : feldspath sodique destiné à la céramique, bauxite, quartz, calcite, émeri et marbre.",
+          "Les registres maritimes indiquent que Port of Güllük (TRGUL) accueille des vraquiers et cargos jusqu’à environ 50 000 tonnes de port en lourd ; il est donc courant d’observer des cargos à quai ou au mouillage au milieu du golfe."
+        ]
+      },
+      {
+        "h": "Cohabitation avec la pêche, l’aquaculture et la plaisance",
+        "p": [
+          "L’activité marchande côtoie les barques de pêche, la coopérative du dalyan (~800 ha à l’embouchure du Sarıçay) et les fermes aquacoles de dorades et de bars installées dans plusieurs anses orientales, parfois discutées sur le plan environnemental.",
+          "Au sud-ouest de l’agglomération, Egesu Güllük Marina (350 places) accueille les plaisanciers, tandis que les anciens entrepôts de pierre de l’époque de Küllük abritent cafés et restaurants."
+        ]
+      },
+      {
+        "h": "Ce que constate le visiteur sur place",
+        "p": [
+          "Venir à Güllük signifie séjourner dans un vrai bourg maritime où cargos au large et camions miniers sur les axes d’accès coexistent avec la vie quotidienne, garantissant commerces, pharmacies et bus MUTTAŞ ouverts en toute saison.",
+          "Les embarcations de promenade et la navette d’été pour Iasos utilisent une jetée dédiée en centre-ville, distincte du terminal minéralier."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Quelles marchandises transitent par le port commercial de Güllük ?",
+        "Principalement du feldspath et de la bauxite de la région, ainsi que quartz, calcite, marbre et vracs."
+      ],
+      [
+        "Güllük vit-il uniquement du tourisme estival ?",
+        "Non, son port marchand, la pêche en mer et en lagune, l’aquaculture et ses marinas maintiennent une activité toute l’année."
+      ],
+      [
+        "Quelle capacité de navires reçoit le terminal TRGUL ?",
+        "Les fiches techniques mentionnent l’accueil de vraquiers jusqu’à 50 000 tonnes de port en lourd."
+      ],
+      [
+        "Les bateaux vers Iasos partent-ils du quai de commerce ?",
+        "Non, ils partent de la jetée municipale en centre-ville, à côté du jardin de thé."
+      ]
+    ]
+  },
+  "es": {
+    "slug": "puerto-comercial-de-gulluk-y-economia",
+    "title": "Puerto comercial de Güllük, minería y economía marítima",
+    "description": "Por qué Güllük mantiene actividad todo el año: puerto de carga (TRGUL) de feldespato y bauxita, pesca en la laguna, acuicultura y marinas.",
+    "answer": "A diferencia de los núcleos puramente estivales de la península de Bodrum, Güllük mantiene su pulso los doce meses como puerto de trabajo: junto a la pesca costera y de laguna, la acuicultura y las marinas deportivas, el Puerto de Güllük (TRGUL) exporta bauxita y feldespato de la comarca.",
+    "facts": [
+      [
+        "Código portuario",
+        "TRGUL (Port of Güllük · buques hasta 50.000 DWT)"
+      ],
+      [
+        "Graneles clave",
+        "Feldespato sódico (cuenca Milas/Çine) y bauxita"
+      ],
+      [
+        "Otras cargas",
+        "Cuarzo, calcita, esmeril, mármol y carga general"
+      ],
+      [
+        "Sector pesquero",
+        "Flota artesanal, dalyan del Sarıçay y granjas marinas"
+      ],
+      [
+        "Legado",
+        "Almacenes portuarios de piedra y tradición de goletas gulet"
+      ]
+    ],
+    "sections": [
+      {
+        "h": "Puerta de exportación regional de feldespato y bauxita",
+        "p": [
+          "Las reseñas geográficas locales destacan el tráfico mercante como eje económico de Güllük. Minerales extraídos en el interior de Milas y la cuenca Aydın–Çine — sobre todo feldespato sódico para cerámica y bauxita, además de cuarzo, calcita, esmeril y mármol — salen al exterior por su muelle.",
+          "Los directorios marítimos señalan que el Puerto de Güllük (TRGUL) atiende cargueros de hasta unas 50.000 toneladas de peso muerto, por lo que es habitual avistar buques graneleros fondeados en la bahía."
+        ]
+      },
+      {
+        "h": "Pesca artesanal, acuicultura y puertos deportivos",
+        "p": [
+          "La actividad comercial comparte aguas con barcas pesqueras, la cooperativa del dalyan (~800 ha junto al Sarıçay) y viveros de dorada y lubina en calas orientales — fuente de riqueza pero también objeto de debate ambiental en el golfo.",
+          "En el extremo suroeste, Egesu Güllük Marina (350 amarres) atiende a la náutica de recreo, mientras los antiguos almacenes portuarios de piedra de la etapa de Küllük funcionan hoy como cafés y restaurantes."
+        ]
+      },
+      {
+        "h": "Qué percibe quien visita Güllük",
+        "p": [
+          "El viajero encuentra una población portuaria auténtica con cargueros a distancia y tráfico de camiones por los accesos carreteros, a cambio de servicios abiertos todo el año — panaderías, farmacias y autobuses diarios MUTTAŞ.",
+          "Los barcos turísticos estivales y la línea de verano a Iasos operan aparte desde el muelle urbano central junto al jardín de té."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "¿Qué mercancías salen del puerto comercial de Güllük?",
+        "Sobre todo feldespato y bauxita de minas comarcales, junto con cuarzo, calcita, mármol y carga general."
+      ],
+      [
+        "¿Depende Güllük solo del turismo de verano?",
+        "No; el puerto mercante, la pesca costera y de laguna, la acuicultura y sus marinas sostienen actividad todo el año."
+      ],
+      [
+        "¿Qué tamaño de buques admite el puerto TRGUL?",
+        "Los registros portuarios citan buques de carga seca y graneles de hasta 50.000 DWT."
+      ],
+      [
+        "¿Salen los barcos a Iasos desde el muelle de carga?",
+        "No, parten del muelle urbano junto al jardín de té municipal, separado de la zona mercante."
+      ]
+    ]
+  }
+}

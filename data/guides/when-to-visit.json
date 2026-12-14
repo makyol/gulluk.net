@@ -7,7 +7,7 @@
     "winter-and-living",
     "beaches-swimming",
     "bargylia-tuzla-wetland",
-    "one-day-itinerary"
+    "three-day-itinerary"
   ],
   "places": [
     "persembe-pazari",
@@ -70,7 +70,72 @@
         "p": [
           "Aşağıdaki değerler Güllük’e birkaç kilometre uzaktaki Milas istasyonunun 1991–2020 ortalama günlük en yüksek sıcaklıklarıdır: ocak 15,0 °C, nisan 22,9, mayıs 28,0, haziran 33,5, temmuz 36,8, ağustos 36,7, eylül 32,6, ekim 27,4, kasım 21,4, aralık 16,4. Milas iç kesimde olduğu için kıyı yazın genellikle biraz daha serin olur; farkı sayıyla vermiyoruz.",
           "İklim sıcak yazlı Akdeniz iklimidir. Temmuz ve ağustos neredeyse hiç yağış almaz (yaklaşık 3–4 mm); en yağışlı dönem aralık–şubattır (Milas’ta ocak yaklaşık 145 mm)."
-        ]
+        ],
+        "table": {
+          "caption": "Yakındaki Milas istasyonu (NOAA 1991–2020) sıcaklık ve sezon özeti (kıyı yazın daha serin olabilir)",
+          "headers": [
+            "Ay",
+            "Ortalama en yüksek (Milas)",
+            "Yağış ve sezon notu"
+          ],
+          "rows": [
+            [
+              "Ocak",
+              "15,0 °C",
+              "En yağışlı ay (~145 mm); tekne/plaj sezonu kapalı"
+            ],
+            [
+              "Şubat–Mart",
+              "—",
+              "Kış yağışları sürer; kuş gözlemi ve yürüyüş dönemi"
+            ],
+            [
+              "Nisan",
+              "22,9 °C",
+              "Ilık bahar; yürüyüş ve antik kent gezileri için elverişli"
+            ],
+            [
+              "Mayıs",
+              "28,0 °C",
+              "Tekne, plaj ve deniz yüzme döneminin başlangıcı"
+            ],
+            [
+              "Haziran",
+              "33,5 °C",
+              "Sıcak yaz başı; Iasos teknesi ve plajlar aktif"
+            ],
+            [
+              "Temmuz",
+              "36,8 °C",
+              "En sıcak ve kurak dönem (~3 mm); öğle güneşine dikkat"
+            ],
+            [
+              "Ağustos",
+              "36,7 °C",
+              "Sıcak ve kurak zirve (~4 mm); plaj ve tekne sezonu"
+            ],
+            [
+              "Eylül",
+              "32,6 °C",
+              "Sıcaklık düşmeye başlar; yüzme (~20 °C+) devam eder"
+            ],
+            [
+              "Ekim",
+              "27,4 °C",
+              "Tekne/plaj sezonunun son ayı; göçmen kuşlar dönmeye başlar"
+            ],
+            [
+              "Kasım",
+              "21,4 °C",
+              "Son yüzme haftaları; kış kuşları Tuzla’ya gelir"
+            ],
+            [
+              "Aralık",
+              "16,4 °C",
+              "Kış yağışları başlar; sakin yıl boyu liman düzeni"
+            ]
+          ]
+        }
       },
       {
         "h": "Kışın Güllük’e gidilir mi?",
@@ -146,7 +211,72 @@
         "p": [
           "These are mean daily maximums from the Milas weather station (1991–2020), a few kilometres inland from Güllük: January 15.0 °C, April 22.9, May 28.0, June 33.5, July 36.8, August 36.7, September 32.6, October 27.4, November 21.4, December 16.4. Because Milas is inland, the coast is usually a little cooler in summer; we do not put a number on it.",
           "The climate is hot-summer Mediterranean. July and August get almost no rain (roughly 3–4 mm), while December to February is the wettest period (about 145 mm in January at Milas)."
-        ]
+        ],
+        "table": {
+          "caption": "Nearby Milas station (NOAA 1991–2020) temperature and seasonal summary (coast can be cooler in summer)",
+          "headers": [
+            "Month",
+            "Mean daily high (Milas)",
+            "Rainfall & seasonal note"
+          ],
+          "rows": [
+            [
+              "January",
+              "15.0 °C",
+              "Wettest month (~145 mm); boat and beach season closed"
+            ],
+            [
+              "February–March",
+              "—",
+              "Winter rain continues; birdwatching and walking season"
+            ],
+            [
+              "April",
+              "22.9 °C",
+              "Mild spring; good weather for walking and ruins"
+            ],
+            [
+              "May",
+              "28.0 °C",
+              "Start of boat, beach and sea-swimming season"
+            ],
+            [
+              "June",
+              "33.5 °C",
+              "Early summer warmth; Iasos boat and beaches active"
+            ],
+            [
+              "July",
+              "36.8 °C",
+              "Hottest dry peak (~3 mm rain); limit midday sun"
+            ],
+            [
+              "August",
+              "36.7 °C",
+              "Hot and dry peak (~4 mm rain); beach and boat season"
+            ],
+            [
+              "September",
+              "32.6 °C",
+              "Heat eases; sea stays above ~20 °C for swimming"
+            ],
+            [
+              "October",
+              "27.4 °C",
+              "Final month of boat/beach season; autumn bird arrivals"
+            ],
+            [
+              "November",
+              "21.4 °C",
+              "Late swimming weeks; winter flamingos gather at Tuzla"
+            ],
+            [
+              "December",
+              "16.4 °C",
+              "Winter rains return; quiet year-round working harbour"
+            ]
+          ]
+        }
       },
       {
         "h": "Is Güllük worth visiting in winter?",
@@ -222,7 +352,72 @@
         "p": [
           "Die folgenden Werte sind mittlere Tageshöchsttemperaturen der Station Milas (1991–2020), wenige Kilometer landeinwärts von Güllük: Januar 15,0 °C, April 22,9, Mai 28,0, Juni 33,5, Juli 36,8, August 36,7, September 32,6, Oktober 27,4, November 21,4, Dezember 16,4. Da Milas im Binnenland liegt, ist es an der Küste im Sommer meist etwas kühler; eine Zahl nennen wir nicht.",
           "Das Klima ist mediterran mit heißen Sommern. Juli und August bringen fast keinen Regen (etwa 3–4 mm); am regenreichsten sind Dezember bis Februar (in Milas im Januar etwa 145 mm)."
-        ]
+        ],
+        "table": {
+          "caption": "Nahe Wetterstation Milas (NOAA 1991–2020): Temperatur- und Saisonübersicht (Küste im Sommer meist etwas kühler)",
+          "headers": [
+            "Monat",
+            "Mittleres Tagesmax. (Milas)",
+            "Niederschlag & Saisonhinweis"
+          ],
+          "rows": [
+            [
+              "Januar",
+              "15,0 °C",
+              "Regenreichster Monat (~145 mm); Strand- und Bootssaison geschlossen"
+            ],
+            [
+              "Februar–März",
+              "—",
+              "Winterregen klingt ab; Zeit für Vogelbeobachtung und Wanderungen"
+            ],
+            [
+              "April",
+              "22,9 °C",
+              "Milder Frühling; geeignet für Wanderungen und Ausgrabungsstätten"
+            ],
+            [
+              "Mai",
+              "28,0 °C",
+              "Beginn der Boots-, Strand- und Meeresbadesaison"
+            ],
+            [
+              "Juni",
+              "33,5 °C",
+              "Frühsommerwärme; Saisonboot nach Iasos und Strände aktiv"
+            ],
+            [
+              "Juli",
+              "36,8 °C",
+              "Heißer, trockener Höhepunkt (~3 mm); Mittagshitze meiden"
+            ],
+            [
+              "August",
+              "36,7 °C",
+              "Hochsommerliche Trockenheit (~4 mm); Bade- und Bootssaison"
+            ],
+            [
+              "September",
+              "32,6 °C",
+              "Hitze lässt nach; Meerwasser über ~20 °C zum Schwimmen"
+            ],
+            [
+              "Oktober",
+              "27,4 °C",
+              "Letzter Monat der Boots-/Strandsaison; Ankunft der Zugvögel"
+            ],
+            [
+              "November",
+              "21,4 °C",
+              "Letzte Badewochen; Flamingos sammeln sich bei Tuzla"
+            ],
+            [
+              "Dezember",
+              "16,4 °C",
+              "Winterregen setzt ein; ruhiger ganzjähriger Hafenbetrieb"
+            ]
+          ]
+        }
       },
       {
         "h": "Lohnt sich Güllük im Winter?",
@@ -298,7 +493,72 @@
         "p": [
           "Voici les maximales quotidiennes moyennes de la station de Milas (1991–2020), à quelques kilomètres à l’intérieur des terres : janvier 15,0 °C, avril 22,9, mai 28,0, juin 33,5, juillet 36,8, août 36,7, septembre 32,6, octobre 27,4, novembre 21,4, décembre 16,4. Milas étant dans les terres, la côte est généralement un peu plus fraîche en été ; nous ne chiffrons pas l’écart.",
           "Le climat est méditerranéen à étés chauds. Juillet et août reçoivent presque aucune pluie (environ 3 à 4 mm) ; la période la plus arrosée va de décembre à février (environ 145 mm en janvier à Milas)."
-        ]
+        ],
+        "table": {
+          "caption": "Station voisine de Milas (NOAA 1991–2020) : résumé des températures et saisons (côte souvent plus fraîche en été)",
+          "headers": [
+            "Mois",
+            "Max. moyenne (Milas)",
+            "Pluviométrie et saison"
+          ],
+          "rows": [
+            [
+              "Janvier",
+              "15,0 °C",
+              "Mois le plus pluvieux (~145 mm) ; saison plage/bateau fermée"
+            ],
+            [
+              "Février–mars",
+              "—",
+              "Pluies d’hiver en baisse ; idéal pour oiseaux et marche"
+            ],
+            [
+              "Avril",
+              "22,9 °C",
+              "Printemps doux ; propice à la randonnée et aux sites antiques"
+            ],
+            [
+              "Mai",
+              "28,0 °C",
+              "Début de la saison des bateaux, plages et baignades"
+            ],
+            [
+              "Juin",
+              "33,5 °C",
+              "Chaleur de début d’été ; navette Iasos et plages actives"
+            ],
+            [
+              "Juillet",
+              "36,8 °C",
+              "Pic sec et très chaud (~3 mm) ; éviter le soleil de midi"
+            ],
+            [
+              "Août",
+              "36,7 °C",
+              "Plein été sec (~4 mm) ; pleine saison plage et bateaux"
+            ],
+            [
+              "Septembre",
+              "32,6 °C",
+              "Chaleur plus douce ; mer toujours au-dessus d’environ 20 °C"
+            ],
+            [
+              "Octobre",
+              "27,4 °C",
+              "Dernier mois de saison balnéaire ; retour des oiseaux"
+            ],
+            [
+              "Novembre",
+              "21,4 °C",
+              "Dernières baignades ; flamants hivernaux à Tuzla"
+            ],
+            [
+              "Décembre",
+              "16,4 °C",
+              "Retour des pluies d’hiver ; port actif toute l’année"
+            ]
+          ]
+        }
       },
       {
         "h": "Güllük en hiver, est-ce intéressant ?",
@@ -374,7 +634,72 @@
         "p": [
           "Estas son las máximas diarias medias de la estación de Milas (1991–2020), a pocos kilómetros hacia el interior: enero 15,0 °C, abril 22,9, mayo 28,0, junio 33,5, julio 36,8, agosto 36,7, septiembre 32,6, octubre 27,4, noviembre 21,4, diciembre 16,4. Como Milas está en el interior, la costa suele ser algo más fresca en verano; no cuantificamos la diferencia.",
           "El clima es mediterráneo de veranos calurosos. Julio y agosto casi no tienen lluvia (unos 3–4 mm); el periodo más lluvioso va de diciembre a febrero (unos 145 mm en enero en Milas)."
-        ]
+        ],
+        "table": {
+          "caption": "Estación cercana de Milas (NOAA 1991–2020): temperaturas y resumen estacional (la costa suele refrescar algo en verano)",
+          "headers": [
+            "Mes",
+            "Máxima media (Milas)",
+            "Lluvias y nota estacional"
+          ],
+          "rows": [
+            [
+              "Enero",
+              "15,0 °C",
+              "Mes más lluvioso (~145 mm); temporada de playa cerrada"
+            ],
+            [
+              "Febrero–marzo",
+              "—",
+              "Continúan las lluvias invernales; aves y senderismo"
+            ],
+            [
+              "Abril",
+              "22,9 °C",
+              "Primavera templada; propicia para caminar y visitar ruinas"
+            ],
+            [
+              "Mayo",
+              "28,0 °C",
+              "Inicio de la temporada de barcos, playas y baño"
+            ],
+            [
+              "Junio",
+              "33,5 °C",
+              "Calor de principio de verano; barco a Iasos y playas activas"
+            ],
+            [
+              "Julio",
+              "36,8 °C",
+              "Pico caluroso y seco (~3 mm); evitar el sol de mediodía"
+            ],
+            [
+              "Agosto",
+              "36,7 °C",
+              "Máximo estival seco (~4 mm); temporada de baño y barcos"
+            ],
+            [
+              "Septiembre",
+              "32,6 °C",
+              "Baja el calor; el mar sigue por encima de ~20 °C"
+            ],
+            [
+              "Octubre",
+              "27,4 °C",
+              "Último mes de temporada de baño; llegan aves migratorias"
+            ],
+            [
+              "Noviembre",
+              "21,4 °C",
+              "Últimos baños; flamencos de invierno en el humedal de Tuzla"
+            ],
+            [
+              "Diciembre",
+              "16,4 °C",
+              "Vuelven las lluvias; puerto activo todo el año"
+            ]
+          ]
+        }
       },
       {
         "h": "¿Vale la pena Güllük en invierno?",

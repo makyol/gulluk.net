@@ -1,13 +1,13 @@
 {
   "id": "beaches-swimming",
-  "category": "places",
+  "category": "coast",
   "published": "2026-12-13",
   "modified": "2026-12-13",
   "related": [
-    "when-to-visit",
-    "iasos",
     "mandalya-gulf",
-    "marina-sailing-gulets"
+    "gulluk-boat-trips-islands",
+    "kazikli-bozbuk-northern-shore",
+    "family-and-senior-travel"
   ],
   "places": [
     "manastir-halk-plaji",

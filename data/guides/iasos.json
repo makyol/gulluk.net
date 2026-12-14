@@ -1,15 +1,38 @@
 {
   "id": "iasos",
-  "category": "places",
+  "category": "heritage",
   "published": "2026-12-13",
   "modified": "2026-12-13",
-  "related": ["public-transport-ferry", "hermias-legend", "history", "beaches-swimming"],
-  "places": ["iasos", "kiyikislacik", "zeytinlikuyu-plaji", "belediye-cay-bahcesi", "port-iasos-marina"],
+  "related": [
+    "public-transport-ferry",
+    "hermias-legend",
+    "history",
+    "beaches-swimming"
+  ],
+  "places": [
+    "iasos",
+    "kiyikislacik",
+    "zeytinlikuyu-plaji",
+    "belediye-cay-bahcesi",
+    "port-iasos-marina"
+  ],
   "sources": [
-    ["Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)", "https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK"],
-    ["Iasos (Wikipedia)", "https://en.wikipedia.org/wiki/Iasos"],
-    ["0-4 Güllük–Kıyıkışlacık (MUTTAŞ)", "https://ulasim.muttas.com.tr/hat/0-4-gulluk-kiyikislacik-434"],
-    ["Güllük Gezilecek Yerler (BodrumGuru)", "https://bodrumguru.com/gulluk-rehberi/"]
+    [
+      "Iassos Örenyeri (T.C. Kültür ve Turizm Bakanlığı)",
+      "https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK"
+    ],
+    [
+      "Iasos (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Iasos"
+    ],
+    [
+      "0-4 Güllük–Kıyıkışlacık (MUTTAŞ)",
+      "https://ulasim.muttas.com.tr/hat/0-4-gulluk-kiyikislacik-434"
+    ],
+    [
+      "Güllük Gezilecek Yerler (BodrumGuru)",
+      "https://bodrumguru.com/gulluk-rehberi/"
+    ]
   ],
   "tr": {
     "slug": "iasos-antik-kenti",
@@ -17,11 +40,26 @@
     "description": "Güllük'ten Iasos'a (Kıyıkışlacık) tekneyle ya da karayoluyla gidiş, Bakanlığa göre ziyaret saatleri, görülecekler ve yakındaki Zeytinlikuyu plajı.",
     "answer": "Iasos (Kıyıkışlacık), Güllük'ün karşı kıyısındaki antik kenttir. Sezonda MUTTAŞ 0-4 teknesiyle yaklaşık 30 dakikada, karayoluyla körfezi dolaşarak yaklaşık 35 km'de ulaşılır. Bakanlığın sitesine göre örenyeri her gün 08.30–17.00 arası açıktır; gitmeden doğrulayın.",
     "facts": [
-      ["Yer", "Kıyıkışlacık, Milas"],
-      ["Tekneyle", "MUTTAŞ 0-4 ile yaklaşık 30 dk, yaz sezonunda"],
-      ["Karayoluyla", "Güllük'ten yaklaşık 35 km"],
-      ["Saatler", "Her gün 08.30–17.00, gişe 16.30'da kapanır (Bakanlığa göre)"],
-      ["Kazı", "İtalyan Arkeoloji Heyeti, 1960'tan beri"]
+      [
+        "Yer",
+        "Kıyıkışlacık, Milas"
+      ],
+      [
+        "Tekneyle",
+        "MUTTAŞ 0-4 ile yaklaşık 30 dk, yaz sezonunda"
+      ],
+      [
+        "Karayoluyla",
+        "Güllük'ten yaklaşık 35 km"
+      ],
+      [
+        "Saatler",
+        "Her gün 08.30–17.00, gişe 16.30'da kapanır (Bakanlığa göre)"
+      ],
+      [
+        "Kazı",
+        "İtalyan Arkeoloji Heyeti, 1960'tan beri"
+      ]
     ],
     "sections": [
       {
@@ -59,10 +97,22 @@
       }
     ],
     "faq": [
-      ["Iasos Güllük'e ne kadar uzak?", "Karşı kıyıdadır. Sezonda tekneyle yaklaşık 30 dakika, körfezi dolaşan karayoluyla yaklaşık 35 km."],
-      ["Iasos kaçta açılıp kapanıyor?", "Bakanlığın sitesine göre her gün 08.30–17.00 arası açık, bilet gişesi 16.30'da kapanıyor. Balık Pazarı Açık Hava Müzesi dahil güncel erişimi gitmeden doğrulayın."],
-      ["Baldaken (Saat Kulesi) ve Balık Pazarı nerede?", "İkisi de antik kent surlarının dışındadır; Baldaken anıt mezarı Kıyıkışlacık yolunun yaklaşık 1 km dışında durur."],
-      ["Strabon'un balık pazarı anekdotu nedir?", "Tiyatroda çalan bir müzisyenin dinleyicileri, balık pazarının çanı çalınca salonu terk etmiş; yalnızca sağır yaşlı bir adam kalmış. Anekdot Iasoslular'ın balık sevgisini gösterir."]
+      [
+        "Iasos Güllük'e ne kadar uzak?",
+        "Karşı kıyıdadır. Sezonda tekneyle yaklaşık 30 dakika, körfezi dolaşan karayoluyla yaklaşık 35 km."
+      ],
+      [
+        "Iasos kaçta açılıp kapanıyor?",
+        "Bakanlığın sitesine göre her gün 08.30–17.00 arası açık, bilet gişesi 16.30'da kapanıyor. Balık Pazarı Açık Hava Müzesi dahil güncel erişimi gitmeden doğrulayın."
+      ],
+      [
+        "Baldaken (Saat Kulesi) ve Balık Pazarı nerede?",
+        "İkisi de antik kent surlarının dışındadır; Baldaken anıt mezarı Kıyıkışlacık yolunun yaklaşık 1 km dışında durur."
+      ],
+      [
+        "Strabon'un balık pazarı anekdotu nedir?",
+        "Tiyatroda çalan bir müzisyenin dinleyicileri, balık pazarının çanı çalınca salonu terk etmiş; yalnızca sağır yaşlı bir adam kalmış. Anekdot Iasoslular'ın balık sevgisini gösterir."
+      ]
     ]
   },
   "en": {
@@ -71,11 +121,26 @@
     "description": "How to reach Iasos (Kıyıkışlacık) from Güllük by boat or road, opening hours per the Ministry, ruins, Baldaken tomb and Zeytinlikuyu beach.",
     "answer": "Iasos (Kıyıkışlacık) is the ancient city across the gulf from Güllük. In season the MUTTAŞ 0-4 boat takes about 30 minutes; by road round the gulf it is about 35 km. According to the Ministry of Culture the site is open daily 08:30–17:00; verify before going.",
     "facts": [
-      ["Location", "Kıyıkışlacık, Milas"],
-      ["By boat", "About 30 min on seasonal MUTTAŞ 0-4"],
-      ["By road", "About 35 km from Güllük"],
-      ["Hours", "Daily 08:30–17:00, ticket office closes 16:30 (per Ministry)"],
-      ["Excavation", "Italian Archaeological Mission, since 1960"]
+      [
+        "Location",
+        "Kıyıkışlacık, Milas"
+      ],
+      [
+        "By boat",
+        "About 30 min on seasonal MUTTAŞ 0-4"
+      ],
+      [
+        "By road",
+        "About 35 km from Güllük"
+      ],
+      [
+        "Hours",
+        "Daily 08:30–17:00, ticket office closes 16:30 (per Ministry)"
+      ],
+      [
+        "Excavation",
+        "Italian Archaeological Mission, since 1960"
+      ]
     ],
     "sections": [
       {
@@ -113,10 +178,22 @@
       }
     ],
     "faq": [
-      ["How far is Iasos from Güllük?", "It is across the gulf: about 30 minutes by boat in season, or about 35 km by road round the gulf."],
-      ["What are the opening hours of Iasos?", "The Ministry of Culture lists daily 08:30–17:00, with the ticket office closing at 16:30. Verify access — including for the Fish Market Open Air Museum — before you go."],
-      ["Where are the Baldaken tomb and Fish Market monument?", "Both sit outside the main city walls; the two-storey Baldaken tomb stands about 1 km out along the Kıyıkışlacık road."],
-      ["What is Strabo's fish-market anecdote?", "A musician performing in the theatre saw the audience leave when the fish-market bell rang, except one deaf old man. It illustrates the Iasians' love of fish."]
+      [
+        "How far is Iasos from Güllük?",
+        "It is across the gulf: about 30 minutes by boat in season, or about 35 km by road round the gulf."
+      ],
+      [
+        "What are the opening hours of Iasos?",
+        "The Ministry of Culture lists daily 08:30–17:00, with the ticket office closing at 16:30. Verify access — including for the Fish Market Open Air Museum — before you go."
+      ],
+      [
+        "Where are the Baldaken tomb and Fish Market monument?",
+        "Both sit outside the main city walls; the two-storey Baldaken tomb stands about 1 km out along the Kıyıkışlacık road."
+      ],
+      [
+        "What is Strabo's fish-market anecdote?",
+        "A musician performing in the theatre saw the audience leave when the fish-market bell rang, except one deaf old man. It illustrates the Iasians' love of fish."
+      ]
     ]
   },
   "de": {
@@ -125,11 +202,26 @@
     "description": "Von Güllük per Boot oder Straße nach Iasos (Kıyıkışlacık): Zeiten laut Ministerium, Agora, Baldaken-Grab, Fischmarkt-Museum und Strand Zeytinlikuyu.",
     "answer": "Iasos (Kıyıkışlacık) ist die antike Stadt am gegenüberliegenden Ufer von Güllük. In der Saison dauert die Überfahrt mit dem MUTTAŞ-Boot 0-4 etwa 30 Minuten; auf der Straße um die Bucht sind es rund 35 km. Laut Kulturministerium ist täglich von 08:30 bis 17:00 Uhr geöffnet – vorab prüfen.",
     "facts": [
-      ["Lage", "Kıyıkışlacık, Milas"],
-      ["Per Boot", "Etwa 30 Min. mit dem Saisonboot MUTTAŞ 0-4"],
-      ["Per Straße", "Etwa 35 km ab Güllük"],
-      ["Zeiten", "Täglich 08:30–17:00, Kasse schließt 16:30 (laut Ministerium)"],
-      ["Grabungen", "Italienische Archäologische Mission, seit 1960"]
+      [
+        "Lage",
+        "Kıyıkışlacık, Milas"
+      ],
+      [
+        "Per Boot",
+        "Etwa 30 Min. mit dem Saisonboot MUTTAŞ 0-4"
+      ],
+      [
+        "Per Straße",
+        "Etwa 35 km ab Güllük"
+      ],
+      [
+        "Zeiten",
+        "Täglich 08:30–17:00, Kasse schließt 16:30 (laut Ministerium)"
+      ],
+      [
+        "Grabungen",
+        "Italienische Archäologische Mission, seit 1960"
+      ]
     ],
     "sections": [
       {
@@ -167,10 +259,22 @@
       }
     ],
     "faq": [
-      ["Wie weit ist Iasos von Güllük entfernt?", "Es liegt auf der anderen Seite der Bucht: etwa 30 Minuten per Boot in der Saison oder etwa 35 km auf der Straße um die Bucht."],
-      ["Wie sind die Öffnungszeiten von Iasos?", "Das Kulturministerium nennt täglich 08:30–17:00 Uhr (Kasse bis 16:30 Uhr). Prüfen Sie den aktuellen Zugang – auch zum Fischmarkt-Museum – vorab."],
-      ["Wo stehen das Baldaken-Grabmal und der „Fischmarkt“?", "Beide befinden sich außerhalb der Hauptstadtmauern; das zweistöckige Baldaken-Grab steht etwa 1 km außerhalb an der Straße nach Kıyıkışlacık."],
-      ["Was ist Strabons Fischmarkt-Anekdote?", "Ein Musiker im Theater sah, wie das Publikum beim Läuten der Fischmarktglocke ging – bis auf einen tauben alten Mann. Sie zeigt die Fischliebe der Iasier."]
+      [
+        "Wie weit ist Iasos von Güllük entfernt?",
+        "Es liegt auf der anderen Seite der Bucht: etwa 30 Minuten per Boot in der Saison oder etwa 35 km auf der Straße um die Bucht."
+      ],
+      [
+        "Wie sind die Öffnungszeiten von Iasos?",
+        "Das Kulturministerium nennt täglich 08:30–17:00 Uhr (Kasse bis 16:30 Uhr). Prüfen Sie den aktuellen Zugang – auch zum Fischmarkt-Museum – vorab."
+      ],
+      [
+        "Wo stehen das Baldaken-Grabmal und der „Fischmarkt“?",
+        "Beide befinden sich außerhalb der Hauptstadtmauern; das zweistöckige Baldaken-Grab steht etwa 1 km außerhalb an der Straße nach Kıyıkışlacık."
+      ],
+      [
+        "Was ist Strabons Fischmarkt-Anekdote?",
+        "Ein Musiker im Theater sah, wie das Publikum beim Läuten der Fischmarktglocke ging – bis auf einen tauben alten Mann. Sie zeigt die Fischliebe der Iasier."
+      ]
     ]
   },
   "fr": {
@@ -179,11 +283,26 @@
     "description": "Rejoindre Iasos (Kıyıkışlacık) depuis Güllük en bateau ou route : horaires selon le ministère, agora, tombeau du baldaquin et plage de Zeytinlikuyu.",
     "answer": "Iasos (Kıyıkışlacık) est la cité antique située en face de Güllük, de l'autre côté du golfe. En saison, le bateau MUTTAŞ 0-4 met environ 30 minutes ; par la route autour du golfe, il faut compter environ 35 km. Selon le ministère de la Culture, le site est ouvert tous les jours de 8 h 30 à 17 h : à vérifier avant de partir.",
     "facts": [
-      ["Lieu", "Kıyıkışlacık, Milas"],
-      ["En bateau", "Environ 30 min avec le bateau saisonnier MUTTAŞ 0-4"],
-      ["Par la route", "Environ 35 km depuis Güllük"],
-      ["Horaires", "Tous les jours 8 h 30–17 h, caisse 16 h 30 (selon le ministère)"],
-      ["Fouilles", "Mission archéologique italienne, depuis 1960"]
+      [
+        "Lieu",
+        "Kıyıkışlacık, Milas"
+      ],
+      [
+        "En bateau",
+        "Environ 30 min avec le bateau saisonnier MUTTAŞ 0-4"
+      ],
+      [
+        "Par la route",
+        "Environ 35 km depuis Güllük"
+      ],
+      [
+        "Horaires",
+        "Tous les jours 8 h 30–17 h, caisse 16 h 30 (selon le ministère)"
+      ],
+      [
+        "Fouilles",
+        "Mission archéologique italienne, depuis 1960"
+      ]
     ],
     "sections": [
       {
@@ -221,10 +340,22 @@
       }
     ],
     "faq": [
-      ["À quelle distance d'Iasos se trouve Güllük ?", "Iasos est de l'autre côté du golfe : environ 30 minutes en bateau en saison, ou environ 35 km par la route autour du golfe."],
-      ["Quels sont les horaires d'Iasos ?", "Le ministère de la Culture indique tous les jours de 8 h 30 à 17 h, la caisse fermant à 16 h 30. Vérifiez aussi l'ouverture du musée du Marché aux poissons avant de partir."],
-      ["Où se trouvent le tombeau du baldaquin et le Marché aux poissons ?", "Tous deux hors de l'enceinte : le tombeau à deux niveaux borde la route de Kıyıkışlacık à environ 1 km du site."],
-      ["Quelle est l'anecdote de Strabon sur le marché aux poissons ?", "Un musicien jouant au théâtre a vu son public partir quand la cloche du marché aux poissons a sonné, sauf un vieil homme sourd. Elle illustre l'amour des habitants pour le poisson."]
+      [
+        "À quelle distance d'Iasos se trouve Güllük ?",
+        "Iasos est de l'autre côté du golfe : environ 30 minutes en bateau en saison, ou environ 35 km par la route autour du golfe."
+      ],
+      [
+        "Quels sont les horaires d'Iasos ?",
+        "Le ministère de la Culture indique tous les jours de 8 h 30 à 17 h, la caisse fermant à 16 h 30. Vérifiez aussi l'ouverture du musée du Marché aux poissons avant de partir."
+      ],
+      [
+        "Où se trouvent le tombeau du baldaquin et le Marché aux poissons ?",
+        "Tous deux hors de l'enceinte : le tombeau à deux niveaux borde la route de Kıyıkışlacık à environ 1 km du site."
+      ],
+      [
+        "Quelle est l'anecdote de Strabon sur le marché aux poissons ?",
+        "Un musicien jouant au théâtre a vu son public partir quand la cloche du marché aux poissons a sonné, sauf un vieil homme sourd. Elle illustre l'amour des habitants pour le poisson."
+      ]
     ]
   },
   "es": {
@@ -233,11 +364,26 @@
     "description": "Ir a Iasos (Kıyıkışlacık) desde Güllük en barco o carretera: horario ministerial, ágora, sepulcro de baldaquino y playa de Zeytinlikuyu.",
     "answer": "Iasos (Kıyıkışlacık) es la ciudad antigua situada frente a Güllük, al otro lado del golfo. En temporada, el barco MUTTAŞ 0-4 tarda unos 30 minutos; por carretera rodeando el golfo son unos 35 km. Según el Ministerio de Cultura abre a diario de 08:30 a 17:00; conviene verificarlo antes de ir.",
     "facts": [
-      ["Ubicación", "Kıyıkışlacık, Milas"],
-      ["En barco", "Unos 30 min en el servicio estacional MUTTAŞ 0-4"],
-      ["Por carretera", "Unos 35 km desde Güllük"],
-      ["Horario", "A diario 08:30–17:00, taquilla hasta las 16:30 (Ministerio)"],
-      ["Excavaciones", "Misión Arqueológica Italiana, desde 1960"]
+      [
+        "Ubicación",
+        "Kıyıkışlacık, Milas"
+      ],
+      [
+        "En barco",
+        "Unos 30 min en el servicio estacional MUTTAŞ 0-4"
+      ],
+      [
+        "Por carretera",
+        "Unos 35 km desde Güllük"
+      ],
+      [
+        "Horario",
+        "A diario 08:30–17:00, taquilla hasta las 16:30 (Ministerio)"
+      ],
+      [
+        "Excavaciones",
+        "Misión Arqueológica Italiana, desde 1960"
+      ]
     ],
     "sections": [
       {
@@ -275,10 +421,22 @@
       }
     ],
     "faq": [
-      ["¿A qué distancia está Iasos de Güllük?", "Está al otro lado del golfo: unos 30 minutos en barco en temporada, o unos 35 km por carretera rodeando el golfo."],
-      ["¿Cuál es el horario de Iasos?", "El Ministerio de Cultura indica a diario de 08:30 a 17:00, con cierre de taquilla a las 16:30. Compruebe también el acceso al Mercado de Pescado antes de ir."],
-      ["¿Dónde quedan el sepulcro de baldaquino y el Mercado de Pescado?", "Ambos fuera del recinto amurallado; el sepulcro de dos pisos se sitúa a unos 1 km por la carretera de Kıyıkışlacık."],
-      ["¿Qué cuenta la anécdota de Estrabón sobre el mercado de pescado?", "Un músico que tocaba en el teatro vio marcharse al público cuando sonó la campana del mercado de pescado, salvo a un anciano sordo. Muestra el amor de los iasios por el pescado."]
+      [
+        "¿A qué distancia está Iasos de Güllük?",
+        "Está al otro lado del golfo: unos 30 minutos en barco en temporada, o unos 35 km por carretera rodeando el golfo."
+      ],
+      [
+        "¿Cuál es el horario de Iasos?",
+        "El Ministerio de Cultura indica a diario de 08:30 a 17:00, con cierre de taquilla a las 16:30. Compruebe también el acceso al Mercado de Pescado antes de ir."
+      ],
+      [
+        "¿Dónde quedan el sepulcro de baldaquino y el Mercado de Pescado?",
+        "Ambos fuera del recinto amurallado; el sepulcro de dos pisos se sitúa a unos 1 km por la carretera de Kıyıkışlacık."
+      ],
+      [
+        "¿Qué cuenta la anécdota de Estrabón sobre el mercado de pescado?",
+        "Un músico que tocaba en el teatro vio marcharse al público cuando sonó la campana del mercado de pescado, salvo a un anciano sordo. Muestra el amor de los iasios por el pescado."
+      ]
     ]
   }
 }

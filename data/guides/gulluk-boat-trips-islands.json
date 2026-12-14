@@ -1,0 +1,311 @@
+{
+  "id": "gulluk-boat-trips-islands",
+  "category": "coast",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "mandalya-gulf",
+    "marina-sailing-gulets",
+    "beaches-swimming",
+    "kiyikislacik-village"
+  ],
+  "places": [
+    "iskele-ve-tas-depolar",
+    "belediye-cay-bahcesi",
+    "egesu-gulluk-marina",
+    "port-iasos-marina"
+  ],
+  "sources": [
+    [
+      "Güllük Gulf (Wikipedia)",
+      "https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk_Gulf"
+    ],
+    [
+      "Salih Ada (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Salih_Ada"
+    ],
+    [
+      "Port Iasos Marina Location",
+      "https://www.portiasos.com/location.php"
+    ],
+    [
+      "Güllük Gezilecek Yerler (BodrumGuru)",
+      "https://bodrumguru.com/gulluk-rehberi/"
+    ]
+  ],
+  "tr": {
+    "slug": "gulluk-tekne-turlari-ve-korfez-adalari",
+    "title": "Güllük tekne turları, körfez adaları ve deniz mesafeleri",
+    "description": "Güllük limanından mayıs–ekim tekne turları, Salih Adası (Karyanda) dahil Mandalya Körfezi adaları ve Port Iasos deniz mili mesafeleri.",
+    "answer": "Mayıs–ekim döneminde Güllük iskelesinden kalkan günlük gezi tekneleri Mandalya Körfezi’ndeki koyları ve Tavşan, Büyük Ada, Domuz, Yılan, Metelik ile Salih adalarını dolaşır. Güllük ile Kıyıkışlacık (Gökliman) arası denizden yalnızca yaklaşık 3 deniz milidir; kesin rota ve saatleri tekneden tekneye iskelede doğrulamak gerekir.",
+    "facts": [
+      ["Tekne sezonu", "Mayıs–ekim · rüzgâra göre güzergâh değişir"],
+      ["Körfezdeki adalar", "Salih, Tavşan, Büyük Ada, Domuz, Yılan, Metelik"],
+      ["Salih Adası", "Bodrum’a bağlı · antik Taramptos / ilk Karyanda"],
+      ["Açık deniz adası", "Farmakonisi (Yunanistan), Gökliman’dan 22 NM"],
+      ["Çevre notu", "Bazı doğu koylarında kültür balıkçılığı kafesleri vardır"]
+    ],
+    "sections": [
+      {
+        "h": "Güllük iskelesinden kalkan günlük turlar",
+        "p": [
+          "Yaz sezonunda belediye çay bahçesi yanındaki merkez iskele çevresinde günlük körfez turuna çıkan gezi tekneleri bağlanır. BodrumGuru rehberine göre tur güzergâhlarında Tavşan, Büyük Ada, Domuz, Yılan, Metelik ve Salih adaları çevresindeki duraklar öne çıkar.",
+          "Her teknenin koy seçimi, mola süresi ve öğle servisi farklı olabildiğinden biniş öncesi güzergâhı, kalkış ve dönüş saatini doğrudan tekne görevlilerinden teyit etmek en güvenilir yoldur; bu rehber bilet fiyatı vermez."
+        ]
+      },
+      {
+        "h": "Salih Adası (Taramptos / Karyanda) ve körfez koyları",
+        "p": [
+          "Güvercinlik Koyu açıklarında yer alan ve idari olarak Bodrum’a bağlı olan Salih Adası (37°09’12” K, 27°30’50” D), antik Taramptos yerleşimine ve anakaraya taşınmadan önceki ilk Karyanda kentine ev sahipliği yapmıştır; MÖ 425/4 tarihli Attika–Delos Deniz Birliği yazıtlarında anılır.",
+          "Adanın doğu sırtları çam ve zeytinliklerle kaplıdır; kuzey ucu ise büyük ölçekli balık çiftliği tesislerince kullanılmaktadır. Doğu körfez kıyılarındaki balık çiftlikleri zaman zaman çevre tartışmalarına konu olduğundan tur tekneleri genellikle temiz yüzme koylarına demirler."
+        ],
+        "table": {
+          "caption": "Gökliman (Port Iasos) referanslı yaklaşık deniz mili (NM) mesafeleri",
+          "headers": ["Liman / koy / ada", "Deniz uzaklığı", "Not"],
+          "rows": [
+            ["Güllük", "3 NM", "Karşı kıyı · yazlık MUTTAŞ 0-4 geçişi (~30 dk)"],
+            ["Güvercinlik", "8 NM", "Salih Adası’nın karşısındaki Bodrum koyu"],
+            ["Türkbükü & Torba", "9–10 NM", "Kuzey Bodrum Yarımadası koyları"],
+            ["Didim", "16 NM", "Körfezin kuzeydoğusundaki Aydın kıyısı"],
+            ["Yalıkavak", "19 NM", "Batı Bodrum Yarımadası"],
+            ["Farmakonisi", "22 NM", "Körfez açığındaki Yunanistan adası"],
+            ["Kalimnos & Leros", "28–32 NM", "Oniki Adalar yönü açık deniz geçişleri"]
+          ]
+        }
+      },
+      {
+        "h": "Yelkenliler ve günlük yolcular için pratik not",
+        "p": [
+          "Güllük aynı zamanda boksit ve feldspat taşıyan ticari gemilerin uğradığı yıl boyu işleyen bir yük limanıdır. Küçük tekneler ve yatlar demirleme noktalarını seçerken ticari rıhtım yaklaşma rotalarından uzak durur.",
+          "Yaz dışındaki aylarda günlük tur tekneleri ve MUTTAŞ 0-4 vapuru ara verir; körfezi kışın görmek için kıyı yürüyüşü veya Boğaziçi ve Kıyıkışlacık karayolu kullanılır."
+        ]
+      }
+    ],
+    "faq": [
+      ["Güllük tekne turları ne zaman yapılır?", "Genellikle mayıs–ekim arasındaki yaz sezonunda hava koşullarına göre düzenlenir."],
+      ["Turlar hangi adalara uğrar?", "İşletmeciye göre değişmekle birlikte Tavşan, Büyük Ada, Domuz, Yılan, Metelik ve Salih adaları sık anılan duraklardır."],
+      ["Salih Adası nerede ve antik adı nedir?", "Güvercinlik karşısında yer alır; antik kaynaklarda Taramptos ve Karyanda’nın ilk yeri olarak geçer."],
+      ["Yunanistan adalarına günübirlik feribot var mı?", "Güllük merkezden Yunan adalarına düzenli yolcu feribotu çalışmaz; deniz mesafeleri yalnızca yat ve seyir planlaması içindir."]
+    ]
+  },
+  "en": {
+    "slug": "gulluk-boat-trips-and-gulf-islands",
+    "title": "Güllük boat trips, gulf islands and sea distances",
+    "description": "Summer excursion boats from Güllük pier (May–October), Salih Island (ancient Caryanda) and nearby gulf islands plus Port Iasos sea distances.",
+    "answer": "Between May and October, day excursion boats leave Güllük pier for coves around the Gulf of Güllük and small islands including Tavşan, Büyük Ada, Domuz, Yılan, Metelik and Salih Island. By water, Güllük and Kıyıkışlacık sit roughly 3 nautical miles apart; routes depend on the operator and weather, so verify directly at the pier.",
+    "facts": [
+      ["Excursion season", "May–October · subject to wind and swell"],
+      ["Gulf islands visited", "Salih, Tavşan, Büyük Ada, Domuz, Yılan, Metelik"],
+      ["Salih Island", "Bodrum district · ancient Taramptos / early Caryanda"],
+      ["Offshore Greek island", "Farmakonisi, 22 NM from Gökliman Cove"],
+      ["Coastline note", "Eastern coves also host commercial fish-farming cages"]
+    ],
+    "sections": [
+      {
+        "h": "Day boat trips from Güllük harbour",
+        "p": [
+          "During the May–October season, daily excursion boats moor along Güllük pier beside the municipal tea garden. Local guides list common stops around islands in the Mandalya Gulf such as Tavşan, Büyük Ada, Domuz, Yılan, Metelik and Salih Island.",
+          "Each boat chooses its daily anchorages according to wind direction and passenger numbers, and this site does not quote ticket prices; speak directly with the skippers or harbour desks on the quay before boarding."
+        ]
+      },
+      {
+        "h": "Salih Island (ancient Caryanda) and bay notes",
+        "p": [
+          "Lying across from Güvercinlik Bay inside Bodrum district (37°09'12\"N, 27°30'50\"E), pine- and olive-covered Salih Island was anciently Taramptos and the original island site of Caryanda before its move to the mainland, appearing in the Athenian Tribute Decree of 425/4 BC.",
+          "While its eastern hills remain wooded, the northern end is used for commercial aquaculture and solar generation. Coast guides also note fish-farming pens in several eastern gulf coves, which excursion boats work around when choosing swimming stops."
+        ],
+        "table": {
+          "caption": "Approximate nautical-mile (NM) distances from Port Iasos (Gökliman Cove)",
+          "headers": ["Harbour / cove / island", "Sea distance", "Navigation / context"],
+          "rows": [
+            ["Güllük", "3 NM", "Opposite shore · ~30 min seasonal MUTTAŞ 0-4 sea bus"],
+            ["Güvercinlik", "8 NM", "Bodrum-shore bay facing Salih Island"],
+            ["Türkbükü & Torba", "9–10 NM", "Northern Bodrum peninsula bays"],
+            ["Didim", "16 NM", "Aydın coast to the northwest outside the bay"],
+            ["Yalıkavak", "19 NM", "Western tip of the Bodrum peninsula"],
+            ["Farmakonisi", "22 NM", "Greek island offshore beyond the gulf entrance"],
+            ["Kalymnos & Leros", "28–32 NM", "Nearby Dodecanese island passages"]
+          ]
+        }
+      },
+      {
+        "h": "Practical advice for cruisers and foot passengers",
+        "p": [
+          "Because Güllük's commercial terminal loads regional bauxite and feldspar year-round, pleasure craft give cargo approaches plenty of clearance when entering the inner bay.",
+          "Outside May–October, day-trip boats and the MUTTAŞ 0-4 ferry pause for winter; exploring the coast off-season relies on waterfront walks or driving around to Boğaziçi and Kıyıkışlacık."
+        ]
+      }
+    ],
+    "faq": [
+      ["When do day boat trips run from Güllük?", "Excursion boats typically run between May and October when sea conditions are calm."],
+      ["Which islands do Güllük boats visit?", "Depending on the skipper and wind, itineraries often pass Tavşan, Büyük Ada, Domuz, Yılan, Metelik and Salih islands."],
+      ["What is the history of Salih Island?", "In Bodrum district facing Güvercinlik, it was ancient Taramptos and early Caryanda, recorded in the 425/4 BC Delian League lists."],
+      ["Are there international passenger ferries from Güllük to Greek islands?", "No regular international passenger ferry runs from Güllük pier; sea distances are for yacht navigation only."]
+    ]
+  },
+  "de": {
+    "slug": "gulluk-bootstouren-und-inseln-im-golf",
+    "title": "Bootstouren ab Güllük, Inseln im Golf und Seeentfernungen",
+    "description": "Ausflugsboote ab Güllük (Mai–Oktober), Inseln im Golf von Mandalya samt Salih Adası (antikes Karyanda) und Seemeilen-Übersicht ab Gökliman.",
+    "answer": "Von Mai bis Oktober fahren Ausflugsboote vom Anleger in Güllük zu Buchten und kleinen Inseln wie Tavşan, Büyük Ada, Domuz, Yılan, Metelik und Salih Adası. Auf dem Wasser trennen Güllük und Kıyıkışlacık nur rund 3 Seemeilen; genaue Ziele und Abfahrten hängen vom Boot und Wind ab.",
+    "facts": [
+      ["Saison für Tagestouren", "Mai–Oktober · je nach Windlage"],
+      ["Inseln im Golf", "Salih, Tavşan, Büyük Ada, Domuz, Yılan, Metelik"],
+      ["Salih Adası", "Kreis Bodrum · antikes Taramptos / altes Karyanda"],
+      ["Offene Ägäis", "Farmakonisi (Griechenland), 22 sm ab Gökliman"],
+      ["Küstenhinweis", "In einigen Ostbuchten liegen Fischzuchtkäfige"]
+    ],
+    "sections": [
+      {
+        "h": "Ausflugsboote vom zentralen Anleger",
+        "p": [
+          "Während der Sommersaison legen neben dem städtischen Teegarten von Güllük Ausflugsboote zu Tagestouren durch den Golf von Mandalya ab. Lokale Führer nennen als typische Ziele Tavşan, Büyük Ada, Domuz, Yılan, Metelik und Salih Adası.",
+          "Route, Badezeit und Bordverpflegung legen die Kapitäne je nach Wetterlage individuell fest; erkundigen Sie sich vorab direkt am Steg nach Ablauf und Preisen."
+        ]
+      },
+      {
+        "h": "Salih Adası (Karyanda) und Verhältnisse in den Buchten",
+        "p": [
+          "Gegenüber von Güvercinlik im Landkreis Bodrum liegt die bewaldete Insel Salih Adası (37°09'12\"N, 27°30'50\"E). In der Antike trug sie die Namen Taramptos und Karyanda, bevor die Stadt auf das Festland verlegt wurde, und taucht 425/4 v. Chr. in den Tributlisten des Attischen Seebundes auf.",
+          "Während die Osthänge mit Kiefern und Olivenbäumen bewachsen sind, nutzt am Nordende ein großer Fischzuchtbetrieb die Bucht samt einer Solaranlage. Auch in mehreren östlichen Golfbuchten gibt es Fischfarmen, weshalb Ausflugsboote gezielt saubere Badeankerplätze wählen."
+        ],
+        "table": {
+          "caption": "Ungefähre Distanzen in Seemeilen (sm) ab Port Iasos (Bucht Gökliman)",
+          "headers": ["Hafen / Bucht / Insel", "Seeweg", "Einordnung"],
+          "rows": [
+            ["Güllük", "3 sm", "Gegenüberliegendes Ufer · Saisonfähre MUTTAŞ 0-4 (~30 Min.)"],
+            ["Güvercinlik", "8 sm", "Bodrum-Bucht gegenüber Salih Adası"],
+            ["Türkbükü & Torba", "9–10 sm", "Buchten an der Nordküste von Bodrum"],
+            ["Didim", "16 sm", "Nordwestlich an der Küste von Aydın"],
+            ["Yalıkavak", "19 sm", "Westspitze der Halbinsel Bodrum"],
+            ["Farmakonisi", "22 sm", "Griechische Insel vor dem Golfeingang"],
+            ["Kalymnos & Leros", "28–32 sm", "Nahe Dodekanes-Ziele für Yachten"]
+          ]
+        }
+      },
+      {
+        "h": "Praktische Hinweise für Segler und Tagesgäste",
+        "p": [
+          "Da Güllük ganzjährig Frachtschiffe für Bauxit und Feldspat abfertigt, halten Sportboote ausreichend Abstand zum Handelspier und seinen Zufahrtswegen.",
+          "Außerhalb von Mai bis Oktober ruhen Ausflugsboote und die Fähre 0-4; im Winter erreicht man Nachbarorte über Küstenstraßen und Wege."
+        ]
+      }
+    ],
+    "faq": [
+      ["Wann fahren Ausflugsboote ab Güllük?", "In der Regel von Mai bis Oktober bei ruhiger See."],
+      ["Welche Inseln werden angefahren?", "Je nach Anbieter und Wind meist ausgewählte Stopps bei Tavşan, Büyük Ada, Domuz, Yılan, Metelik und Salih Adası."],
+      ["Was hat es mit Salih Adası auf sich?", "Die Insel vor Güvercinlik war das antike Taramptos bzw. das ursprüngliche Karyanda (425/4 v. Chr. im Attischen Seebund genannt)."],
+      ["Gibt es Linienfähren von Güllük zu den griechischen Inseln?", "Nein, ab Güllük verkehrt keine internationale Passagierfähre; die Seemeilen-Werte dienen der Yachtnavigation."]
+    ]
+  },
+  "fr": {
+    "slug": "gulluk-excursions-bateau-et-iles-du-golfe",
+    "title": "Excursions en bateau depuis Güllük, îles du golfe et distances en mer",
+    "description": "Sorties en bateau de mai à octobre depuis Güllük, îles du golfe de Mandalya dont Salih (antique Caryanda) et milles marins depuis Port Iasos.",
+    "answer": "De mai à octobre, des bateaux d’excursion quittent la jetée de Güllük vers les criques du golfe et de petites îles telles que Tavşan, Büyük Ada, Domuz, Yılan, Metelik et Salih. Sur l’eau, seulement 3 milles marins séparent Güllük de Kıyıkışlacık ; vérifiez les escales et horaires directement sur le quai.",
+    "facts": [
+      ["Saison des sorties", "Mai–octobre · selon vent et météo"],
+      ["Îles du golfe", "Salih, Tavşan, Büyük Ada, Domuz, Yılan, Metelik"],
+      ["Île de Salih", "District de Bodrum · antique Taramptos / Caryanda"],
+      ["Île grecque voisine", "Farmakonisi, à 22 M de Gökliman"],
+      ["Remarque côtière", "Des fermes aquacoles occupent certaines anses de l’est"]
+    ],
+    "sections": [
+      {
+        "h": "Bateaux d’excursion depuis le quai de Güllük",
+        "p": [
+          "Entre mai et octobre, des bateaux à la journée stationnent au quai voisin du jardin de thé municipal pour explorer le golfe de Mandalya. Les guides locaux mentionnent des mouillages autour de Tavşan, Büyük Ada, Domuz, Yılan, Metelik et Salih.",
+          "Chaque équipage adaptant son parcours à la houle et aux vents du jour, confirmez directement à bord l’itinéraire précis, l’heure de retour et le tarif."
+        ]
+      },
+      {
+        "h": "L’île de Salih (antique Caryanda) et les criques",
+        "p": [
+          "Face à la baie de Güvercinlik, dans le district de Bodrum (37°09'12\"N, 27°30'50\"E), l’île de Salih porte sur ses hauteurs orientales des pins et oliviers. Identifiée à l’antique Taramptos puis premier site de Caryanda avant son transfert sur le continent, elle figure dans le décret de la Ligue de Délos de 425/4 av. J.-C.",
+          "Son extrémité nord abrite d’importantes installations aquacoles, et d’autres anses orientales du golfe comportent des cages d’élevage ; les sorties touristiques sélectionnent en priorité les criques claires pour la baignade."
+        ],
+        "table": {
+          "caption": "Distances maritimes approximatives (en milles marins) depuis Port Iasos",
+          "headers": ["Port / baie / île", "Distance en mer", "Contexte"],
+          "rows": [
+            ["Güllük", "3 M", "Rive opposée · navette d’été MUTTAŞ 0-4 (~30 min)"],
+            ["Güvercinlik", "8 M", "Baie de Bodrum face à l’île de Salih"],
+            ["Türkbükü et Torba", "9–10 M", "Baies nord de la péninsule de Bodrum"],
+            ["Didim", "16 M", "Côte d’Aydın au nord-ouest"],
+            ["Yalıkavak", "19 M", "Extrémité ouest de la péninsule de Bodrum"],
+            ["Farmakonisi", "22 M", "Île grecque au large du golfe"],
+            ["Kalymnos et Leros", "28–32 M", "Traversées hauturières vers le Dodécanèse"]
+          ]
+        }
+      },
+      {
+        "h": "Conseils aux plaisanciers et piétons",
+        "p": [
+          "Le terminal commercial de Güllük chargeant bauxite et feldspath toute l’année, les yachts veillent à laisser libres les chenaux des vraquiers.",
+          "Hors saison estivale, excursions en mer et ligne 0-4 s’arrêtent : les balades littorales et la route vers Boğaziçi ou Kıyıkışlacık prennent le relais."
+        ]
+      }
+    ],
+    "faq": [
+      ["À quelle période circulent les bateaux de promenade ?", "Essentiellement de mai à octobre lorsque la mer est clémente."],
+      ["Quelles îles voit-on autour du golfe ?", "Selon les sorties, les circuits longent Tavşan, Büyük Ada, Domuz, Yılan, Metelik et l’île de Salih."],
+      ["Quelle est l’histoire de l’île de Salih ?", "Située face à Güvercinlik, elle correspond à l’antique Taramptos et au site initial de Caryanda mentionné dès 425/4 av. J.-C."],
+      ["Existe-t-il un ferry passagers vers la Grèce depuis Güllük ?", "Non, aucune liaison passagers internationale ne part de Güllük ; les milles cités concernent la navigation de plaisance."]
+    ]
+  },
+  "es": {
+    "slug": "gulluk-excursiones-en-barco-e-islas-del-golfo",
+    "title": "Excursiones en barco desde Güllük, islas y distancias náuticas",
+    "description": "Barcos de excursión desde Güllük de mayo a octubre, islas del golfo de Mandalya incluida Salih (antigua Carianda) y distancias desde Port Iasos.",
+    "answer": "Entre mayo y octubre zarpan desde el muelle de Güllük barcos de excursión hacia las calas del golfo e islas como Tavşan, Büyük Ada, Domuz, Yılan, Metelik y la isla de Salih. Por mar, apenas 3 millas náuticas separan Güllük de Kıyıkışlacık; confirme las paradas y horarios directamente en el muelle.",
+    "facts": [
+      ["Temporada de salidas", "Mayo–octubre · según viento y estado del mar"],
+      ["Islas del golfo", "Salih, Tavşan, Büyük Ada, Domuz, Yılan, Metelik"],
+      ["Isla de Salih", "Distrito de Bodrum · antigua Taramptos / Carianda"],
+      ["Isla griega cercana", "Farmakonisi, a 22 mn desde Gökliman"],
+      ["Nota ambiental", "Varias calas del este albergan granjas marinas"]
+    ],
+    "sections": [
+      {
+        "h": "Barcos de día desde el muelle central",
+        "p": [
+          "En los meses cálidos, junto al jardín de té municipal atracan barcos turísticos que recorren el golfo de Mandalya. Las guías locales señalan escalas habituales en torno a Tavşan, Büyük Ada, Domuz, Yılan, Metelik y la isla de Salih.",
+          "Como cada patrón adapta sus fondeaderos según el viento del día y las tarifas varían por temporada, conviene confirmar recorrido, hora de regreso y precio directamente en el muelle."
+        ]
+      },
+      {
+        "h": "Isla de Salih (antigua Carianda) y calas cercanas",
+        "p": [
+          "Situada frente a la bahía de Güvercinlik dentro del término de Bodrum (37°09'12\"N, 27°30'50\"E), la isla de Salih conserva pinares y olivares en sus lomas orientales. Corresponde a la antigua Taramptos y al emplazamiento insular primitivo de Carianda, documentada en las listas de la Liga de Delos en 425/4 a. C.",
+          "Su extremo norte alberga grandes instalaciones de acuicultura y energía solar, y en varias ensenadas orientales del golfo también existen viveros marinos, de modo que las embarcaciones buscan calas más despejadas para el baño."
+        ],
+        "table": {
+          "caption": "Distancias náuticas aproximadas en millas (mn) desde Port Iasos",
+          "headers": ["Puerto / bahía / isla", "Distancia por mar", "Referencia"],
+          "rows": [
+            ["Güllük", "3 mn", "Orilla opuesta · barco estival MUTTAŞ 0-4 (~30 min)"],
+            ["Güvercinlik", "8 mn", "Bahía de Bodrum frente a la isla de Salih"],
+            ["Türkbükü y Torba", "9–10 mn", "Bahías septentrionales de la península de Bodrum"],
+            ["Didim", "16 mn", "Costa de Aydın al noroeste fuera del golfo"],
+            ["Yalıkavak", "19 mn", "Extremo occidental de la península de Bodrum"],
+            ["Farmakonisi", "22 mn", "Isla griega frente a la boca del golfo"],
+            ["Kálimnos y Leros", "28–32 mn", "Travesías cercanas hacia el Dodecaneso"]
+          ]
+        }
+      },
+      {
+        "h": "Aviso para navegantes y viajeros en temporada baja",
+        "p": [
+          "El puerto comercial de Güllük recibe buques de bauxita y feldespato durante los doce meses, por lo que yates y barcas mantienen distancia libre respecto al muelle mercante.",
+          "Fuera de mayo–octubre cesan las excursiones marítimas y el barco 0-4; en invierno el litoral se recorre a pie o por carretera hacia Boğaziçi y Kıyıkışlacık."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿Cuándo operan los barcos turísticos desde Güllük?", "Generalmente entre mayo y octubre, condicionados por el viento."],
+      ["¿Qué islas suelen visitarse en el golfo?", "Las rutas varían según el patrón, pero suelen incluir tramos por Tavşan, Büyük Ada, Domuz, Yılan, Metelik y la isla de Salih."],
+      ["¿Qué pasado tiene la isla de Salih?", "En el distrito de Bodrum frente a Güvercinlik, fue la antigua Taramptos y origen de Carianda citada en el siglo V a. C."],
+      ["¿Hay ferris regulares de pasajeros a las islas griegas desde Güllük?", "No desde Güllük; las millas indicadas sirven solo como referencia de navegación."]
+    ]
+  }
+}

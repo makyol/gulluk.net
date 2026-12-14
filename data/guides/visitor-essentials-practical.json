@@ -1,0 +1,246 @@
+{
+  "id": "visitor-essentials-practical",
+  "category": "essentials",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "overview",
+    "public-transport-ferry",
+    "airport-transfer-bjv",
+    "family-and-senior-travel"
+  ],
+  "places": [
+    "belediye-cay-bahcesi",
+    "gulluk-ata-restoran",
+    "persembe-pazari",
+    "iasos"
+  ],
+  "sources": [
+    [
+      "Güllük, Milas (Vikipedi)",
+      "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"
+    ],
+    [
+      "Muğla Eczacı Odası (Nöbetçi Eczaneler)",
+      "https://www.muglaeczaciodasi.org.tr/nobetci-eczaneler"
+    ],
+    [
+      "T.C. Kültür ve Turizm Bakanlığı · Müzeler",
+      "https://muze.gov.tr/muze-detay?SectionId=MMO01&DistId=MRK"
+    ],
+    [
+      "MUTTAŞ 4-19 Güllük–Milas",
+      "https://ulasim.muttas.com.tr/hat/4-19-gulluk-milas-161"
+    ]
+  ],
+  "tr": {
+    "slug": "gulluk-pratik-bilgiler-ve-ipuclari",
+    "title": "Güllük pratik bilgiler, sağlık ve ziyaret ipuçları",
+    "description": "Güllük pratik bilgileri: Milas idari adresi (48670), 0252 alan kodu, acil 112, nöbetçi eczaneler, otobüste kart ve balık siparişi notları.",
+    "answer": "Güllük posta adresi ve resmi işlemlerde Bodrum değil Muğla’nın Milas ilçesine bağlı bir mahalledir (posta kodu 48670, alan kodu 0252, UTC+3). Acil durumlarda 112 aranır; en yakın devlet hastanesi Milas’tadır (~24 km). Güllük içindeki eczanelerin nöbet listesi Muğla Eczacı Odası’ndan doğrulanır.",
+    "facts": [
+      ["İdari adres", "Güllük Mahallesi, Milas / Muğla · Posta kodu 48670"],
+      ["Telefon ve saat", "Alan kodu 0252 · Zaman dilimi UTC+3"],
+      ["Acil ve hastane", "Acil 112 · 75. Yıl Milas Devlet Hastanesi (~24 km)"],
+      ["Nöbetçi eczane", "Güllük eczaneleri · Muğla Eczacı Odası listesi"],
+      ["Örenyeri ve seferler", "Gitmeden muze.gov.tr ve muttas.com.tr kontrolü"]
+    ],
+    "sections": [
+      {
+        "h": "İdari adres, saat dilimi ve kodlar",
+        "p": [
+          "Güllük, 6360 sayılı kanunun ardından Milas ilçesine bağlı mahalle statüsü kazanmıştır. Kargo, resmi belge veya taksi yönlendirmelerinde ilçeyi her zaman Milas olarak belirtmek karışıklığı önler; posta kodu 48670, Muğla il telefon alan kodu ise 0252’dir.",
+          "Bölge yıl boyunca UTC+3 saat dilimindedir. Yaz ve kış arasında saat değişikliği uygulanmaz."
+        ]
+      },
+      {
+        "h": "Sağlık, nöbetçi eczane ve yaz sıcağı",
+        "p": [
+          "Türkiye’de tek acil çağrı numarası 112’dir. Güllük merkezde günlük eczaneler hizmet verir; mesai dışında açık olan nöbetçi eczaneler Muğla Eczacı Odası sayfasından ilçe ve mahalle seçilerek günlük kontrol edilir.",
+          "En yakın devlet hastanesi yaklaşık 24 km uzaklıktaki 75. Yıl Milas Devlet Hastanesi’dir. Yaz aylarında — yakındaki Milas istasyonunun temmuz ve ağustos ortalaması ~36,7–36,8 °C olduğundan — öğle sıcağında antik kent yürüyüşlerini sabah veya ikindiye bırakmak rahatlık sağlar."
+        ]
+      },
+      {
+        "h": "Toplu taşıma, yemek ve müze kontrolü",
+        "p": [
+          "MUTTAŞ 4-19 (Milas) ve 4-20 (Bodrum) otobüslerinde temassız banka/kredi kartı geçerlidir; mevsimlik Iasos deniz otobüsü 0-4’ün sefer tarihlerini gitmeden muttas.com.tr adresinden kontrol edin.",
+          "Sahil restoranlarında lüfer, kefal, levrek veya çipura gibi balık çeşitleri ağırlığa ya da sezona göre değişebildiği için sipariş vermeden fiyatı doğrudan sormak yerinde olur. Örenyerleri ve açık hava müzelerinde (Iasos ve Balık Pazarı gibi) güncel açık olma durumunu muze.gov.tr üzerinden teyit edin."
+        ]
+      }
+    ],
+    "faq": [
+      ["Güllük posta kodu ve ilçesi nedir?", "Güllük, Muğla’nın Milas ilçesine bağlıdır; posta kodu 48670, telefon alan kodu 0252’dir."],
+      ["Güllük’te nöbetçi eczane nasıl bulunur?", "Güncel liste Muğla Eczacı Odası’nın muglaeczaciodasi.org.tr/nobetci-eczaneler sayfasından kontrol edilir."],
+      ["MUTTAŞ otobüslerinde kredi kartı geçiyor mu?", "Evet, Milas 4-19 ve Bodrum 4-20 hatlarında temassız kartla biniş mümkündür; diğer araçlar için biniş öncesi sorun."],
+      ["Fiyat ve açılış saatleri neden rehberde yok?", "Sezonluk ve günlük değişebildiği için sabit saat veya fiyat listelemiyoruz; resmi kurumlardan ve mekândan teyit edin."]
+    ]
+  },
+  "en": {
+    "slug": "gulluk-practical-visitor-guide",
+    "title": "Güllük practical visitor guide",
+    "description": "Essential practical facts for Güllük: Milas postal address (48670), 0252 code, 112 emergency, on-duty pharmacies, bus cards and fish pricing etiquette.",
+    "answer": "For addresses, deliveries and administration, Güllük belongs to Milas district in Muğla Province rather than Bodrum (postal code 48670, area code 0252, UTC+3). Dial 112 for emergencies; the nearest state hospital is in Milas (~24 km), and local on-duty pharmacies are published by the Muğla Chamber of Pharmacists.",
+    "facts": [
+      ["Official locality", "Güllük Mahallesi, Milas, Muğla · Postcode 48670"],
+      ["Codes & time zone", "Area code 0252 · UTC+3 year-round"],
+      ["Emergency & hospital", "112 · 75. Yıl Milas State Hospital (~24 km)"],
+      ["On-duty pharmacies", "Local chemists listed on muglaeczaciodasi.org.tr"],
+      ["Official checks", "Verify site status on muze.gov.tr & buses on muttas.com.tr"]
+    ],
+    "sections": [
+      {
+        "h": "District address, postcode and local codes",
+        "p": [
+          "Following Law No. 6360, Güllük became a neighbourhood (mahalle) of Milas district. Listing Milas rather than Bodrum on deliveries, car hire forms or clinic searches avoids routing errors; the postcode is 48670 and the provincial telephone prefix is 0252.",
+          "Turkey stays on UTC+3 throughout the year without summer or winter clock changes."
+        ]
+      },
+      {
+        "h": "Healthcare, pharmacies and summer heat",
+        "p": [
+          "The nationwide emergency number is 112. Güllük has local pharmacies in town, and the rotating after-hours on-duty pharmacy (nöbetçi eczane) schedule is posted daily on the Muğla Chamber of Pharmacists website.",
+          "The closest public hospital is 75. Yıl Milas Devlet Hastanesi about 24 km away in Milas. In July and August, when nearby Milas station daily highs average roughly 36.7–36.8 °C, open ruins such as Iasos or Euromos are far easier in early morning or late afternoon."
+        ]
+      },
+      {
+        "h": "Cards on buses, ordering fish and museum checks",
+        "p": [
+          "Contactless bank cards are accepted on MUTTAŞ buses (Line 4-19 to Milas and Line 4-20 to Bodrum). Because the seasonal 0-4 sea bus to Kıyıkışlacık pauses outside summer, always verify current operating dates at muttas.com.tr.",
+          "At harbourfront restaurants, ask the price per fish or portion before ordering sea bream, sea bass or seasonal bluefish. Before travelling to archaeological sites or open-air museums (such as Iasos or its Fish Market site), check current opening notices on muze.gov.tr."
+        ]
+      }
+    ],
+    "faq": [
+      ["What district and postcode is Güllük?", "Güllük is a neighbourhood of Milas district, Muğla Province, with postcode 48670 and area code 0252."],
+      ["How do I find an open pharmacy out of hours?", "Check the daily duty rota at the Muğla Chamber of Pharmacists (muglaeczaciodasi.org.tr/nobetci-eczaneler)."],
+      ["Can I pay with a bank card on buses from Güllük?", "MUTTAŞ buses accept contactless credit or debit cards; smaller dolmuş minibuses may still prefer cash."],
+      ["Where should I check ruin hours and ferry times?", "Use muze.gov.tr for archaeological sites and muttas.com.tr for current bus and summer ferry schedules."]
+    ]
+  },
+  "de": {
+    "slug": "gulluk-praktische-reisetipps",
+    "title": "Güllük praktische Reisetipps, Gesundheit und Alltag",
+    "description": "Praktische Infos für Güllük: Adresse im Kreis Milas (48670), Vorwahl 0252, Notruf 112, Notdienst-Apotheken, Kartenzahlung im Bus und Fischpreise.",
+    "answer": "Administrativ gehört Güllük nicht zu Bodrum, sondern zum Landkreis Milas in der Provinz Muğla (Postleitzahl 48670, Vorwahl 0252, UTC+3). Der allgemeine Notruf lautet 112, das nächste staatliche Krankenhaus liegt rund 24 km entfernt in Milas; Apotheken-Notdienste veröffentlicht die Apothekerkammer Muğla.",
+    "facts": [
+      ["Postanschrift", "Güllük Mahallesi, Milas / Muğla · PLZ 48670"],
+      ["Vorwahl & Zeitzone", "0252 · Ganzjährig UTC+3"],
+      ["Notruf & Klinik", "Notruf 112 · Staatliches Krankenhaus Milas (~24 km)"],
+      ["Notdienst-Apotheke", "Tagesaktuelle Liste auf muglaeczaciodasi.org.tr"],
+      ["Pflichtchecks", "Öffnungszeiten auf muze.gov.tr · Busse muttas.com.tr"]
+    ],
+    "sections": [
+      {
+        "h": "Kreis, Postleitzahl und Zeitzone",
+        "p": [
+          "Seit dem Kommunalgesetz Nr. 6360 ist Güllük ein Stadtteil (mahalle) von Milas. Bei Lieferadressen, Formularen oder Mietwagen vermeidet die Angabe „Milas“ Verwechslungen mit Bodrum; die Postleitzahl lautet 48670, die Festnetzvorwahl 0252.",
+          "Die Türkei nutzt ganzjährig die Zeitzone UTC+3 ohne Sommer-/Winterzeitumstellung."
+        ]
+      },
+      {
+        "h": "Gesundheit, Apothekendienst und Sommerhitze",
+        "p": [
+          "Die landesweite Notrufnummer für Rettung, Polizei und Feuerwehr lautet 112. In Güllük gibt es reguläre Apotheken; welche Apotheke nachts oder am Wochenende Dienst hat (nöbetçi eczane), weist täglich die Apothekerkammer Muğla aus.",
+          "Das nächste staatliche Krankenhaus befindet sich im rund 24 km entfernten Milas (75. Yıl Milas Devlet Hastanesi). Im Juli und August (an der Station Milas mittlere Tagesmaxima um 36,7–36,8 °C) empfiehlt sich für schattenlose Ruinen der frühe Morgen."
+        ]
+      },
+      {
+        "h": "Buskarten, Fischbestellung und Museumsprüfung",
+        "p": [
+          "Auf den MUTTAŞ-Linien 4-19 (Milas) und 4-20 (Bodrum) wird kontaktlose Zahlung per Bank- oder Kreditkarte akzeptiert. Ob das Saisonboot 0-4 nach Kıyıkışlacık bereits fährt, prüft man vorab auf muttas.com.tr.",
+          "Bei Fisch am Hafen empfiehlt sich wie üblich eine kurze Frage nach dem Preis vor der Bestellung. Vor dem Besuch antiker Stätten wie Iasos lohnt immer ein Abgleich auf muze.gov.tr, da Nebeneinrichtungen zeitweise geschlossen sein können."
+        ]
+      }
+    ],
+    "faq": [
+      ["Welche Postleitzahl und welchen Landkreis hat Güllük?", "Güllük liegt im Landkreis Milas (Provinz Muğla) mit Postleitzahl 48670 und Vorwahl 0252."],
+      ["Wie finde ich nachts eine geöffnete Apotheke?", "Die jeweils diensthabende Apotheke (nöbetçi eczane) steht täglich unter muglaeczaciodasi.org.tr/nobetci-eczaneler."],
+      ["Kann ich im MUTTAŞ-Bus mit Karte zahlen?", "Ja, auf den Linien 4-19 und 4-20 ist kontaktlose Kartenzahlung möglich; in kleinen Dolmuş empfiehlt sich Bargeld."],
+      ["Wo prüfe ich verlässliche Fahr- und Öffnungszeiten?", "Bus- und Sommerbootpläne auf muttas.com.tr, staatliche Ausgrabungen auf muze.gov.tr."]
+    ]
+  },
+  "fr": {
+    "slug": "gulluk-infos-pratiques-visiteurs",
+    "title": "Güllük : informations pratiques, santé et conseils sur place",
+    "description": "Repères pratiques à Güllük : adresse à Milas (48670), indicatif 0252, urgences 112, pharmacies de garde, carte bancaire en bus et poisson.",
+    "answer": "Sur le plan administratif et postal, Güllük relève du district de Milas dans la province de Muğla et non de Bodrum (code postal 48670, indicatif 0252, UTC+3). Le numéro d’urgence est le 112 ; l’hôpital public le plus proche se trouve à Milas (~24 km) et les pharmacies de garde figurent sur le site de l’Ordre de Muğla.",
+    "facts": [
+      ["Adresse officielle", "Güllük Mahallesi, Milas / Muğla · Code 48670"],
+      ["Codes et heure", "Indicatif 0252 · Fuseau UTC+3 toute l’année"],
+      ["Urgences et hôpital", "112 · Hôpital d’État de Milas (~24 km)"],
+      ["Pharmacies de garde", "Tour quotidien sur muglaeczaciodasi.org.tr"],
+      ["Vérifications utiles", "muze.gov.tr (sites) et muttas.com.tr (transports)"]
+    ],
+    "sections": [
+      {
+        "h": "Rattachement à Milas, code postal et heure locale",
+        "p": [
+          "Depuis la loi n° 6360, Güllük forme un quartier (mahalle) du district de Milas. Mentionner Milas plutôt que Bodrum pour une livraison ou une adresse évite toute confusion ; le code postal est 48670 et l’indicatif téléphonique régional 0252.",
+          "La Turquie conserve l’heure UTC+3 toute l’année sans changement saisonnier."
+        ]
+      },
+      {
+        "h": "Soins, pharmacies de garde et chaleur d’été",
+        "p": [
+          "Le numéro d’urgence unique est le 112. Güllük dispose de pharmacies de quartier dont la permanence de nuit et de week-end (nöbetçi eczane) est mise à jour chaque jour par l’Ordre des pharmaciens de Muğla.",
+          "L’hôpital public le plus proche est celui de Milas (75. Yıl Milas Devlet Hastanesi) à environ 24 km. En juillet et août, lorsque la station de Milas affiche 36,7–36,8 °C de maximale moyenne, privilégiez la matinée pour visiter les sites antiques."
+        ]
+      },
+      {
+        "h": "Paiement dans les bus, poisson et musées",
+        "p": [
+          "Les lignes de bus MUTTAŞ 4-19 (Milas) et 4-20 (Bodrum) acceptent la carte bancaire sans contact. La navette maritime saisonnière 0-4 vers Kıyıkışlacık ne circulant qu’en été, consultez muttas.com.tr avant le trajet.",
+          "Dans les restaurants du port, demandez le tarif avant de commander un poisson entier ou saisonnier. Enfin, vérifiez l’ouverture effective des ruines (y compris les annexes d’Iasos) sur muze.gov.tr."
+        ]
+      }
+    ],
+    "faq": [
+      ["Quel est le code postal et le district de Güllük ?", "Güllük dépend du district de Milas (province de Muğla), code postal 48670 et indicatif 0252."],
+      ["Où trouver la pharmacie de garde du jour ?", "Sur le portail officiel muglaeczaciodasi.org.tr/nobetci-eczaneler en sélectionnant le secteur."],
+      ["Peut-on payer par carte dans les bus MUTTAŞ ?", "Oui sur les lignes 4-19 et 4-20 par carte sans contact ; prévoyez des espèces pour les petits dolmuş."],
+      ["Où vérifier horaires de navette et d’accès aux ruines ?", "Sur muttas.com.tr pour les bus et bateaux et sur muze.gov.tr pour les sites archéologiques."]
+    ]
+  },
+  "es": {
+    "slug": "gulluk-informacion-practica-visitantes",
+    "title": "Güllük: información práctica, salud y consejos en destino",
+    "description": "Datos prácticos de Güllük: dirección en Milas (48670), prefijo 0252, emergencias 112, farmacias de guardia, tarjeta en autobús y pescado.",
+    "answer": "A efectos postales y administrativos, Güllük pertenece al distrito de Milas (provincia de Muğla), no a Bodrum (código postal 48670, prefijo 0252, huso UTC+3). Para emergencias marque el 112; el hospital público más cercano está en Milas (~24 km) y el Colegio de Farmacéuticos de Muğla publica las guardias diarias.",
+    "facts": [
+      ["Dirección oficial", "Güllük Mahallesi, Milas / Muğla · CP 48670"],
+      ["Prefijo y huso horario", "0252 · UTC+3 todo el año"],
+      ["Emergencias y hospital", "112 · Hospital Estatal de Milas (~24 km)"],
+      ["Farmacias de guardia", "Lista diaria en muglaeczaciodasi.org.tr"],
+      ["Consultas oficiales", "muze.gov.tr (yacimientos) y muttas.com.tr (rutas)"]
+    ],
+    "sections": [
+      {
+        "h": "Distrito de Milas, código postal y horario",
+        "p": [
+          "Tras la ley 6360, Güllük es un barrio (mahalle) del distrito de Milas. Indicar Milas y no Bodrum en envíos o formularios evita errores; el código postal es 48670 y el prefijo provincial es 0252.",
+          "Turquía mantiene el horario UTC+3 durante todo el año sin cambio estacional."
+        ]
+      },
+      {
+        "h": "Atención sanitaria, farmacias de guardia y calor estival",
+        "p": [
+          "El número único de emergencias es el 112. En Güllük hay farmacias locales cuya rotación nocturna y festiva (nöbetçi eczane) se consulta a diario en la web del Colegio de Farmacéuticos de Muğla.",
+          "El hospital público más próximo es el 75. Yıl Milas Devlet Hastanesi, a unos 24 km. En julio y agosto, con máximas medias en torno a 36,7–36,8 °C en la vecina Milas, conviene recorrer las ruinas al amanecer o a última hora."
+        ]
+      },
+      {
+        "h": "Tarjeta en autobús, precio del pescado y visitas",
+        "p": [
+          "Las líneas MUTTAŞ 4-19 (Milas) y 4-20 (Bodrum) admiten tarjeta bancaria sin contacto. Como el barco estival 0-4 a Kıyıkışlacık suspende servicio fuera de verano, confirme fechas en muttas.com.tr.",
+          "En los restaurantes portuarios conviene preguntar el precio del pescado antes de pedir según peso o temporada, y revisar en muze.gov.tr la apertura vigente de recintos como Iasos y su museo al aire libre."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿Qué código postal y distrito tiene Güllük?", "Pertenece al distrito de Milas (provincia de Muğla), código postal 48670 y prefijo 0252."],
+      ["¿Cómo consultar la farmacia de guardia?", "En la lista diaria oficial muglaeczaciodasi.org.tr/nobetci-eczaneler."],
+      ["¿Aceptan tarjeta los autobuses MUTTAŞ?", "Sí, las líneas 4-19 y 4-20 aceptan pago sin contacto; en los dolmuş pequeños conviene llevar efectivo."],
+      ["¿Dónde verificar horarios de barcos y ruinas?", "En muttas.com.tr para el barco de verano y en muze.gov.tr para yacimientos y museos."]
+    ]
+  }
+}

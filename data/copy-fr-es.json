@@ -5,11 +5,33 @@
     "headline": "Güllük",
     "intro": "Bateaux de pêche, entrepôts de pierre et Iasos de l’autre côté de l’eau. Güllük est un quartier-port de pêche de Milas, dans la province de Muğla, sur le golfe de Güllük, autrefois appelé Mandalya.",
     "art": "Illustration d’un port de pêche égéen",
-    "nav": ["Manger", "Dormir", "Découvrir", "Pour les pros"],
+    "nav": [
+      "Manger",
+      "Dormir",
+      "Découvrir",
+      "Pour les pros"
+    ],
     "trip": "En bateau vers Iasos",
-    "quick": ["À 15 min environ de l’aéroport", "Marché du jeudi", "De mai à octobre"],
+    "quick": [
+      "À 15 min environ de l’aéroport",
+      "Marché du jeudi",
+      "De mai à octobre"
+    ],
     "travelTitle": "Venir à Güllük",
-    "travel": [["10 km · 15 min", "Aéroport de Milas-Bodrum"], ["42 km · 40 min", "Centre de Bodrum"], ["24 km", "Centre de Milas"]],
+    "travel": [
+      [
+        "10 km · 15 min",
+        "Aéroport de Milas-Bodrum"
+      ],
+      [
+        "42 km · 40 min",
+        "Centre de Bodrum"
+      ],
+      [
+        "24 km",
+        "Centre de Milas"
+      ]
+    ],
     "travelNote": "Distances et durées approximatives. Güllük dépend du district de Milas.",
     "season": "La saison des bateaux et des plages va de mai à octobre. Le port fonctionne toute l’année. Le marché du jeudi se tient sur Gazhane Caddesi.",
     "boatTitle": "Iasos, de l’autre côté du golfe",
@@ -47,7 +69,12 @@
       "marina": "Les marinas situées du côté de Güllük et de Kıyıkışlacık se trouvent à environ 10 km de l’aéroport de Milas-Bodrum ou au fond d’une anse abritée.",
       "village": "Kıyıkışlacık est un petit village de pêcheurs installé au pied des ruines antiques d’Iasos, sur la rive opposée à Güllük.",
       "wetland": "La zone humide de Tuzla, près de Boğaziçi, est une zone importante pour les oiseaux où se rassemblent migrateurs et flamants en hiver.",
-      "canyon": "La grotte d’İncirliin, dans le canyon de Gökçeler, propose un parcours protégé de 155 m à environ 10 km de l’aéroport."
+      "canyon": "La grotte d’İncirliin, dans le canyon de Gökçeler, propose un parcours protégé de 155 m à environ 10 km de l’aéroport.",
+      "museum": "Le musée de Milas à Hisarbaşı expose des découvertes archéologiques du district ; vérifiez les horaires sur muze.gov.tr.",
+      "euromos": "À environ 12 km au nord-ouest de Milas, Euromos conserve 16 colonnes dressées du temple hadrianique de Zeus Lepsinos.",
+      "labraunda": "Aménagé en terrasses près d’Ortaköy, Labraunda fut le sanctuaire dynastique des Hécatomnides dédié à Zeus Labraundos.",
+      "becin": "À 5 km au sud de Milas, la cité médiévale de Beçin figure sur la liste indicative de l’UNESCO et abrite la médersa Ahmet Gazi de 1375.",
+      "bafa": "Le parc naturel du lac de Bafa et le village de Kapıkırı réunissent les vestiges d’Héraclée du Latmos et des sentiers côtiers."
     }
   },
   "es": {
@@ -56,11 +83,33 @@
     "headline": "Güllük",
     "intro": "Barcas de pesca, almacenes de piedra e Iasos al otro lado del agua. Güllük es un barrio portuario pesquero de Milas, en la provincia de Muğla, a orillas del golfo de Güllük, antiguamente llamado Mandalya.",
     "art": "Ilustración de un puerto pesquero del Egeo",
-    "nav": ["Comer", "Dormir", "Descubrir", "Para negocios"],
+    "nav": [
+      "Comer",
+      "Dormir",
+      "Descubrir",
+      "Para negocios"
+    ],
     "trip": "En barco a Iasos",
-    "quick": ["A unos 15 min del aeropuerto", "Mercado del jueves", "De mayo a octubre"],
+    "quick": [
+      "A unos 15 min del aeropuerto",
+      "Mercado del jueves",
+      "De mayo a octubre"
+    ],
     "travelTitle": "Cómo llegar a Güllük",
-    "travel": [["10 km · 15 min", "Aeropuerto de Milas-Bodrum"], ["42 km · 40 min", "Centro de Bodrum"], ["24 km", "Centro de Milas"]],
+    "travel": [
+      [
+        "10 km · 15 min",
+        "Aeropuerto de Milas-Bodrum"
+      ],
+      [
+        "42 km · 40 min",
+        "Centro de Bodrum"
+      ],
+      [
+        "24 km",
+        "Centro de Milas"
+      ]
+    ],
     "travelNote": "Distancias y tiempos aproximados. Güllük pertenece al distrito de Milas.",
     "season": "La temporada de barcos y playas va de mayo a octubre. El puerto funciona todo el año. El mercado del jueves se instala en Gazhane Caddesi.",
     "boatTitle": "Iasos, al otro lado del golfo",
@@ -98,7 +147,12 @@
       "marina": "Las marinas de las orillas de Güllük y Kıyıkışlacık se encuentran a unos 10 km del aeropuerto de Milas-Bodrum o en una cala resguardada.",
       "village": "Kıyıkışlacık es un pequeño pueblo pesquero junto a las ruinas de la antigua Iasos, frente a Güllük.",
       "wetland": "El humedal de Tuzla, junto a Boğaziçi, es un Área Importante para las Aves donde se reúnen aves migratorias y flamencos en invierno.",
-      "canyon": "La cueva de İncirliin, en el cañón de Gökçeler, ofrece un recorrido protegido de 155 m a unos 10 km del aeropuerto."
+      "canyon": "La cueva de İncirliin, en el cañón de Gökçeler, ofrece un recorrido protegido de 155 m a unos 10 km del aeropuerto.",
+      "museum": "El Museo de Milas en Hisarbaşı expone piezas arqueológicas de la comarca; confirme el horario en muze.gov.tr.",
+      "euromos": "A unos 12 km al noroeste de Milas, Euromos conserva 16 columnas en pie del templo de Zeus Lepsinos de época de Adriano.",
+      "labraunda": "Levantado en terrazas cerca de Ortaköy, Labraunda fue el santuario dinástico de los hecatómnidas dedicado a Zeus Labraundos.",
+      "becin": "A 5 km al sur de Milas, la ciudad medieval de Beçin figura en la Lista Indicativa UNESCO y conserva la madrasa Ahmet Gazi de 1375.",
+      "bafa": "El Parque Natural del lago Bafa y Kapıkırı reúnen las ruinas de Heraclea del Latmos y rutas a pie junto al lago."
     }
   }
 }

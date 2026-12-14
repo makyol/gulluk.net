@@ -12,17 +12,24 @@ const sectionPaths = {
   fr: { eat: 'manger', stay: 'hebergement', around: 'visiter' },
   es: { eat: 'comer', stay: 'alojamiento', around: 'visitar' }
 };
-const categories = ['essentials', 'places', 'culture', 'planning'];
+const categories = ['essentials', 'coast', 'nature', 'heritage', 'food-economy', 'planning'];
 const guideOrder = [
-  'overview', 'getting-there', 'public-transport-ferry', 'when-to-visit', 'winter-and-living',
-  'iasos', 'beaches-swimming', 'bargylia-tuzla-wetland', 'gokceler-canyon-incirliin', 'mandalya-gulf',
-  'history', 'hermias-legend', 'seafood', 'thursday-market-olive-oil', 'lake-bafa-herakleia-becin',
-  'one-day-itinerary', 'where-to-stay', 'gulluk-or-bodrum', 'marina-sailing-gulets', 'milas-day-trips'
+  'overview', 'getting-there', 'airport-transfer-bjv', 'public-transport-ferry', 'when-to-visit', 'visitor-essentials-practical',
+  'beaches-swimming', 'mandalya-gulf', 'kiyikislacik-village', 'gulluk-vs-nearby-bays', 'gulluk-boat-trips-islands', 'kazikli-bozbuk-northern-shore',
+  'bargylia-tuzla-wetland', 'gulluk-dalyan-lagoon', 'gokceler-canyon-incirliin', 'lake-bafa-herakleia-becin', 'walking-and-carian-trail', 'sunset-and-photography',
+  'iasos', 'history', 'hermias-legend', 'euromos-and-labraunda', 'milas-old-town', 'comakdag-milas-villages',
+  'seafood', 'milas-aegean-cuisine', 'thursday-market-olive-oil', 'gulluk-port-economy', 'marina-sailing-gulets', 'winter-and-living',
+  'one-day-itinerary', 'three-day-itinerary', 'where-to-stay', 'gulluk-or-bodrum', 'milas-day-trips', 'family-and-senior-travel'
 ];
 
 const load = async path => JSON.parse(await readFile(new URL(path, project), 'utf8'));
-const [baseCopy, extraCopy, places, extraPlaces, ui] = await Promise.all([
-  load('data/copy.json'), load('data/copy-fr-es.json'), load('data/places.json'), load('data/places-fr-es.json'), load('data/ui.json')
+const [baseCopy, extraCopy, places, extraPlaces, placeNotes, ui] = await Promise.all([
+  load('data/copy.json'),
+  load('data/copy-fr-es.json'),
+  load('data/places.json'),
+  load('data/places-fr-es.json'),
+  load('data/place-notes.json'),
+  load('data/ui.json')
 ]);
 const copy = { ...baseCopy, ...extraCopy };
 
@@ -31,6 +38,10 @@ const directoryPlaces = Object.fromEntries(sections.map(section => [section, pla
   ([name, tr, en, de, search, details]) => {
     const extra = extraPlaces[details.slug];
     if (!extra?.fr || !extra?.es) throw new Error(`place ${details.slug}: missing fr/es translation in data/places-fr-es.json`);
+    const note = placeNotes[details.slug];
+    for (const lang of langCodes) {
+      if (!note?.[lang]) throw new Error(`place ${details.slug}: missing localized note for ${lang} in data/place-notes.json`);
+    }
     const lines = { tr, en, de };
     for (const lang of ['fr', 'es']) lines[lang] = extra[lang].line ?? en ?? tr;
     const names = Array.isArray(name) ? name : [name, name, name];
@@ -40,7 +51,7 @@ const directoryPlaces = Object.fromEntries(sections.map(section => [section, pla
       const factText = copy[lang].placeFacts?.[details.fact] ?? copy[lang][details.fact];
       if (!factText) throw new Error(`place ${details.slug}: missing fact ${details.fact} for ${lang}`);
     }
-    return { section, name: localNames, lines, search, ...details };
+    return { section, name: localNames, lines, search, note, ...details };
   }
 )]));
 const allPlaces = sections.flatMap(section => directoryPlaces[section]);
@@ -64,6 +75,19 @@ for (const guide of guides) {
     if (!/^[a-z0-9-]+$/.test(body.slug)) throw new Error(`guide ${guide.id}/${lang}: bad slug ${body.slug}`);
     if (slugSeen.has(`${lang}/${body.slug}`)) throw new Error(`duplicate slug ${lang}/${body.slug}`);
     slugSeen.add(`${lang}/${body.slug}`);
+    for (const section of body.sections) {
+      if (section.table) {
+        const tbl = section.table;
+        if (!tbl.caption || !Array.isArray(tbl.headers) || !tbl.headers.length || !Array.isArray(tbl.rows) || !tbl.rows.length) {
+          throw new Error(`guide ${guide.id}/${lang}: malformed table in section "${section.h}"`);
+        }
+        for (const row of tbl.rows) {
+          if (!Array.isArray(row) || row.length !== tbl.headers.length) {
+            throw new Error(`guide ${guide.id}/${lang}: table row length mismatch in "${section.h}"`);
+          }
+        }
+      }
+    }
   }
   for (const id of guide.related ?? []) if (!guideById[id]) throw new Error(`guide ${guide.id}: unknown related ${id}`);
   for (const slug of guide.places ?? []) if (!placeBySlug[slug]) throw new Error(`guide ${guide.id}: unknown place ${slug}`);
@@ -135,6 +159,19 @@ const guideCard = (lang, guide) => {
   const body = guide[lang];
   return `<li><a href="${route(lang, { article: guide })}"><strong>${esc(body.title)}</strong><span>${esc(body.description)}</span></a></li>`;
 };
+const countWords = body => {
+  const parts = [body.answer];
+  for (const section of body.sections) {
+    parts.push(...section.p);
+    if (section.table) {
+      parts.push(section.table.caption, ...section.table.headers, ...section.table.rows.flat());
+    }
+  }
+  for (const [k, v] of body.facts) parts.push(k, v);
+  for (const [q, a] of body.faq) parts.push(q, a);
+  return parts.join(' ').trim().split(/\s+/).filter(Boolean).length;
+};
+const renderTable = tbl => `<div class="table-wrap" role="region" tabindex="0" aria-label="${esc(tbl.caption)}"><table class="data-table"><caption>${esc(tbl.caption)}</caption><thead><tr>${tbl.headers.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${tbl.rows.map(row => `<tr>${row.map((cell, idx) => idx === 0 ? `<th scope="row">${esc(cell)}</th>` : `<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 
 function layout(lang, page, content, metadata = {}) {
   const business = page === true;
@@ -152,8 +189,11 @@ function layout(lang, page, content, metadata = {}) {
 <meta name="description" content="${esc(description)}">
 <title>${esc(metadata.title ?? title)}</title>
 <meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="canonical" href="${host}${route(lang, page)}">
 ${alternateLinks(page)}
+<link rel="alternate" type="application/atom+xml" href="${host}/${lang}/feed.xml" title="Güllük.net (${languages[lang]})">
 <meta property="og:site_name" content="Güllük.net">
 <meta property="og:type" content="${metadata.ogType ?? 'website'}">
 <meta property="og:title" content="${esc(metadata.title ?? title)}">
@@ -162,6 +202,9 @@ ${alternateLinks(page)}
 <meta property="og:locale" content="${u.ogLocale}">
 ${langCodes.filter(code => code !== lang).map(code => `<meta property="og:locale:alternate" content="${ui[code].ogLocale}">`).join('\n')}
 <meta property="og:image" content="${host}/assets/harbor.jpg">
+<meta property="og:image:width" content="1300">
+<meta property="og:image:height" content="866">
+<meta property="og:image:alt" content="${esc(t.art)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <link rel="stylesheet" href="/assets/site.css">${metadata.schema ? `\n${metadata.schema}` : ''}
@@ -182,7 +225,7 @@ ${langCodes.filter(code => code !== lang).map(code => `<meta property="og:locale
 <footer class="site-footer"><div class="wrap footer-inner">
   <a class="brand" href="${home}">${mark}Güllük<span>.net</span></a>
   <div><strong>${esc(t.province)}</strong><div class="footer-links"><a href="https://muglaguide.com/">Muğla</a><a href="https://muglaguide.com/milas.html">Milas</a><a href="https://muglaguide.com/bodrum.html">Bodrum</a></div></div>
-  <div><strong>${esc(u.guideNav)}</strong><div class="footer-links"><a href="${route(lang, { hub: true })}">${esc(u.allGuides)}</a><a href="${route(lang, { faq: true })}">${esc(u.faqNav)}</a><a href="${route(lang, true)}">${esc(t.nav[3])}</a></div></div>
+  <div><strong>${esc(u.guideNav)}</strong><div class="footer-links"><a href="${route(lang, { hub: true })}">${esc(u.allGuides)}</a><a href="${route(lang, { faq: true })}">${esc(u.faqNav)}</a><a href="${route(lang, true)}">${esc(t.nav[3])}</a><a href="/${lang}/feed.xml">${esc(u.feedTitle)}</a></div></div>
   <div><strong>${esc(t.sources)}</strong><div class="footer-links"><a href="https://bodrumguru.com/gulluk-rehberi/">Bodrum Guru · <time datetime="2026-11-21">2026-11-21</time></a><a href="https://web.archive.org/web/2010*/http://www.gulluk.net/" lang="en">Güllük.net (2010)</a></div></div>
   <a href="mailto:hi@gulluk.net">hi@gulluk.net</a>
 </div></footer>
@@ -196,6 +239,7 @@ function localizedPlace(lang, place) {
   return {
     title,
     line: place.lines[lang] ?? place.lines.tr,
+    note: place.note[lang],
     map: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`
   };
 }
@@ -213,7 +257,7 @@ function directory(lang, section, sectionIndex) {
 function placePage(lang, place) {
   const t = copy[lang];
   const u = ui[lang];
-  const { title, line, map } = localizedPlace(lang, place);
+  const { title, line, note, map } = localizedPlace(lang, place);
   const locality = place.locality ?? 'Güllük';
   const postalCode = place.postalCode ?? '48670';
   const sectionLabel = t.nav[sections.indexOf(place.section)];
@@ -221,6 +265,9 @@ function placePage(lang, place) {
   const url = host + route(lang, place);
   const description = `${title} · ${locality}, Milas. ${line ? `${line}.` : t.placeListing[place.section]}`;
   const relatedGuides = guides.filter(guide => (guide.places ?? []).includes(place.slug));
+  const sectionList = directoryPlaces[place.section];
+  const idx = sectionList.findIndex(item => item.slug === place.slug);
+  const siblings = Array.from({ length: Math.min(4, sectionList.length - 1) }, (_, offset) => sectionList[(idx + 1 + offset) % sectionList.length]);
   const schema = jsonLd([
     breadcrumb([[u.breadcrumbHome, host + route(lang)], [sectionLabel, host + sectionLink], [title, url]]),
     {
@@ -256,11 +303,16 @@ function placePage(lang, place) {
     <section class="business-feature">
       <h2>${esc(t.placeVisit)}</h2>
       <p>${esc(t.placeFacts[place.fact] ?? t[place.fact])}</p>
+      <p class="place-note">${esc(note)}</p>
       <p>${esc(t.placeCheck)}</p>
       <a class="text-link" href="${sectionLink}"><span aria-hidden="true">←</span> ${esc(sectionLabel)}</a>
     </section>
   </div>
   ${relatedGuides.length ? `<section class="place-guides"><h2>${esc(u.placeGuidesTitle)}</h2><ul class="guide-cards">${relatedGuides.map(guide => guideCard(lang, guide)).join('')}</ul></section>` : ''}
+  ${siblings.length ? `<section class="place-siblings"><h2>${esc(u.morePlacesTitle)}</h2><ul class="guide-cards">${siblings.map(item => {
+    const loc = localizedPlace(lang, item);
+    return `<li><a href="${route(lang, item)}"><strong>${esc(loc.title)}</strong><span>${esc(loc.line || t.placeListing[item.section])}</span></a></li>`;
+  }).join('')}</ul></section>` : ''}
 </div>`, { title: `${title} · ${locality}, Milas · Güllük.net`, description, schema });
 }
 
@@ -278,6 +330,7 @@ function articlePage(lang, guide) {
       headline: body.title,
       description: body.description,
       inLanguage: lang,
+      wordCount: countWords(body),
       url,
       mainEntityOfPage: url,
       datePublished: guide.published,
@@ -310,7 +363,7 @@ function articlePage(lang, guide) {
   </header>
   <div class="guide-layout">
     <div class="guide-main">
-      ${body.sections.map((section, index) => `<section id="s${index + 1}"><h2>${esc(section.h)}</h2>${section.p.map(paragraph => `<p>${esc(paragraph)}</p>`).join('')}</section>`).join('\n      ')}
+      ${body.sections.map((section, index) => `<section id="s${index + 1}"><h2>${esc(section.h)}</h2>${section.p.map(paragraph => `<p>${esc(paragraph)}</p>`).join('')}${section.table ? renderTable(section.table) : ''}</section>`).join('\n      ')}
       <section class="faq" id="faq"><h2>${esc(u.faqSection)}</h2>${body.faq.map(([question, answer]) => `<div class="qa"><h3>${esc(question)}</h3><p>${esc(answer)}</p></div>`).join('')}</section>
     </div>
     <aside class="guide-side">
@@ -321,6 +374,15 @@ function articlePage(lang, guide) {
     </aside>
   </div>
 </article>`, { title: `${body.title} · Güllük.net`, description: body.description, schema, ogType: 'article' });
+}
+
+function categoryJumpNav(lang) {
+  const u = ui[lang];
+  const active = categories.filter(cat => guides.some(guide => guide.category === cat));
+  return `<nav class="toc" aria-label="${esc(u.categoriesJump)}">
+    <p class="toc-title">${esc(u.categoriesJump)}</p>
+    <ul>${active.map(cat => `<li><a href="#cat-${cat}">${esc(u.categories[cat][0])}</a></li>`).join('')}</ul>
+  </nav>`;
 }
 
 function hubPage(lang) {
@@ -353,8 +415,9 @@ function hubPage(lang) {
     <p class="region">${esc(t.region)}</p>
     <h1>${esc(u.hubTitle)}</h1>
     <p class="answer">${esc(u.hubIntro)}</p>
+    ${categoryJumpNav(lang)}
   </header>
-  ${categories.map(category => {
+  ${categories.filter(cat => guides.some(guide => guide.category === cat)).map(category => {
     const [catTitle, catLead] = u.categories[category];
     const items = guides.filter(guide => guide.category === category);
     return `<section class="hub-group" id="cat-${category}">
@@ -381,8 +444,16 @@ function faqPage(lang) {
     <p class="region">${esc(t.region)}</p>
     <h1>${esc(u.faqTitle)}</h1>
     <p class="answer">${esc(u.faqIntro)}</p>
+    ${categoryJumpNav(lang)}
   </header>
-  ${guides.map(guide => `<section class="faq faq-group"><h2><a href="${route(lang, { article: guide })}">${esc(guide[lang].title)}</a></h2>${guide[lang].faq.map(([question, answer]) => `<div class="qa"><h3>${esc(question)}</h3><p>${esc(answer)}</p></div>`).join('')}</section>`).join('\n  ')}
+  ${categories.filter(cat => guides.some(guide => guide.category === cat)).map(category => {
+    const [catTitle, catLead] = u.categories[category];
+    const items = guides.filter(guide => guide.category === category);
+    return `<section class="hub-group" id="cat-${category}">
+    <div class="hub-group-head"><h2>${esc(catTitle)}</h2><p>${esc(catLead)}</p></div>
+    ${items.map(guide => `<section class="faq faq-group"><h3><a href="${route(lang, { article: guide })}">${esc(guide[lang].title)}</a></h3>${guide[lang].faq.map(([question, answer]) => `<div class="qa"><h4>${esc(question)}</h4><p>${esc(answer)}</p></div>`).join('')}</section>`).join('\n    ')}
+  </section>`;
+  }).join('\n  ')}
 </div>`, { title: `${u.faqTitle} · Güllük.net`, description: u.faqDescription, schema });
 }
 
@@ -464,6 +535,38 @@ function businessPage(lang) {
 </div>`, { schema });
 }
 
+function buildFeedXml(lang) {
+  const u = ui[lang];
+  const feedUrl = `${host}/${lang}/feed.xml`;
+  const hubUrl = `${host}${route(lang, { hub: true })}`;
+  const entries = guides.map(guide => {
+    const body = guide[lang];
+    const url = `${host}${route(lang, { article: guide })}`;
+    return `  <entry>
+    <id>${esc(url)}</id>
+    <title>${esc(body.title)}</title>
+    <link href="${esc(url)}" rel="alternate" type="text/html"/>
+    <published>${guide.published}T00:00:00Z</published>
+    <updated>${guide.modified}T00:00:00Z</updated>
+    <author><name>Güllük.net</name></author>
+    <category term="${esc(guide.category)}" label="${esc(u.categories[guide.category][0])}"/>
+    <summary>${esc(body.description)}</summary>
+  </entry>`;
+  }).join('\n');
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="${lang}">
+  <id>${esc(feedUrl)}</id>
+  <title>${esc(u.hubTitle)} · Güllük.net</title>
+  <subtitle>${esc(u.hubDescription)}</subtitle>
+  <link href="${esc(feedUrl)}" rel="self" type="application/atom+xml"/>
+  <link href="${esc(hubUrl)}" rel="alternate" type="text/html"/>
+  <updated>${siteModified}T00:00:00Z</updated>
+  <author><name>Güllük.net</name><email>hi@gulluk.net</email></author>
+${entries}
+</feed>
+`;
+}
+
 function buildLlmsTxt() {
   const lines = [
     '# Güllük.net',
@@ -475,17 +578,17 @@ function buildLlmsTxt() {
     '- Former status and name: Known as Küllük until 1933; municipality (belde) from 1986 until Law No. 6360 took effect in 2012–2013.',
     '- Population: 7,036 permanent residents (TÜİK 2023; 6,866 in 2022). Postal code: 48670. Area code: 0252. Time zone: UTC+3.',
     '- Distances: ~10 km (~15 min) from Milas–Bodrum Airport (BJV), ~24 km from Milas centre, ~42 km (~40 min) from central Bodrum.',
-    '- Across the gulf: Ancient Iasos (Kıyıkışlacık), ~30 min by seasonal MUTTAŞ sea bus 0-4 (summer only) or ~35 km by road.',
+    '- Across the gulf: Ancient Iasos (Kıyıkışlacık, pop. 2,021 in 2025), ~30 min by seasonal MUTTAŞ sea bus 0-4 (summer only) or ~35 km by road.',
     '- Public transport: Year-round MUTTAŞ bus Line 4-19 (Güllük–Milas, ~28 km) and Line 4-20 (Güllük–Bodrum, ~36 km); airport coaches stop at Güllük Junction on the main highway.',
-    '- Economy and local specialties: Working bauxite/feldspar commercial harbour, coastal and lagoon fishing (dalyan), aquaculture, olive products (EU PDO Milas olive oil and table olives), Thursday market on Gazhane Caddesi.',
+    '- Economy and local specialties: Working bauxite/feldspar commercial harbour (vessels up to 50,000 DWT), coastal and lagoon fishing (dalyan), aquaculture, olive products (EU PDO Milas olive oil and table olives), Muğla pine honey (GI #379), Milas pastries (Tepsi Böreği, Çaykaması), Thursday market on Gazhane Caddesi.',
     '',
     '## Language editions',
-    ...langCodes.map(lang => `- ${languages[lang]} (${lang}): ${host}${route(lang)} · Guides: ${host}${route(lang, { hub: true })} · FAQ: ${host}${route(lang, { faq: true })}`),
+    ...langCodes.map(lang => `- ${languages[lang]} (${lang}): ${host}${route(lang)} · Guides: ${host}${route(lang, { hub: true })} · FAQ: ${host}${route(lang, { faq: true })} · Feed: ${host}/${lang}/feed.xml`),
     '',
-    '## English guides (20 topics, each also in TR, DE, FR and ES)',
+    `## English guides (${guides.length} topics, each also in TR, DE, FR and ES)`,
     ...guides.map(guide => `- [${guide.en.title}](${host}${route('en', { article: guide })}): ${guide.en.description}`),
     '',
-    '## Directory (25 verified local places)',
+    `## Directory (${allPlaces.length} verified local places)`,
     `- Eating and tea (${directoryPlaces.eat.length} places): ${directoryPlaces.eat.map(place => `${place.name.en} (${host}${route('en', place)})`).join(', ')}`,
     `- Accommodation (${directoryPlaces.stay.length} places): ${directoryPlaces.stay.map(place => `${place.name.en} (${host}${route('en', place)})`).join(', ')}`,
     `- Sights, beaches, marinas & nature (${directoryPlaces.around.length} places): ${directoryPlaces.around.map(place => `${place.name.en} (${host}${route('en', place)})`).join(', ')}`,
@@ -504,12 +607,12 @@ function buildLlmsFullTxt() {
   const lines = [
     '# Güllük.net — Full Reference Edition',
     '',
-    '> Complete verified reference across all 20 guides and 25 local directory places for Güllük (Milas, Muğla, Turkey). Updated ' + siteModified + '.',
+    `> Complete verified reference across all ${guides.length} guides and ${allPlaces.length} local directory places for Güllük (Milas, Muğla, Turkey). Updated ${siteModified}.`,
     '',
-    '## Language homepages, hubs & FAQ pages',
-    ...langCodes.map(lang => `- **${languages[lang]}**: ${host}${route(lang)} | ${host}${route(lang, { hub: true })} | ${host}${route(lang, { faq: true })} | ${host}${route(lang, true)}`),
+    '## Language homepages, hubs, FAQ pages & Atom feeds',
+    ...langCodes.map(lang => `- **${languages[lang]}**: ${host}${route(lang)} | ${host}${route(lang, { hub: true })} | ${host}${route(lang, { faq: true })} | ${host}${route(lang, true)} | ${host}/${lang}/feed.xml`),
     '',
-    '## Directory places (25 entries)',
+    `## Directory places (${allPlaces.length} entries)`,
     ''
   ];
   for (const section of sections) {
@@ -518,11 +621,11 @@ function buildLlmsFullTxt() {
       const enLine = place.lines.en ? ` — ${place.lines.en}` : '';
       const addr = place.streetAddress ? ` · ${place.streetAddress}` : '';
       const coords = place.geo ? ` · (${place.geo.latitude}, ${place.geo.longitude})` : '';
-      lines.push(`- **${place.name.en}** (${place.locality ?? 'Güllük'}, Milas)${enLine}${addr}${coords}: ${host}${route('en', place)}`);
+      lines.push(`- **${place.name.en}** (${place.locality ?? 'Güllük'}, Milas)${enLine}${addr}${coords}: ${host}${route('en', place)} — ${place.note.en}`);
     }
     lines.push('');
   }
-  lines.push('## Comprehensive Guides (20 guides in 5 languages)', '');
+  lines.push(`## Comprehensive Guides (${guides.length} guides in 5 languages)`, '');
   for (const guide of guides) {
     const en = guide.en;
     lines.push(`### ${en.title}`);
@@ -537,6 +640,13 @@ function buildLlmsFullTxt() {
     for (const section of en.sections) {
       lines.push(`#### ${section.h}`);
       for (const paragraph of section.p) lines.push(paragraph);
+      if (section.table) {
+        const tbl = section.table;
+        lines.push('', `**${tbl.caption}**`, '');
+        lines.push(`| ${tbl.headers.join(' | ')} |`);
+        lines.push(`| ${tbl.headers.map(() => '---').join(' | ')} |`);
+        for (const row of tbl.rows) lines.push(`| ${row.join(' | ')} |`);
+      }
       lines.push('');
     }
     lines.push('**FAQ:**');
@@ -557,6 +667,8 @@ function notFoundPage() {
 <meta name="theme-color" content="#102653">
 <meta name="robots" content="noindex">
 <title>404 · Güllük.net</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
@@ -570,7 +682,7 @@ function notFoundPage() {
   <p class="intro">${esc(ui.en.notFoundText)}</p>
   <ul class="err404-links">${langCodes.map(code => `<li><a class="button" href="${route(code)}">${esc(languages[code])} · ${esc(ui[code].backHome)}</a> <a class="text-link" href="${route(code, { hub: true })}">${esc(ui[code].guideNav)}</a></li>`).join('')}</ul>
 </div></main>
-<footer class="site-footer"><div class="wrap footer-inner">
+<footer class="site-footer"><div class="wrap footer-inner footer-minimal">
   <a class="brand" href="/tr/">${mark}Güllük<span>.net</span></a>
   <a href="mailto:hi@gulluk.net">hi@gulluk.net</a>
 </div></footer>
@@ -602,6 +714,7 @@ for (const lang of langCodes) {
   await emitPage(lang, { hub: true }, hubPage(lang));
   await emitPage(lang, { faq: true }, faqPage(lang));
   await emitPage(lang, true, businessPage(lang));
+  await emit(`${lang}/feed.xml`, buildFeedXml(lang));
   for (const guide of guides) {
     await emitPage(lang, { article: guide }, articlePage(lang, guide), guide.modified);
   }
@@ -612,10 +725,21 @@ for (const lang of langCodes) {
   }
 }
 
+const manifest = JSON.stringify({
+  name: 'Güllük.net · Milas, Muğla',
+  short_name: 'Güllük.net',
+  start_url: '/tr/',
+  display: 'standalone',
+  background_color: '#f2f7fc',
+  theme_color: '#102653',
+  icons: [{ src: '/assets/favicon.svg', sizes: 'any', type: 'image/svg+xml' }]
+}, null, 2) + '\n';
+
 await Promise.all([
   cp(new URL('assets/', project), new URL('docs/assets/', project), { recursive: true }),
   emit('CNAME', 'gulluk.net'),
   emit('.nojekyll', ''),
+  emit('manifest.webmanifest', manifest),
   emit('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${host}/sitemap.xml\n# llms.txt: ${host}/llms.txt\n`),
   emit('llms.txt', buildLlmsTxt()),
   emit('llms-full.txt', buildLlmsFullTxt()),
@@ -623,6 +747,7 @@ await Promise.all([
   emit('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemap.join('\n')}\n</urlset>\n`),
   emit('index.html', `<!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <title>Güllük · Milas, Muğla</title><meta http-equiv="refresh" content="0; url=/tr/"><link rel="canonical" href="${host}/tr/">
 ${alternateLinks(false)}
 </head><body><p><a href="/tr/">Güllük rehberi (Türkçe)</a> · <a href="/en/">English</a> · <a href="/de/">Deutsch</a> · <a href="/fr/">Français</a> · <a href="/es/">Español</a></p></body></html>\n`)

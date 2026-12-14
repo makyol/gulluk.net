@@ -23,5 +23,13 @@
   "kiyikislacik": {"fr": {"name": "Kıyıkışlacık", "line": "Village de pêcheurs près d’Iasos"}, "es": {"name": "Kıyıkışlacık", "line": "Pueblo pesquero junto a Iasos"}},
   "port-iasos-marina": {"fr": {"line": "Anse de Gökliman, Kıyıkışlacık · 150 places"}, "es": {"line": "Cala de Gökliman, Kıyıkışlacık · 150 amarres"}},
   "bargylia-tuzla-sulak-alani": {"fr": {"name": "Bargylia et zone humide de Tuzla", "line": "Boğaziçi · Vestiges cariens et oiseaux d’hiver"}, "es": {"name": "Bargylia y humedal de Tuzla", "line": "Boğaziçi · Ruinas carias y aves invernales"}},
-  "gokceler-kanyonu-incirliin": {"fr": {"name": "Canyon de Gökçeler et grotte d’İncirliin", "line": "Gökçeler · Sentier de grotte de 155 m et promenade dans la vallée"}, "es": {"name": "Cañón de Gökçeler y cueva de İncirliin", "line": "Gökçeler · Recorrido de 155 m por la cueva y paseo por el valle"}}
+  "gokceler-kanyonu-incirliin": {"fr": {"name": "Canyon de Gökçeler et grotte d’İncirliin", "line": "Gökçeler · Sentier de grotte de 155 m et promenade dans la vallée"}, "es": {"name": "Cañón de Gökçeler y cueva de İncirliin", "line": "Gökçeler · Recorrido de 155 m por la cueva y paseo por el valle"}},
+  "lagun-meze-balik-bogazici": {"fr": {"line": "Boğaziçi · Près de la zone humide de Tuzla"}, "es": {"line": "Boğaziçi · Junto al humedal de Tuzla"}},
+  "sahil-aparts-gulluk": {"fr": {"line": "Karamersin Caddesi · Centre du port"}, "es": {"line": "Karamersin Caddesi · Centro del puerto"}},
+  "kumkat-hotel-kiyikislacik": {"fr": {"line": "Kıyıkışlacık · Près d’Iasos"}, "es": {"line": "Kıyıkışlacık · Junto a Iasos"}},
+  "milas-muzesi": {"fr": {"name": "Musée de Milas", "line": "Hisarbaşı · Collections archéologiques"}, "es": {"name": "Museo de Milas", "line": "Hisarbaşı · Colección arqueológica"}},
+  "euromos-antik-kenti": {"fr": {"name": "Cité antique d’Euromos", "line": "Kızılcakuyu, Milas · Temple de Zeus Lepsinos"}, "es": {"name": "Ciudad antigua de Euromos", "line": "Kızılcakuyu, Milas · Templo de Zeus Lepsinos"}},
+  "labraunda-kutsal-alani": {"fr": {"name": "Sanctuaire de Labraunda", "line": "Ortaköy, Milas · Sanctuaire de Zeus en montagne"}, "es": {"name": "Santuario de Labraunda", "line": "Ortaköy, Milas · Santuario de Zeus en la montaña"}},
+  "becin-kalesi": {"fr": {"name": "Château de Beçin", "line": "Beçin, Milas · Liste indicative UNESCO"}, "es": {"name": "Castillo de Beçin", "line": "Beçin, Milas · Lista Indicativa UNESCO"}},
+  "bafa-golu-kapikiri": {"fr": {"name": "Lac de Bafa et Héraclée (Kapıkırı)", "line": "Kapıkırı, Milas · Parc naturel et cité antique"}, "es": {"name": "Lago Bafa y Heraclea (Kapıkırı)", "line": "Kapıkırı, Milas · Parque natural y ruinas antiguas"}}
 }

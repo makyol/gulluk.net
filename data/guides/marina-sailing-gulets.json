@@ -1,15 +1,38 @@
 {
   "id": "marina-sailing-gulets",
-  "category": "planning",
+  "category": "food-economy",
   "published": "2026-12-13",
   "modified": "2026-12-13",
-  "related": ["mandalya-gulf", "history", "beaches-swimming", "where-to-stay"],
-  "places": ["egesu-gulluk-marina", "port-iasos-marina", "iskele-ve-tas-depolar", "kiyikislacik", "urga-butik-otel"],
+  "related": [
+    "gulluk-boat-trips-islands",
+    "gulluk-port-economy",
+    "mandalya-gulf",
+    "kiyikislacik-village"
+  ],
+  "places": [
+    "egesu-gulluk-marina",
+    "port-iasos-marina",
+    "iskele-ve-tas-depolar",
+    "kiyikislacik",
+    "urga-butik-otel"
+  ],
   "sources": [
-    ["Güllük Egesu Marina", "https://www.egesumarina.com/"],
-    ["Iasos Port Marina", "https://www.portiasos.com/"],
-    ["Güllük, Milas (Vikipedi)", "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"],
-    ["Güllük Gezilecek Yerler (BodrumGuru)", "https://bodrumguru.com/gulluk-rehberi/"]
+    [
+      "Güllük Egesu Marina",
+      "https://www.egesumarina.com/"
+    ],
+    [
+      "Iasos Port Marina",
+      "https://www.portiasos.com/location.php"
+    ],
+    [
+      "Güllük, Milas (Vikipedi)",
+      "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"
+    ],
+    [
+      "Güllük Gezilecek Yerler (BodrumGuru)",
+      "https://bodrumguru.com/gulluk-rehberi/"
+    ]
   ],
   "tr": {
     "slug": "gulluk-marinalar-yelken-ve-gulet",
@@ -17,11 +40,26 @@
     "description": "Egesu Güllük Marina, Kıyıkışlacık’taki Port Iasos Marina, yazlık tekne turları ve Güllük’teki gulet yapım geçmişi hakkında sade rehber.",
     "answer": "Güllük Körfezi’nde iki marina hizmet verir: Güllük’te 350 bağlama kapasiteli Egesu Güllük Marina ve karşı kıyıdaki Gökliman Koyu’nda 150 yat kapasiteli Port Iasos Marina. İkisi de Milas-Bodrum Havalimanı’na yakın konumlarıyla bilinir. Ayrıca Türkçe Vikipedi’ye göre Bodrum çevresindeki gulet inşası ilk kez Güllük’te başlamıştır.",
     "facts": [
-      ["Egesu Güllük Marina", "Sıralık Caddesi · 350 tekne bağlama kapasitesi"],
-      ["Port Iasos Marina", "Gökliman Koyu, Kıyıkışlacık · 2013’te açıldı · 150 yat"],
-      ["Havalimanı erişimi", "Egesu Marina Milas-Bodrum Havalimanı’na yaklaşık 10 km"],
-      ["Gulet geçmişi", "Türkçe Vikipedi’ye göre Mehmet Uyav (Nami Kaptan’ın oğlu)"],
-      ["Yazlık turlar", "Limandan körfez adalarına ve koylarına günlük tekneler"]
+      [
+        "Egesu Güllük Marina",
+        "Sıralık Caddesi · 350 tekne bağlama kapasitesi"
+      ],
+      [
+        "Port Iasos Marina",
+        "Gökliman Koyu, Kıyıkışlacık · 2013’te açıldı · 150 yat"
+      ],
+      [
+        "Havalimanı erişimi",
+        "Egesu Marina ~10 km · Port Iasos Marina 32 km karayolu"
+      ],
+      [
+        "Gulet geçmişi",
+        "Türkçe Vikipedi’ye göre Mehmet Uyav (Nami Kaptan’ın oğlu)"
+      ],
+      [
+        "Yazlık turlar",
+        "Limandan körfez adalarına ve koylarına günlük tekneler"
+      ]
     ],
     "sections": [
       {
@@ -29,13 +67,48 @@
         "p": [
           "Güllük’ün güneybatı ucunda, Sıralık Caddesi üzerinde yer alan Egesu Güllük Marina (37°13’51” K, 27°35’09” D), Milas-Bodrum Havalimanı’na yaklaşık 10 km uzaklığıyla havalimanına en yakın marina konumundadır. 350 tekne bağlama kapasitesine sahiptir.",
           "Marina alanında restoran ve bar, havuz, fitness odası, çalışma alanı ve marina manzaralı konaklama odaları bulunur. Hemen bitişiğinde Sıralık Caddesi üzerinde yer alan Urga Butik Otel ile birlikte akşamüstü yürüyüşleri için sakin bir sahil hattı oluşturur."
-        ]
+        ],
+        "table": {
+          "caption": "Güllük Körfezi’ndeki iki marinanın karşılaştırması",
+          "headers": [
+            "Özellik",
+            "Egesu Güllük Marina",
+            "Port Iasos Marina"
+          ],
+          "rows": [
+            [
+              "Konum",
+              "Sıralık Caddesi, Güllük güneybatı ucu",
+              "Gökliman Koyu, Kıyıkışlacık"
+            ],
+            [
+              "Kapasite",
+              "350 tekne bağlama kapasitesi",
+              "150 yat bağlama kapasitesi (açılış 2013)"
+            ],
+            [
+              "Havalimanı (BJV)",
+              "Yaklaşık 10 km",
+              "Karayoluyla 32 km (Port Iasos verisi)"
+            ],
+            [
+              "Ortam",
+              "Kasaba kenarı marina ve yat kulübü",
+              "Koruyla çevrili sakin koy · Güllük’e 3 deniz mili"
+            ],
+            [
+              "Olanaklar ve yakınlık",
+              "Restoran, bar, havuz, çalışma alanı, konaklama",
+              "Didim 16 NM, Yalıkavak 19 NM, Kalimnos 28 NM, Leros 32 NM"
+            ]
+          ]
+        }
       },
       {
         "h": "Karşı kıyıdaki Port Iasos Marina",
         "p": [
           "Körfezin kuzeybatısında, Kıyıkışlacık’taki Gökliman Koyu’nda konumlanan Port Iasos Marina 2013 yılında açılmıştır ve 150 yatlık bağlama kapasitesi sunar. Doğayla iç içe, gözlerden uzak bir koyda yer alması nedeniyle daha sakin bir demirleme ortamı arayan tekneler tarafından tercih edilir.",
-          "Marina kaynaklarında konumunun Güllük, Güvercinlik, Torba, Gündoğan, Türkbükü ve Didim koylarının yanı sıra Yunanistan’ın Leros, Kalimnos ve Farmakonisi adalarına yakınlığı vurgulanır."
+          "Marina kaynaklarında konumunun Güllük (3 NM), Güvercinlik (8 NM), Türkbükü (9 NM), Torba (10 NM), Didim (16 NM) ve Yalıkavak (19 NM) koylarının yanı sıra Yunanistan’ın Farmakonisi (22 NM), Kalimnos (28 NM) ve Leros (32 NM) adalarına yakınlığı vurgulanır."
         ]
       },
       {
@@ -54,10 +127,22 @@
       }
     ],
     "faq": [
-      ["Güllük’te kaç marina vardır?", "Körfezde iki marina bulunur: Güllük tarafında 350 kapasiteli Egesu Güllük Marina ve Kıyıkışlacık Gökliman Koyu’nda 150 kapasiteli Port Iasos Marina."],
-      ["Egesu Güllük Marina havalimanına ne kadar uzaktır?", "Milas-Bodrum Havalimanı’na yaklaşık 10 km mesafededir; bu da mürettebat ve misafir değişimi için kısa transfer sağlar."],
-      ["Limandan tekne turuna çıkılır mı?", "Yaz sezonunda iskele çevresinden körfez koylarına ve adalarına günlük turlar düzenlenir; saat ve güzergâhları iskelede kontrol edin."],
-      ["Güllük limanı ticari gemilere de açık mı?", "Evet. Yat marinasının dışında Güllük Limanı yıl boyunca boksit ve feldspat sevkiyatı yapan ticari bir liman olarak çalışır."]
+      [
+        "Güllük’te kaç marina vardır?",
+        "Körfezde iki marina bulunur: Güllük tarafında 350 kapasiteli Egesu Güllük Marina ve Kıyıkışlacık Gökliman Koyu’nda 150 kapasiteli Port Iasos Marina."
+      ],
+      [
+        "Egesu Güllük Marina havalimanına ne kadar uzaktır?",
+        "Milas-Bodrum Havalimanı’na yaklaşık 10 km mesafededir; bu da mürettebat ve misafir değişimi için kısa transfer sağlar."
+      ],
+      [
+        "Limandan tekne turuna çıkılır mı?",
+        "Yaz sezonunda iskele çevresinden körfez koylarına ve adalarına günlük turlar düzenlenir; saat ve güzergâhları iskelede kontrol edin."
+      ],
+      [
+        "Güllük limanı ticari gemilere de açık mı?",
+        "Evet. Yat marinasının dışında Güllük Limanı yıl boyunca boksit ve feldspat sevkiyatı yapan ticari bir liman olarak çalışır."
+      ]
     ]
   },
   "en": {
@@ -66,11 +151,26 @@
     "description": "Guide to Egesu Güllük Marina (350 berths), Port Iasos Marina in Gökliman Cove, seasonal boat trips and Güllük’s wooden gulet-building roots.",
     "answer": "Two marinas serve the Gulf of Güllük: 350-berth Egesu Güllük Marina at the edge of town and 150-berth Port Iasos Marina across the water in Gökliman Cove, Kıyıkışlacık. Both sit within easy reach of Milas-Bodrum Airport. According to Turkish Wikipedia, wooden gulet building in the Bodrum area began in Güllük.",
     "facts": [
-      ["Egesu Güllük Marina", "Sıralık Caddesi · 350-berth capacity · 37°13’51”N, 27°35’09”E"],
-      ["Port Iasos Marina", "Gökliman Cove, Kıyıkışlacık · opened 2013 · 150 yachts"],
-      ["Airport access", "Egesu Marina is roughly 10 km from Milas-Bodrum Airport"],
-      ["Gulet roots", "Mehmet Uyav, son of Nami Kaptan from Crete (Turkish Wikipedia)"],
-      ["Day boats", "Summer trips from Güllük harbour to gulf coves and islands"]
+      [
+        "Egesu Güllük Marina",
+        "Sıralık Caddesi · 350-berth capacity · 37°13’51”N, 27°35’09”E"
+      ],
+      [
+        "Port Iasos Marina",
+        "Gökliman Cove, Kıyıkışlacık · opened 2013 · 150 yachts"
+      ],
+      [
+        "Airport access",
+        "Egesu Marina ~10 km · Port Iasos Marina 32 km by road"
+      ],
+      [
+        "Gulet roots",
+        "Mehmet Uyav, son of Nami Kaptan from Crete (Turkish Wikipedia)"
+      ],
+      [
+        "Day boats",
+        "Summer trips from Güllük harbour to gulf coves and islands"
+      ]
     ],
     "sections": [
       {
@@ -78,13 +178,48 @@
         "p": [
           "Egesu Güllük Marina sits on Sıralık Caddesi at the southwest end of Güllük (37°13'51\"N, 27°35'09\"E). Roughly 10 km from Milas-Bodrum Airport, it describes itself as the closest marina to the terminal and offers capacity for 350 boats.",
           "Shore facilities listed by the marina include a restaurant and bar, swimming pool, fitness room, workspace and a marina-view yacht club hotel. Together with neighbouring Urga Butik Otel along Sıralık Caddesi, the waterfront makes an easy evening walk from central Güllük."
-        ]
+        ],
+        "table": {
+          "caption": "Comparison of the two marinas on the Gulf of Güllük",
+          "headers": [
+            "Feature",
+            "Egesu Güllük Marina",
+            "Port Iasos Marina"
+          ],
+          "rows": [
+            [
+              "Location",
+              "Sıralık Caddesi, SW edge of Güllük",
+              "Gökliman Cove, Kıyıkışlacık"
+            ],
+            [
+              "Capacity",
+              "350 berths",
+              "150 yacht berths (opened 2013)"
+            ],
+            [
+              "Road distance to BJV",
+              "~10 km",
+              "32 km (Port Iasos figure)"
+            ],
+            [
+              "Setting",
+              "Edge-of-town harbour & yacht club",
+              "Sheltered wooded inlet · 3 NM from Güllük"
+            ],
+            [
+              "On-site & sea reach",
+              "Restaurant, bar, pool, fitness, rooms",
+              "Didim 16 NM, Yalıkavak 19 NM, Kalymnos 28 NM, Leros 32 NM"
+            ]
+          ]
+        }
       },
       {
         "h": "Port Iasos Marina across the gulf",
         "p": [
           "Across the water on the northwest edge of the bay, Port Iasos Marina opened in 2013 inside Gökliman Cove near Kıyıkışlacık. With 150 yacht berths in a sheltered wooded inlet, it suits boaters looking for a quieter mooring away from busy resort harbours.",
-          "Both marinas highlight proximity to Aegean bays around Bodrum and Didim — including Türkbükü, Torba, Güvercinlik and Gündoğan — as well as short passages toward the Greek islands of Leros, Kalymnos and Farmakonisi."
+          "Both marinas highlight proximity to Aegean bays around Bodrum and Didim — Port Iasos cites Güllük (3 NM), Güvercinlik (8 NM), Türkbükü (9 NM), Torba (10 NM), Didim (16 NM) and Yalıkavak (19 NM) — as well as short passages toward Farmakonisi (22 NM), Kalymnos (28 NM) and Leros (32 NM)."
         ]
       },
       {
@@ -103,10 +238,22 @@
       }
     ],
     "faq": [
-      ["How many marinas are in the Güllük Gulf?", "Two: 350-berth Egesu Güllük Marina in Güllük itself and 150-berth Port Iasos Marina in Gökliman Cove at Kıyıkışlacık."],
-      ["How close is Egesu Güllük Marina to the airport?", "About 10 km from Milas-Bodrum Airport, making crew changeovers straightforward."],
-      ["Can you take day boat trips from Güllük?", "Yes, during the May–October season day boats visit gulf islands and coves; check schedules and routes directly at the pier."],
-      ["Does commercial shipping use Güllük too?", "Yes. The commercial port ships regional bauxite and feldspar year-round alongside fishing boats and leisure yachts."]
+      [
+        "How many marinas are in the Güllük Gulf?",
+        "Two: 350-berth Egesu Güllük Marina in Güllük itself and 150-berth Port Iasos Marina in Gökliman Cove at Kıyıkışlacık."
+      ],
+      [
+        "How close is Egesu Güllük Marina to the airport?",
+        "About 10 km from Milas-Bodrum Airport, making crew changeovers straightforward."
+      ],
+      [
+        "Can you take day boat trips from Güllük?",
+        "Yes, during the May–October season day boats visit gulf islands and coves; check schedules and routes directly at the pier."
+      ],
+      [
+        "Does commercial shipping use Güllük too?",
+        "Yes. The commercial port ships regional bauxite and feldspar year-round alongside fishing boats and leisure yachts."
+      ]
     ]
   },
   "de": {
@@ -115,11 +262,26 @@
     "description": "Überblick zur Egesu Güllük Marina (350 Liegeplätze), Port Iasos Marina in Gökliman, sommerlichen Bootstouren und dem Ursprung des Gulet-Baus in Güllük.",
     "answer": "Am Golf von Güllük liegen zwei Marinas: die Egesu Güllük Marina mit 350 Liegeplätzen am Ortsrand und die Port Iasos Marina mit 150 Plätzen gegenüber in der Bucht Gökliman bei Kıyıkışlacık. Beide liegen günstig nahe dem Flughafen Milas-Bodrum. Laut türkischer Wikipedia begann der regionale Gulet-Holzschiffbau einst in Güllük.",
     "facts": [
-      ["Egesu Güllük Marina", "Sıralık Caddesi · 350 Liegeplätze · 37°13’51”N, 27°35’09”E"],
-      ["Port Iasos Marina", "Bucht Gökliman, Kıyıkışlacık · eröffnet 2013 · 150 Yachten"],
-      ["Flughafenanbindung", "Egesu Marina liegt rund 10 km vom Flughafen Milas-Bodrum"],
-      ["Gulet-Tradition", "Mehmet Uyav, Sohn von Nami Kaptan (türk. Wikipedia)"],
-      ["Ausflugsboote", "Im Sommer Tagestouren zu den Buchten und Inseln im Golf"]
+      [
+        "Egesu Güllük Marina",
+        "Sıralık Caddesi · 350 Liegeplätze · 37°13’51”N, 27°35’09”E"
+      ],
+      [
+        "Port Iasos Marina",
+        "Bucht Gökliman, Kıyıkışlacık · eröffnet 2013 · 150 Yachten"
+      ],
+      [
+        "Flughafenanbindung",
+        "Egesu Marina ~10 km · Port Iasos Marina 32 km Straße"
+      ],
+      [
+        "Gulet-Tradition",
+        "Mehmet Uyav, Sohn von Nami Kaptan (türk. Wikipedia)"
+      ],
+      [
+        "Ausflugsboote",
+        "Im Sommer Tagestouren zu den Buchten und Inseln im Golf"
+      ]
     ],
     "sections": [
       {
@@ -127,13 +289,48 @@
         "p": [
           "An der Sıralık Caddesi im Südwesten des Ortes liegt die Egesu Güllük Marina (37°13'51\"N, 27°35'09\"E). Mit rund 10 km Entfernung zum Flughafen Milas-Bodrum ist sie eine der am schnellsten erreichbaren Marinas der Region und bietet Platz für 350 Boote.",
           "Zur Anlage gehören Restaurant und Bar, Pool, Fitnessraum, Arbeitsbereich sowie Zimmer im Yachtclub-Hotel. Zusammen mit dem benachbarten Urga Butik Otel bildet die Uferstraße ein ruhiges Ziel für einen Abendspaziergang."
-        ]
+        ],
+        "table": {
+          "caption": "Vergleich der beiden Marinas am Golf von Güllük",
+          "headers": [
+            "Merkmal",
+            "Egesu Güllük Marina",
+            "Port Iasos Marina"
+          ],
+          "rows": [
+            [
+              "Lage",
+              "Sıralık Caddesi, Südwestrand von Güllük",
+              "Bucht Gökliman bei Kıyıkışlacık"
+            ],
+            [
+              "Kapazität",
+              "350 Liegeplätze",
+              "150 Yachtliegeplätze (eröffnet 2013)"
+            ],
+            [
+              "Flughafen BJV (Straße)",
+              "Etwa 10 km",
+              "32 km (Angabe Port Iasos)"
+            ],
+            [
+              "Umfeld",
+              "Ortsrand-Marina mit Yachtclub",
+              "Geschützte Waldbucht · 3 sm nach Güllük"
+            ],
+            [
+              "Ausstattung & Ziele",
+              "Restaurant, Bar, Pool, Fitness, Zimmer",
+              "Didim 16 sm, Yalıkavak 19 sm, Kalymnos 28 sm, Leros 32 sm"
+            ]
+          ]
+        }
       },
       {
         "h": "Port Iasos Marina auf der Gegenseite",
         "p": [
           "Gegenüber am Nordwestufer des Golfs wurde 2013 die Port Iasos Marina in der geschützten Bucht Gökliman bei Kıyıkışlacık eröffnet. Mit 150 Liegeplätzen in ruhiger Lage richtet sie sich an Yachten, die abseits der großen Zentren anlegen möchten.",
-          "Beide Marinas nennen als nahe Ziele die Buchten von Türkbükü, Torba, Güvercinlik, Gündoğan und Didim sowie die griechischen Inseln Leros, Kalymnos und Farmakonisi."
+          "Als nahe Seeziele nennt die Marina unter anderem Güllük (3 sm), Güvercinlik (8 sm), Türkbükü (9 sm), Torba (10 sm), Didim (16 sm) und Yalıkavak (19 sm) sowie die griechischen Inseln Farmakonisi (22 sm), Kalymnos (28 sm) und Leros (32 sm)."
         ]
       },
       {
@@ -152,10 +349,22 @@
       }
     ],
     "faq": [
-      ["Welche Marinas gibt es im Golf von Güllük?", "Zwei: die Egesu Güllük Marina (350 Liegeplätze) in Güllük und die Port Iasos Marina (150 Liegeplätze) in der Bucht Gökliman bei Kıyıkışlacık."],
-      ["Wie weit ist es von der Egesu Marina zum Flughafen?", "Rund 10 km bis zum Flughafen Milas-Bodrum, was kurze Transfers für Crews ermöglicht."],
-      ["Fahren ab Güllük Ausflugsboote zu Badebuchten?", "Ja, in der Sommersaison zwischen Mai und Oktober; genaue Touren und Zeiten erfährt man am Anleger."],
-      ["Herrscht im Golf auch Frachtverkehr?", "Ja, der Handelshafen von Güllük verschifft ganzjährig Bauxit und Feldspat aus dem Umland."]
+      [
+        "Welche Marinas gibt es im Golf von Güllük?",
+        "Zwei: die Egesu Güllük Marina (350 Liegeplätze) in Güllük und die Port Iasos Marina (150 Liegeplätze) in der Bucht Gökliman bei Kıyıkışlacık."
+      ],
+      [
+        "Wie weit ist es von der Egesu Marina zum Flughafen?",
+        "Rund 10 km bis zum Flughafen Milas-Bodrum, was kurze Transfers für Crews ermöglicht."
+      ],
+      [
+        "Fahren ab Güllük Ausflugsboote zu Badebuchten?",
+        "Ja, in der Sommersaison zwischen Mai und Oktober; genaue Touren und Zeiten erfährt man am Anleger."
+      ],
+      [
+        "Herrscht im Golf auch Frachtverkehr?",
+        "Ja, der Handelshafen von Güllük verschifft ganzjährig Bauxit und Feldspat aus dem Umland."
+      ]
     ]
   },
   "fr": {
@@ -164,11 +373,26 @@
     "description": "Guide d’Egesu Güllük Marina (350 places), de Port Iasos Marina à Gökliman, des excursions en mer et de l’histoire des goélettes gulet à Güllük.",
     "answer": "Le golfe de Güllük compte deux marinas : Egesu Güllük Marina (350 postes) au bout de la ville et Port Iasos Marina (150 yachts) dans l’anse abritée de Gökliman à Kıyıkışlacık. Toutes deux sont proches de l’aéroport de Milas-Bodrum. Selon Wikipédia en turc, la construction des gulets en bois de la région a débuté à Güllük.",
     "facts": [
-      ["Egesu Güllük Marina", "Sıralık Caddesi · 350 postes · 37°13’51”N, 27°35’09”E"],
-      ["Port Iasos Marina", "Anse de Gökliman, Kıyıkışlacık · ouverte en 2013 · 150 yachts"],
-      ["Accès aéroport", "Egesu Marina est à environ 10 km de Milas-Bodrum"],
-      ["Histoire des gulets", "Mehmet Uyav, fils de Nami Kaptan (Wikipédia en turc)"],
-      ["Sorties à la journée", "Excursions estivales vers les criques et îlots du golfe"]
+      [
+        "Egesu Güllük Marina",
+        "Sıralık Caddesi · 350 postes · 37°13’51”N, 27°35’09”E"
+      ],
+      [
+        "Port Iasos Marina",
+        "Anse de Gökliman, Kıyıkışlacık · ouverte en 2013 · 150 yachts"
+      ],
+      [
+        "Accès aéroport",
+        "Egesu Marina ~10 km · Port Iasos Marina 32 km par route"
+      ],
+      [
+        "Histoire des gulets",
+        "Mehmet Uyav, fils de Nami Kaptan (Wikipédia en turc)"
+      ],
+      [
+        "Sorties à la journée",
+        "Excursions estivales vers les criques et îlots du golfe"
+      ]
     ],
     "sections": [
       {
@@ -176,13 +400,48 @@
         "p": [
           "Située sur Sıralık Caddesi (37°13'51\"N, 27°35'09\"E), Egesu Güllük Marina se trouve à environ 10 km de l’aéroport de Milas-Bodrum, ce qui en fait la marina la plus proche du terminal. Elle dispose d’une capacité d’accueil de 350 bateaux.",
           "Sur place se trouvent restaurant, bar, piscine, salle de sport, espace de travail et chambres d’hôtel donnant sur les pontons. Avec Urga Butik Otel juste à côté, ce front de mer constitue une promenade agréable en fin d’après-midi."
-        ]
+        ],
+        "table": {
+          "caption": "Comparatif des deux marinas du golfe de Güllük",
+          "headers": [
+            "Critère",
+            "Egesu Güllük Marina",
+            "Port Iasos Marina"
+          ],
+          "rows": [
+            [
+              "Emplacement",
+              "Sıralık Caddesi, extrémité SO de Güllük",
+              "Anse de Gökliman, Kıyıkışlacık"
+            ],
+            [
+              "Capacité",
+              "350 postes",
+              "150 places (ouverte en 2013)"
+            ],
+            [
+              "Route aéroport BJV",
+              "Environ 10 km",
+              "32 km (donnée Port Iasos)"
+            ],
+            [
+              "Cadre",
+              "Port urbain et yacht-club",
+              "Anse boisée abritée · 3 milles de Güllük"
+            ],
+            [
+              "Services et rayon",
+              "Restaurant, bar, piscine, sport, chambres",
+              "Didim 16 M, Yalıkavak 19 M, Kalymnos 28 M, Leros 32 M"
+            ]
+          ]
+        }
       },
       {
         "h": "Port Iasos Marina face à Güllük",
         "p": [
           "Sur la rive nord-ouest du golfe, Port Iasos Marina a ouvert en 2013 dans l’anse de Gökliman, près de Kıyıkışlacık. Ses 150 places s’adressent aux plaisanciers en quête d’un mouillage abrité et discret à l’écart de l’agitation.",
-          "Les deux marinas mettent en avant l’accès rapide aux baies de Türkbükü, Torba, Güvercinlik, Gündoğan et Didim ainsi qu’aux îles grecques de Leros, Kalymnos et Farmakonisi."
+          "Les deux marinas mettent en avant l’accès rapide aux baies de Güllük (3 milles marins), Güvercinlik (8 M), Türkbükü (9 M), Torba (10 M), Didim (16 M) et Yalıkavak (19 M) ainsi qu’aux îles grecques de Farmakonisi (22 M), Kalymnos (28 M) et Leros (32 M)."
         ]
       },
       {
@@ -201,10 +460,22 @@
       }
     ],
     "faq": [
-      ["Combien de marinas trouve-t-on dans le golfe de Güllük ?", "Deux : Egesu Güllük Marina (350 places) à Güllük et Port Iasos Marina (150 places) dans l’anse de Gökliman à Kıyıkışlacık."],
-      ["L’aéroport est-il loin d’Egesu Marina ?", "Il se situe à environ 10 km, soit un transfert rapide pour les équipages et passagers."],
-      ["Peut-on faire des sorties en bateau à la journée ?", "Oui, entre mai et octobre depuis le quai de Güllük ; vérifiez les départs et itinéraires sur place."],
-      ["Y a-t-il du trafic de cargos dans le port ?", "Oui, le terminal commercial exporte toute l’année de la bauxite et du feldspath provenant de la région."]
+      [
+        "Combien de marinas trouve-t-on dans le golfe de Güllük ?",
+        "Deux : Egesu Güllük Marina (350 places) à Güllük et Port Iasos Marina (150 places) dans l’anse de Gökliman à Kıyıkışlacık."
+      ],
+      [
+        "L’aéroport est-il loin d’Egesu Marina ?",
+        "Il se situe à environ 10 km, soit un transfert rapide pour les équipages et passagers."
+      ],
+      [
+        "Peut-on faire des sorties en bateau à la journée ?",
+        "Oui, entre mai et octobre depuis le quai de Güllük ; vérifiez les départs et itinéraires sur place."
+      ],
+      [
+        "Y a-t-il du trafic de cargos dans le port ?",
+        "Oui, le terminal commercial exporte toute l’année de la bauxite et du feldspath provenant de la région."
+      ]
     ]
   },
   "es": {
@@ -213,11 +484,26 @@
     "description": "Guía de Egesu Güllük Marina (350 amarres), Port Iasos Marina en Gökliman, paseos en barco en verano y los orígenes de la goleta en Güllük.",
     "answer": "Dos marinas operan en el golfo de Güllük: Egesu Güllük Marina, con 350 amarres en el borde del pueblo, y Port Iasos Marina, con 150 puestos en la cala de Gökliman, junto a Kıyıkışlacık. Ambas quedan cerca del aeropuerto de Milas-Bodrum. Según Wikipedia en turco, la construcción tradicional de goletas de madera comenzó en Güllük.",
     "facts": [
-      ["Egesu Güllük Marina", "Sıralık Caddesi · 350 amarres · 37°13’51”N, 27°35’09”E"],
-      ["Port Iasos Marina", "Cala de Gökliman, Kıyıkışlacık · abierta en 2013 · 150 yates"],
-      ["Aeropuerto", "Egesu Marina está a unos 10 km de Milas-Bodrum"],
-      ["Tradición naval", "Mehmet Uyav, hijo de Nami Kaptan (Wikipedia en turco)"],
-      ["Barcos de día", "Salidas en verano desde el muelle hacia islas y calas"]
+      [
+        "Egesu Güllük Marina",
+        "Sıralık Caddesi · 350 amarres · 37°13’51”N, 27°35’09”E"
+      ],
+      [
+        "Port Iasos Marina",
+        "Cala de Gökliman, Kıyıkışlacık · abierta en 2013 · 150 yates"
+      ],
+      [
+        "Aeropuerto",
+        "Egesu Marina ~10 km · Port Iasos Marina 32 km por carretera"
+      ],
+      [
+        "Tradición naval",
+        "Mehmet Uyav, hijo de Nami Kaptan (Wikipedia en turco)"
+      ],
+      [
+        "Barcos de día",
+        "Salidas en verano desde el muelle hacia islas y calas"
+      ]
     ],
     "sections": [
       {
@@ -225,13 +511,48 @@
         "p": [
           "Situada en Sıralık Caddesi, en el extremo suroeste de Güllük (37°13'51\"N, 27°35'09\"E), Egesu Güllük Marina se encuentra a unos 10 km del aeropuerto de Milas-Bodrum y cuenta con capacidad para 350 embarcaciones.",
           "Dispone de restaurante y bar, piscina, gimnasio, zona de trabajo y habitaciones con vistas a los pantalanes. Junto al vecino Urga Butik Otel, conforma un frente costero tranquilo para pasear al atardecer."
-        ]
+        ],
+        "table": {
+          "caption": "Comparativa de las dos marinas del golfo de Güllük",
+          "headers": [
+            "Aspecto",
+            "Egesu Güllük Marina",
+            "Port Iasos Marina"
+          ],
+          "rows": [
+            [
+              "Ubicación",
+              "Sıralık Caddesi, extremo SO de Güllük",
+              "Cala de Gökliman, Kıyıkışlacık"
+            ],
+            [
+              "Capacidad",
+              "350 amarres",
+              "150 amarres (abierta en 2013)"
+            ],
+            [
+              "Distancia a BJV",
+              "Unos 10 km",
+              "32 km por carretera (dato de Port Iasos)"
+            ],
+            [
+              "Entorno",
+              "Marina urbana con club náutico",
+              "Cala arbolada abrigada · 3 mn a Güllük"
+            ],
+            [
+              "Servicios y rutas",
+              "Restaurante, bar, piscina, gimnasio, cuartos",
+              "Didim 16 mn, Yalıkavak 19 mn, Kálimnos 28 mn, Leros 32 mn"
+            ]
+          ]
+        }
       },
       {
         "h": "Port Iasos Marina en la orilla opuesta",
         "p": [
           "En el sector noroeste del golfo, Port Iasos Marina abrió en 2013 en la cala protegida de Gökliman, cerca de Kıyıkışlacık. Sus 150 amarres resultan adecuados para quienes buscan un fondeadero discreto y resguardado.",
-          "Ambas marinas destacan su cercanía a bahías como Türkbükü, Torba, Güvercinlik, Gündoğan y Didim, además de las islas griegas de Leros, Kálimnos y Farmakonisi."
+          "La marina señala distancias náuticas cortas hacia Güllük (3 millas), Güvercinlik (8), Türkbükü (9), Torba (10), Didim (16) y Yalıkavak (19), así como a las islas griegas de Farmakonisi (22), Kálimnos (28) y Leros (32)."
         ]
       },
       {
@@ -250,10 +571,22 @@
       }
     ],
     "faq": [
-      ["¿Cuántas marinas hay en el golfo de Güllük?", "Dos: Egesu Güllük Marina (350 amarres) en Güllük y Port Iasos Marina (150 amarres) en la cala de Gökliman, Kıyıkışlacık."],
-      ["¿A qué distancia queda el aeropuerto de Egesu Marina?", "A unos 10 km del aeropuerto de Milas-Bodrum, lo que facilita traslados rápidos para tripulaciones y viajeros."],
-      ["¿Salen excursiones diarias en barco desde Güllük?", "Sí, durante la temporada de mayo a octubre; los recorridos y horarios se consultan en el mismo muelle."],
-      ["¿Funciona el puerto comercial junto a las marinas?", "Sí. El puerto de carga de Güllük opera todo el año exportando bauxita y feldespato."]
+      [
+        "¿Cuántas marinas hay en el golfo de Güllük?",
+        "Dos: Egesu Güllük Marina (350 amarres) en Güllük y Port Iasos Marina (150 amarres) en la cala de Gökliman, Kıyıkışlacık."
+      ],
+      [
+        "¿A qué distancia queda el aeropuerto de Egesu Marina?",
+        "A unos 10 km del aeropuerto de Milas-Bodrum, lo que facilita traslados rápidos para tripulaciones y viajeros."
+      ],
+      [
+        "¿Salen excursiones diarias en barco desde Güllük?",
+        "Sí, durante la temporada de mayo a octubre; los recorridos y horarios se consultan en el mismo muelle."
+      ],
+      [
+        "¿Funciona el puerto comercial junto a las marinas?",
+        "Sí. El puerto de carga de Güllük opera todo el año exportando bauxita y feldespato."
+      ]
     ]
   }
 }

@@ -1,0 +1,247 @@
+{
+  "id": "family-and-senior-travel",
+  "category": "planning",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "where-to-stay",
+    "visitor-essentials-practical",
+    "beaches-swimming",
+    "gulluk-or-bodrum"
+  ],
+  "places": [
+    "manastir-halk-plaji",
+    "belediye-cay-bahcesi",
+    "gulluk-uno-elegance-otel",
+    "roseira-beach-resort",
+    "doga-cafe-restaurant"
+  ],
+  "sources": [
+    [
+      "Güllük, Milas (Vikipedi)",
+      "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"
+    ],
+    [
+      "Milas–Bodrum Airport (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Milas%E2%80%93Bodrum_Airport"
+    ],
+    [
+      "MUTTAŞ 4-19 Güllük–Milas",
+      "https://ulasim.muttas.com.tr/hat/4-19-gulluk-milas-161"
+    ],
+    [
+      "Muğla Eczacı Odası (Nöbetçi Eczaneler)",
+      "https://www.muglaeczaciodasi.org.tr/nobetci-eczaneler"
+    ]
+  ],
+  "tr": {
+    "slug": "aileler-ve-sakin-tatil-icin-gulluk",
+    "title": "Aileler ve sakin tatil arayanlar için Güllük uygun mu?",
+    "description": "Çocuklu aileler ve ileri yaşta sakin tatil arayanlar için Güllük: ~15 dk havalimanı yolu, düz sahil yürüyüşü, sığ koylar, sağlık ve zemin uyarıları.",
+    "answer": "Güllük, Milas–Bodrum Havalimanı’na yaklaşık 15 dakikalık kısa transferi, belediye çay bahçesi ile Egesu Marina arasındaki düz sahil hattı, rüzgâra kapalı sakin körfez kıyısı ve Bodrum’a göre gürültüsüz akşamlarıyla çocuklu aileler ve sakin tempo isteyenler için uygundur. Ancak yaz öğle sıcağı ile antik kentlerin taşlık zeminleri dikkate alınmalıdır.",
+    "facts": [
+      ["Havalimanı uzaklığı", "Yaklaşık 10 km · ~15 dakika doğrudan araç yolu"],
+      ["Kıyı yürüyüşü", "İskele, taş depolar ve Sıralık Caddesi boyunca düz hat"],
+      ["Plaj ve deniz", "Mayıs–ekim sezonunda Manastır halk plajı ve körfez koyları"],
+      ["Sağlık erişimi", "Merkez eczaneler · 75. Yıl Milas Devlet Hastanesi (~24 km)"],
+      ["Otobüs kolaylığı", "MUTTAŞ 4-19 ve 4-20 hatlarında temassız kart geçerli"]
+    ],
+    "sections": [
+      {
+        "h": "Kısa varış süresi ve düz sahil hattı",
+        "p": [
+          "Çocuklu aileler ve uzun karayolu aktarmasından kaçınan ileri yaş gezginler için Güllük’ün en belirgin avantajı, Milas–Bodrum Havalimanı’na (BJV) yalnızca ~10 km ve yaklaşık 15 dakika uzaklıkta olmasıdır; bu sayede geç saatteki uçuşlar sonrası Bodrum merkezindeki ~36–42 km’lik yola kıyasla konaklamaya hızla ulaşılır.",
+          "Kasaba içinde merkez iskele, Hermias heykeli, eski taş depolar ve Egesu Marina yönüne uzanan sahil yolu büyük ölçüde düzdür. Bu da akşam yürüyüşlerini veya market erişimini yokuş tırmanmadan yapılabilir kılar."
+        ]
+      },
+      {
+        "h": "Sakin körfez temposu, sağlık ve günlük ulaşım",
+        "p": [
+          "Büyük gece kulüplerinin bulunmayışı ve yerel mahalle dokusu akşam saatlerini daha dingin kılar. Mayıs–ekim döneminde Manastır halk plajı veya tekneyle ulaşılan Zeytinlikuyu sahili körfezin daha korunaklı sularında yüzme olanağı sunar.",
+          "Günlük yaşamda merkez eczaneler, Muğla Eczacı Odası üzerinden doğrulanan nöbetçi eczane sistemi, 112 acil hattı ve yaklaşık 24 km mesafedeki 75. Yıl Milas Devlet Hastanesi temel güvence sağlar; MUTTAŞ 4-19 ve 4-20 otobüslerinde de temassız kart kullanılır."
+        ]
+      },
+      {
+        "h": "Dikkat edilmesi gereken zemin ve mevsim koşulları",
+        "p": [
+          "Temmuz ve ağustos aylarında yakındaki Milas istasyonu sıcaklık ortalaması 36,7–36,8 °C’ye çıktığı için çocuklarla ve ileri yaşlılarla plaj ya da gezi saatlerini sabah ve ikindiye kaydırmak önemlidir; mayıs, haziran ve eylül çok daha yumuşak bir iklim sunar.",
+          "Ayrıca Iasos, Beçin Kalesi, Labraunda ve Gökçeler Kanyonu gibi yerlerde engebeli antik taşlar, basamaklar ve dar patikalar bulunduğu için hareket kısıtlılığı olan misafirlerin erişim ayrıntılarını gitmeden kontrol etmesi, otel plaj erişimi veya asansör durumunu ise doğrudan işletmeden sorması gerekir."
+        ]
+      }
+    ],
+    "faq": [
+      ["Güllük bebek arabası ve yürüyüş için uygun mu?", "Merkez iskele, taş depolar ve marina arasındaki sahil yürüyüşü düzdür; ancak çevredeki antik kentlerin içi taşlık ve engebelidir."],
+      ["Havalimanından Güllük’e yolculuk kısa mı?", "Evet, yaklaşık 10 km ve doğrudan araçla ~15 dakika sürer; havalimanı otobüsü yerine taksi tercih edilir."],
+      ["Çocuklu aileler ve yaşlılar için hangi aylar daha rahattır?", "Deniz sezonunda aşırı sıcaktan kaçınmak için mayıs, haziran ve eylül ayları temmuz–ağustosa kıyasla daha yumuşaktır."],
+      ["Yakında hastane ve eczane bulunur mu?", "Güllük merkezde eczaneler (nöbet listesi muglaeczaciodasi.org.tr’de) ve ~24 km mesafede Milas Devlet Hastanesi yer alır."]
+    ]
+  },
+  "en": {
+    "slug": "gulluk-for-families-and-relaxed-travel",
+    "title": "Güllük for families and relaxed, slow-paced travel",
+    "description": "Is Güllük good for families and older travellers? ~15-min BJV airport link, level waterfront promenade, sheltered beaches, pharmacies and terrain caveats.",
+    "answer": "Güllük works smoothly for families with children and travellers seeking a calmer pace: Milas–Bodrum Airport lies just ~10 km (~15 min) away, the harbourfront promenade between the pier and Egesu Marina is flat, and evenings stay quiet compared with Bodrum. Keep summer midday heat and uneven archaeological terrain in mind when planning outings.",
+    "facts": [
+      ["Airport transfer", "~10 km from BJV (~15 min direct car or taxi)"],
+      ["Walkability", "Mostly level seafront from pier & warehouses to Egesu Marina"],
+      ["Swimming", "Sheltered Manastır & Zeytinlikuyu beaches (May–October)"],
+      ["Medical access", "Town pharmacies · 75. Yıl Milas State Hospital (~24 km)"],
+      ["Local buses", "Daily MUTTAŞ 4-19 & 4-20 with contactless card payment"]
+    ],
+    "sections": [
+      {
+        "h": "Short airport arrival and a level harbour promenade",
+        "p": [
+          "Avoiding a long highway transfer after a flight makes a noticeable difference with young children or older family members. Güllük sits roughly 10 km (~15 minutes directly) from Milas–Bodrum Airport — well under half the distance to central Bodrum.",
+          "Along the bay itself, the waterfront stretch linking the municipal tea garden, historic stone warehouses and Sıralık Caddesi toward Egesu Marina stays mostly level, supporting evening walks and easy access to town cafés and shops without steep hills."
+        ]
+      },
+      {
+        "h": "Calmer evenings, sheltered beaches and local services",
+        "p": [
+          "With a working-town character rather than Bodrum-scale nightlife, evenings remain quiet and compact. During the May–October season, Manastır public beach in town and Zeytinlikuyu across the water at Kıyıkışlacık offer calm gulf bathing.",
+          "Everyday reassurance includes central pharmacies (after-hours duty rotas checked via the Muğla Chamber of Pharmacists), the 112 emergency service, 75. Yıl Milas State Hospital ~24 km inland, and contactless card payment on MUTTAŞ buses 4-19 and 4-20."
+        ]
+      },
+      {
+        "h": "Practical caveats: heat, beach access and ancient stones",
+        "p": [
+          "In July and August, nearby Milas averages daily highs around 36.7–36.8 °C; May, June and September give far gentler warmth for families while sea swimming remains above ~20 °C from May into autumn.",
+          "While town waterfront streets are level, ruins and natural sites such as Iasos, Beçin Castle, Labraunda and Gökçeler Canyon involve uneven ancient stone paving and steps. Always check lift access or shorefront entry directly with your chosen hotel before booking."
+        ]
+      }
+    ],
+    "faq": [
+      ["Is Güllük suitable for strollers and level walks?", "Town waterfront streets between the pier and Egesu Marina are largely flat, though archaeological ruins and canyons have uneven stone surfaces."],
+      ["How long is the airport ride for tired children or seniors?", "Roughly 15 minutes directly by taxi across ~10 km from BJV, avoiding highway junction waits."],
+      ["Which months feel mildest while the sea is warm?", "May, June and September combine warm sea water with softer daytime heat than peak July–August."],
+      ["Are pharmacies and hospital care close by?", "Yes — Güllük has town pharmacies with daily duty rotas online, and Milas State Hospital is about 24 km away."]
+    ]
+  },
+  "de": {
+    "slug": "gulluk-fuer-familien-und-ruhigen-urlaub",
+    "title": "Güllük für Familien und ruhige, entspannte Reisen",
+    "description": "Eignet sich Güllük für Familien und Senioren? ~15 Min. Flughafentransfer, ebene Uferpromenade, ruhige Buchten, Apotheken und Hinweise zu Wegen & Hitze.",
+    "answer": "Für Familien mit Kindern und Erholungssuchende bietet Güllük klare Vorteile: Der Flughafen Milas–Bodrum liegt nur ~10 km (~15 Min.) entfernt, die Uferfront zwischen Anleger und Egesu Marina verläuft eben, und abends bleibt es ruhig. Zu beachten sind vor allem die Julihitze sowie unebenes Steinpflaster in antiken Stätten.",
+    "facts": [
+      ["Flughafenweg", "~10 km ab BJV (~15 Min. direkte Fahrt)"],
+      ["Begehbarkeit", "Weitgehend eben vom Anleger bis zur Egesu Marina"],
+      ["Baden", "Geschützter Golf bei Manastır & Zeytinlikuyu (Mai–Oktober)"],
+      ["Gesundheitswesen", "Apotheken im Ort · Staatliches Krankenhaus Milas (~24 km)"],
+      ["Busverkehr", "Täglich MUTTAŞ 4-19 & 4-20 mit kontaktloser Karte"]
+    ],
+    "sections": [
+      {
+        "h": "Kurze Anreise und ebene Uferpromenade",
+        "p": [
+          "Gerade nach einem Flug mit Kindern oder älteren Mitreisenden zahlt sich die Nähe zum Flughafen Milas–Bodrum aus: Etwa 10 km (~15 Minuten per Taxi) ersparen die lange Weiterfahrt auf der Halbinsel Bodrum.",
+          "Im Ortszentrum bleibt der Uferweg zwischen Teegarten, steinernen Lagerhäusern und Sıralık Caddesi Richtung Egesu Marina weitgehend flach, sodass abendliche Spaziergänge ohne starke Steigungen möglich sind."
+        ]
+      },
+      {
+        "h": "Ruhiger Rhythmus, ruhiges Meer und Alltagsversorgung",
+        "p": [
+          "Statt Großstadt-Nachtleben prägt der Hafenalltag den Abend. In der Badesaison von Mai bis Oktober bieten der öffentliche Strand von Manastır im Ort und Zeytinlikuyu drüben bei Kıyıkışlacık ruhige Ufer im geschützten Golf.",
+          "Apotheken im Ort samt Online-Notdienstplan der Apothekerkammer Muğla, Notruf 112, das ~24 km entfernte Krankenhaus in Milas sowie kontaktlose Kartenzahlung in den MUTTAŞ-Bussen 4-19 und 4-20 erleichtern die Organisation."
+        ]
+      },
+      {
+        "h": "Ehrliche Hinweise zu Hitze und Ausflugszielen",
+        "p": [
+          "Im Juli und August erreichen die Tagesmaxima im nahen Milas durchschnittlich 36,7–36,8 °C; Mai, Juni und September sind für Familien und ältere Reisende deutlich angenehmer, während das Meer etwa von Mai bis in den Herbst warm bleibt.",
+          "Während die Hafenfront flach bleibt, weisen Stätten wie Iasos, Burg Beçin, Labraunda oder die Gökçeler-Schlucht Stufen und unebenes Natursteinpflaster auf. Erfragen Sie Barrierefreiheit und Strandzugang Ihres Hotels stets direkt vor der Buchung."
+        ]
+      }
+    ],
+    "faq": [
+      ["Eignet sich die Promenade für Kinderwagen oder leichte Spaziergänge?", "Ja, der Uferabschnitt zwischen Anleger und Egesu Marina ist weitgehend eben; Ausgrabungen im Umland haben jedoch unebene Steinwege."],
+      ["Wie lang ist die Fahrt vom Flughafen nach Güllük?", "Rund 15 Minuten auf ~10 km im direkten Taxi vom Terminal BJV."],
+      ["Welche Monate passen am besten für gemäßigtes Badewetter?", "Mai, Juni und September bieten warmes Meerwasser bei deutlich milderen Nachmittagen als Juli und August."],
+      ["Wie steht es um Apotheken und medizinische Hilfe?", "In Güllük gibt es örtliche Apotheken (Notdienstplan auf muglaeczaciodasi.org.tr); das staatliche Krankenhaus in Milas liegt ca. 24 km entfernt."]
+    ]
+  },
+  "fr": {
+    "slug": "gulluk-en-famille-et-sejour-calme",
+    "title": "Güllük en famille et pour un séjour calme et accessible",
+    "description": "Güllük avec enfants ou seniors : transfert de ~15 min depuis BJV, promenade plate sur le quai, baignade abritée, pharmacies et précautions de terrain.",
+    "answer": "Güllük convient bien aux familles et aux voyageurs privilégiant un rythme paisible : l’aéroport de Milas–Bodrum est à ~10 km (~15 min), le bord de mer entre jetée et Egesu Marina est plat et les soirées restent calmes comparées à Bodrum. Tenez compte toutefois de la chaleur de plein été et des sols pierreux des ruines.",
+    "facts": [
+      ["Trajet aéroport", "~10 km depuis BJV (~15 min directs en taxi)"],
+      ["Marche en ville", "Front de mer plat de la jetée à Egesu Marina"],
+      ["Baignade", "Eaux abritées de Manastır et Zeytinlikuyu (mai–octobre)"],
+      ["Santé", "Pharmacies en ville · Hôpital d’État de Milas (~24 km)"],
+      ["Bus quotidiens", "MUTTAŞ 4-19 et 4-20 avec paiement sans contact"]
+    ],
+    "sections": [
+      {
+        "h": "Arrivée rapide et promenade côtière de plain-pied",
+        "p": [
+          "Éviter un long transfert routier après l’atterrissage reste précieux avec de jeunes enfants ou des voyageurs âgés : Güllük se trouve à environ 10 km (~15 minutes en voiture directe) de l’aéroport de Milas–Bodrum, bien plus près que le centre de Bodrum.",
+          "Sur place, la promenade reliant jardin de thé, entrepôts de pierre et Sıralık Caddesi vers Egesu Marina suit un tracé pratiquement plat, facilitant les sorties du soir et l’accès aux commerces sans côtes abruptes."
+        ]
+      },
+      {
+        "h": "Calme du soir, plages abritées et services de proximité",
+        "p": [
+          "Loin des boîtes de nuit de Bodrum, les soirées gardent un rythme de bourg portuaire tranquille. De mai à octobre, la plage publique de Manastır dans le centre et celle de Zeytinlikuyu à Kıyıkışlacık offrent des eaux calmes dans le golfe.",
+          "Des pharmacies locales (gardes consultables sur le site de l’Ordre de Muğla), le numéro d’urgence 112, l’hôpital public de Milas à ~24 km et les bus MUTTAŞ 4-19/4-20 équipés du paiement sans contact apportent un cadre pratique."
+        ]
+      },
+      {
+        "h": "Points de vigilance : chaleur estivale et sols anciens",
+        "p": [
+          "En juillet et août, la station voisine de Milas atteint ~36,7–36,8 °C de maximale moyenne : mai, juin et septembre offrent donc un confort nettement meilleur avec une mer baignable dès le printemps jusqu’à l’automne.",
+          "En revanche, les sites antiques et naturels (Iasos, Beçin, Labraunda, canyon de Gökçeler) comportent marches et pierres irrégulières ; renseignez-vous aussi directement auprès des hôtels sur la présence d’ascenseurs ou d’accès plage."
+        ]
+      }
+    ],
+    "faq": [
+      ["Le centre de Güllük convient-il aux poussettes et promenades faciles ?", "Oui, le front de mer entre la jetée et Egesu Marina est très plat ; prévoyez toutefois des sols caillouteux dans les ruines extérieures."],
+      ["Combien de temps dure le transfert aéroportuaire ?", "Environ 15 minutes en taxi direct sur ~10 km depuis BJV."],
+      ["Quels mois choisir pour éviter la grande chaleur en famille ?", "Mai, juin et septembre concilient eau douce et températures nettement plus supportables que juillet–août."],
+      ["Où se trouvent pharmacies et hôpital ?", "Des pharmacies sont implantées à Güllük (gardes sur muglaeczaciodasi.org.tr) et l’hôpital public de Milas se situe à ~24 km."]
+    ]
+  },
+  "es": {
+    "slug": "gulluk-en-familia-y-viaje-tranquilo",
+    "title": "Güllük en familia y para viajeros que buscan calma",
+    "description": "¿Es Güllük adecuado para familias y mayores? Traslado de ~15 min desde BJV, paseo llano, aguas tranquilas, farmacias y avisos de terreno y calor.",
+    "answer": "Güllük resulta muy cómodo para familias con niños y viajeros de ritmo sosegado: el aeropuerto BJV queda a solo ~10 km (~15 min), el paseo marítimo entre el muelle y Egesu Marina es llano y las noches son tranquilas frente a Bodrum. Conviene tener presentes el calor de pleno verano y las piedras irregulares de los yacimientos.",
+    "facts": [
+      ["Traslado aéreo", "~10 km desde BJV (~15 min directos en taxi o coche)"],
+      ["Paseo urbano", "Frente llano del muelle a Egesu Marina"],
+      ["Baño seguro", "Aguas abrigadas en Manastır y Zeytinlikuyu (mayo–octubre)"],
+      ["Sanidad", "Farmacias locales · Hospital Estatal de Milas (~24 km)"],
+      ["Autobuses", "MUTTAŞ 4-19 y 4-20 diarios con tarjeta sin contacto"]
+    ],
+    "sections": [
+      {
+        "h": "Llegada corta desde el aeropuerto y paseo llano",
+        "p": [
+          "Evitar traslados largos tras el vuelo ayuda mucho con niños pequeños o personas mayores: Güllük está a unos 10 km (~15 minutos en coche) del aeropuerto de Milas–Bodrum, menos de la mitad del camino hasta el centro de Bodrum.",
+          "En el pueblo, la acera costera entre el jardín de té, los almacenes de piedra y Sıralık Caddesi rumbo a Egesu Marina es casi totalmente llana, lo que facilita caminar sin cuestas."
+        ]
+      },
+      {
+        "h": "Noches tranquilas, golfo resguardado y servicios básicos",
+        "p": [
+          "Sin grandes discotecas nocturnas, el ambiente nocturno conserva ritmo local. Entre mayo y octubre, la playa pública de Manastır en Güllük y la de Zeytinlikuyu junto a Kıyıkışlacık permiten bañarse en aguas calmadas dentro del golfo.",
+          "Para mayor tranquilidad, el pueblo dispone de farmacias (con guardias consultables en el Colegio de Muğla), emergencias 112, el hospital estatal de Milas a ~24 km y pago sin contacto en las líneas MUTTAŞ 4-19 y 4-20."
+        ]
+      },
+      {
+        "h": "Advertencias útiles: calor veraniego y firme de las ruinas",
+        "p": [
+          "En julio y agosto la vecina estación de Milas promedia 36,7–36,8 °C de máxima; mayo, junio y septiembre brindan temperaturas mucho más amables manteniendo el mar agradable.",
+          "Aunque el centro costero es llano, enclaves como Iasos, Beçin, Labraunda o el cañón de Gökçeler presentan peldaños y pavimentos antiguos irregulares; consulte también directamente con su alojamiento si dispone de ascensor o acceso cómodo a la orilla."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿Es práctico Güllük para ir con carrito infantil o caminar sin pendientes?", "Sí en el paseo entre el muelle y Egesu Marina; en cambio los yacimientos arqueológicos presentan piedras y escalones."],
+      ["¿Cuánto dura el trayecto desde el aeropuerto BJV?", "Aproximadamente 15 minutos en taxi directo para unos 10 km."],
+      ["¿Qué meses son más suaves para viajar en familia?", "Mayo, junio y septiembre ofrecen mar templado y menos calor extremo que julio y agosto."],
+      ["¿Hay farmacias y hospital cerca?", "Güllük tiene farmacias céntricas (guardias en muglaeczaciodasi.org.tr) y el Hospital de Milas está a unos 24 km."]
+    ]
+  }
+}

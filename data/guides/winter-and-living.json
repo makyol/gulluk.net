@@ -1,15 +1,37 @@
 {
   "id": "winter-and-living",
-  "category": "essentials",
+  "category": "food-economy",
   "published": "2026-12-13",
   "modified": "2026-12-13",
-  "related": ["when-to-visit", "public-transport-ferry", "overview", "bargylia-tuzla-wetland"],
-  "places": ["persembe-pazari", "doga-cafe-restaurant", "belediye-cay-bahcesi", "egesu-gulluk-marina"],
+  "related": [
+    "gulluk-port-economy",
+    "when-to-visit",
+    "family-and-senior-travel",
+    "thursday-market-olive-oil"
+  ],
+  "places": [
+    "persembe-pazari",
+    "doga-cafe-restaurant",
+    "belediye-cay-bahcesi",
+    "egesu-gulluk-marina"
+  ],
   "sources": [
-    ["Güllük, Milas (Vikipedi)", "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"],
-    ["Milas (Wikipedia)", "https://en.wikipedia.org/wiki/Milas"],
-    ["4-19 Güllük–Milas (MUTTAŞ)", "https://ulasim.muttas.com.tr/hat/4-19-gulluk-milas-161"],
-    ["Nöbetçi Eczaneler (Muğla Eczacı Odası)", "https://www.muglaeczaciodasi.org.tr/nobetci-eczaneler"]
+    [
+      "Güllük, Milas (Vikipedi)",
+      "https://tr.wikipedia.org/wiki/G%C3%BCll%C3%BCk,_Milas"
+    ],
+    [
+      "Milas (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Milas"
+    ],
+    [
+      "4-19 Güllük–Milas (MUTTAŞ)",
+      "https://ulasim.muttas.com.tr/hat/4-19-gulluk-milas-161"
+    ],
+    [
+      "Nöbetçi Eczaneler (Muğla Eczacı Odası)",
+      "https://www.muglaeczaciodasi.org.tr/nobetci-eczaneler"
+    ]
   ],
   "tr": {
     "slug": "kisin-gulluk-ve-yil-boyu-yasam",
@@ -17,11 +39,26 @@
     "description": "Yaz sezonu dışındaki Güllük: 7.036 yerleşik nüfus, kış hava durumu, açık kalan ulaşım ve pazar, hastane, nöbetçi eczane ve temel bilgiler.",
     "answer": "Güllük yalnızca yazlık bir sayfiye değildir; TÜİK’in 2023 verilerine göre 7.036 yerleşik nüfusa sahip, limanı yıl boyu çalışan bir Milas mahallesidir. Kışın 0-4 Iasos teknesi durur ve sahil işletmelerinin bir kısmı kapanır, ancak MUTTAŞ 4-19 ve 4-20 otobüsleri ile Perşembe pazarı sürer. Acil durum hattı 112’dir; en yakın devlet hastanesi yaklaşık 24 km ötedeki Milas’tadır.",
     "facts": [
-      ["Yerleşik nüfus", "7.036 (TÜİK 2023) · posta kodu 48670 · alan kodu 0252"],
-      ["Kış iklimi", "Yakın Milas istasyonu ortalaması: Ocak max ~15,0 °C, yağış ~145 mm"],
-      ["Yıl boyu sürenler", "Ticari liman, Perşembe pazarı, MUTTAŞ 4-19 ve 4-20 otobüsleri"],
-      ["Kışın duranlar", "MUTTAŞ 0-4 Iasos deniz otobüsü ve plaj/gezi teknesi sezonu"],
-      ["Sağlık ve acil", "Acil 112 · Güllük’te eczaneler · Milas Devlet Hastanesi (~24 km)"]
+      [
+        "Yerleşik nüfus",
+        "7.036 (TÜİK 2023) · posta kodu 48670 · alan kodu 0252"
+      ],
+      [
+        "Kış iklimi",
+        "Yakın Milas istasyonu ortalaması: Ocak max ~15,0 °C, yağış ~145 mm"
+      ],
+      [
+        "Yıl boyu sürenler",
+        "Ticari liman, Perşembe pazarı, MUTTAŞ 4-19 ve 4-20 otobüsleri"
+      ],
+      [
+        "Kışın duranlar",
+        "MUTTAŞ 0-4 Iasos deniz otobüsü ve plaj/gezi teknesi sezonu"
+      ],
+      [
+        "Sağlık ve acil",
+        "Acil 112 · Güllük’te eczaneler · Milas Devlet Hastanesi (~24 km)"
+      ]
     ],
     "sections": [
       {
@@ -54,10 +91,22 @@
       }
     ],
     "faq": [
-      ["Güllük kışın tamamen kapanır mı?", "Hayır. TÜİK 2023 verisine göre 7.036 yerleşik nüfusa sahiptir; liman, Perşembe pazarı ve Milas–Bodrum otobüsleri yıl boyunca işler."],
-      ["Kışın Güllük’te hava nasıl olur?", "Yakın Milas istasyonu ortalamalarına göre kışlar ılıman fakat yağışlıdır; ocakta ortalama en yüksek sıcaklık 15,0 °C civarındadır."],
-      ["En yakın hastane ve nöbetçi eczane nerededir?", "Güllük’te eczaneler vardır (nöbet listesi Muğla Eczacı Odası’ndan görülür); devlet hastanesi ise yaklaşık 24 km mesafedeki Milas’tadır. Acil numara 112’dir."],
-      ["Kışın Iasos’a nasıl gidilir?", "Deniz otobüsü 0-4 kışın durduğu için körfezin etrafından yaklaşık 35 km kara yoluyla gidilir."]
+      [
+        "Güllük kışın tamamen kapanır mı?",
+        "Hayır. TÜİK 2023 verisine göre 7.036 yerleşik nüfusa sahiptir; liman, Perşembe pazarı ve Milas–Bodrum otobüsleri yıl boyunca işler."
+      ],
+      [
+        "Kışın Güllük’te hava nasıl olur?",
+        "Yakın Milas istasyonu ortalamalarına göre kışlar ılıman fakat yağışlıdır; ocakta ortalama en yüksek sıcaklık 15,0 °C civarındadır."
+      ],
+      [
+        "En yakın hastane ve nöbetçi eczane nerededir?",
+        "Güllük’te eczaneler vardır (nöbet listesi Muğla Eczacı Odası’ndan görülür); devlet hastanesi ise yaklaşık 24 km mesafedeki Milas’tadır. Acil numara 112’dir."
+      ],
+      [
+        "Kışın Iasos’a nasıl gidilir?",
+        "Deniz otobüsü 0-4 kışın durduğu için körfezin etrafından yaklaşık 35 km kara yoluyla gidilir."
+      ]
     ]
   },
   "en": {
@@ -66,11 +115,26 @@
     "description": "What Güllük is like outside summer: 7,036 permanent residents, winter weather, buses, Thursday market, pharmacies, Milas hospital and local essentials.",
     "answer": "Güllük is not a seasonal resort that shuts down completely: it has 7,036 permanent residents (TÜİK 2023) and a commercial port operating all year. In winter the 0-4 boat to Iasos suspends and some seasonal venues close, while MUTTAŞ buses 4-19 and 4-20 and the Thursday market continue. The emergency number is 112, and the nearest state hospital is in Milas (~24 km).",
     "facts": [
-      ["Permanent population", "7,036 (TÜİK 2023) · postal code 48670 · area code 0252"],
-      ["Winter climate", "Nearby Milas averages: Jan max ~15.0 °C, rain ~145 mm"],
-      ["Open year-round", "Commercial port, Thursday market, MUTTAŞ 4-19 & 4-20 buses"],
-      ["Paused in winter", "MUTTAŞ 0-4 sea bus to Iasos and summer beach operations"],
-      ["Medical & emergency", "Emergency 112 · local pharmacies · Milas State Hospital (~24 km)"]
+      [
+        "Permanent population",
+        "7,036 (TÜİK 2023) · postal code 48670 · area code 0252"
+      ],
+      [
+        "Winter climate",
+        "Nearby Milas averages: Jan max ~15.0 °C, rain ~145 mm"
+      ],
+      [
+        "Open year-round",
+        "Commercial port, Thursday market, MUTTAŞ 4-19 & 4-20 buses"
+      ],
+      [
+        "Paused in winter",
+        "MUTTAŞ 0-4 sea bus to Iasos and summer beach operations"
+      ],
+      [
+        "Medical & emergency",
+        "Emergency 112 · local pharmacies · Milas State Hospital (~24 km)"
+      ]
     ],
     "sections": [
       {
@@ -103,10 +167,22 @@
       }
     ],
     "faq": [
-      ["Does Güllük shut down completely in winter?", "No. Over 7,000 permanent residents live there year-round, and the working harbour, Thursday market and MUTTAŞ buses keep operating."],
-      ["How cold and wet is winter in Güllük?", "Using nearby Milas NOAA normals as a guide, January averages highs around 15.0 °C and lows around 5.2 °C, with winter being the main rainy season."],
-      ["Where are the nearest hospital and pharmacies?", "Pharmacies operate in Güllük (with on-duty listings via Muğla Chamber of Pharmacists), while Milas State Hospital is about 24 km away. Dial 112 in emergencies."],
-      ["Can you reach Iasos in winter?", "Yes, by driving roughly 35 km around the gulf, as the 0-4 summer sea bus stops during winter."]
+      [
+        "Does Güllük shut down completely in winter?",
+        "No. Over 7,000 permanent residents live there year-round, and the working harbour, Thursday market and MUTTAŞ buses keep operating."
+      ],
+      [
+        "How cold and wet is winter in Güllük?",
+        "Using nearby Milas NOAA normals as a guide, January averages highs around 15.0 °C and lows around 5.2 °C, with winter being the main rainy season."
+      ],
+      [
+        "Where are the nearest hospital and pharmacies?",
+        "Pharmacies operate in Güllük (with on-duty listings via Muğla Chamber of Pharmacists), while Milas State Hospital is about 24 km away. Dial 112 in emergencies."
+      ],
+      [
+        "Can you reach Iasos in winter?",
+        "Yes, by driving roughly 35 km around the gulf, as the 0-4 summer sea bus stops during winter."
+      ]
     ]
   },
   "de": {
@@ -115,11 +191,26 @@
     "description": "Güllük außerhalb der Saison: 7.036 Einwohner, Winterwetter, Busverbindungen, Donnerstagsmarkt, Apotheken, Krankenhaus Milas und Notruf 112.",
     "answer": "Güllük schließt im Winter nicht vollständig: Nach TÜİK (2023) leben hier 7.036 Einwohner dauerhaft, und der Handelshafen arbeitet ganzjährig. In den Wintermonaten ruht zwar das Boot 0-4 nach Iasos, doch die Buslinien 4-19 und 4-20 sowie der Donnerstagsmarkt bleiben aktiv. Notrufnummer ist 112, das nächste staatliche Krankenhaus liegt in Milas (~24 km).",
     "facts": [
-      ["Ständige Einwohner", "7.036 (TÜİK 2023) · PLZ 48670 · Vorwahl 0252"],
-      ["Winterklima", "Station Milas im Mittel: Jan max. ~15,0 °C, Regen ~145 mm"],
-      ["Ganzjährig offen", "Hafenbetrieb, Donnerstagsmarkt, Busse 4-19 & 4-20"],
-      ["Winterpause", "Seebus 0-4 nach Iasos und saisonale Badebetriebe"],
-      ["Gesundheit & Notruf", "Notruf 112 · Apotheken im Ort · Krankenhaus Milas (~24 km)"]
+      [
+        "Ständige Einwohner",
+        "7.036 (TÜİK 2023) · PLZ 48670 · Vorwahl 0252"
+      ],
+      [
+        "Winterklima",
+        "Station Milas im Mittel: Jan max. ~15,0 °C, Regen ~145 mm"
+      ],
+      [
+        "Ganzjährig offen",
+        "Hafenbetrieb, Donnerstagsmarkt, Busse 4-19 & 4-20"
+      ],
+      [
+        "Winterpause",
+        "Seebus 0-4 nach Iasos und saisonale Badebetriebe"
+      ],
+      [
+        "Gesundheit & Notruf",
+        "Notruf 112 · Apotheken im Ort · Krankenhaus Milas (~24 km)"
+      ]
     ],
     "sections": [
       {
@@ -152,10 +243,22 @@
       }
     ],
     "faq": [
-      ["Stirbt Güllük im Winter komplett aus?", "Nein. Mit 7.036 dauerhaften Einwohnern (TÜİK 2023), Hafenbetrieb, Donnerstagsmarkt und Buslinien bleibt der Alltag intakt."],
-      ["Wie ist das Wetter im Winter?", "Anhand der nahen Wetterstation Milas mild mit durchschnittlich rund 15,0 °C am Tag im Januar, aber mit regelmäßigem Winterregen."],
-      ["Wo finde ich Arzt, Krankenhaus und Apotheke?", "Apotheken gibt es direkt in Güllük (Notdienstplan bei der Apothekerkammer Muğla); das staatliche Krankenhaus liegt rund 24 km entfernt in Milas. Notruf: 112."],
-      ["Kommt man im Winter nach Iasos?", "Ja, auf der rund 35 km langen Küstenstraße um den Golf, da das Sommerboot 0-4 pausiert."]
+      [
+        "Stirbt Güllük im Winter komplett aus?",
+        "Nein. Mit 7.036 dauerhaften Einwohnern (TÜİK 2023), Hafenbetrieb, Donnerstagsmarkt und Buslinien bleibt der Alltag intakt."
+      ],
+      [
+        "Wie ist das Wetter im Winter?",
+        "Anhand der nahen Wetterstation Milas mild mit durchschnittlich rund 15,0 °C am Tag im Januar, aber mit regelmäßigem Winterregen."
+      ],
+      [
+        "Wo finde ich Arzt, Krankenhaus und Apotheke?",
+        "Apotheken gibt es direkt in Güllük (Notdienstplan bei der Apothekerkammer Muğla); das staatliche Krankenhaus liegt rund 24 km entfernt in Milas. Notruf: 112."
+      ],
+      [
+        "Kommt man im Winter nach Iasos?",
+        "Ja, auf der rund 35 km langen Küstenstraße um den Golf, da das Sommerboot 0-4 pausiert."
+      ]
     ]
   },
   "fr": {
@@ -164,11 +267,26 @@
     "description": "Güllük hors saison : 7 036 habitants permanents, climat hivernal, bus, marché du jeudi, pharmacies, hôpital de Milas et numéro d’urgence 112.",
     "answer": "Güllük ne ferme pas entièrement hors saison : la localité compte 7 036 habitants permanents (TÜİK 2023) et un port actif toute l’année. En hiver, la navette maritime 0-4 vers Iasos s’interrompt et certains lieux estivaux ferment, mais les bus MUTTAŞ 4-19 et 4-20 ainsi que le marché du jeudi continuent. Urgences : 112 ; hôpital public à Milas (~24 km).",
     "facts": [
-      ["Population permanente", "7 036 (TÜİK 2023) · code postal 48670 · indicatif 0252"],
-      ["Climat d’hiver", "Station voisine de Milas : janv. max ~15,0 °C, pluie ~145 mm"],
-      ["Actif toute l’année", "Port commercial, marché du jeudi, bus 4-19 et 4-20"],
-      ["En pause l’hiver", "Bateau 0-4 vers Iasos et activités de plage estivales"],
-      ["Santé et secours", "Urgences 112 · pharmacies sur place · hôpital à Milas (~24 km)"]
+      [
+        "Population permanente",
+        "7 036 (TÜİK 2023) · code postal 48670 · indicatif 0252"
+      ],
+      [
+        "Climat d’hiver",
+        "Station voisine de Milas : janv. max ~15,0 °C, pluie ~145 mm"
+      ],
+      [
+        "Actif toute l’année",
+        "Port commercial, marché du jeudi, bus 4-19 et 4-20"
+      ],
+      [
+        "En pause l’hiver",
+        "Bateau 0-4 vers Iasos et activités de plage estivales"
+      ],
+      [
+        "Santé et secours",
+        "Urgences 112 · pharmacies sur place · hôpital à Milas (~24 km)"
+      ]
     ],
     "sections": [
       {
@@ -201,10 +319,22 @@
       }
     ],
     "faq": [
-      ["Güllük devient-il désert en hiver ?", "Non : 7 036 habitants y résident à l’année, avec un port en activité, le marché hebdomadaire et les bus vers Milas et Bodrum."],
-      ["Quel temps fait-il en hiver ?", "Selon les relevés voisins de Milas, les hivers sont doux (moyenne de 15,0 °C de maximale en janvier) avec des épisodes pluvieux entre décembre et février."],
-      ["Où se trouvent pharmacies et hôpital ?", "Il y a des pharmacies à Güllük (liste de garde via la Chambre de Muğla) et l’hôpital public est à Milas (~24 km). Appeler le 112 en cas d’urgence."],
-      ["Peut-on visiter Iasos en hiver ?", "Oui, par la route qui contourne le golfe sur environ 35 km, le bateau d’été étant arrêté."]
+      [
+        "Güllük devient-il désert en hiver ?",
+        "Non : 7 036 habitants y résident à l’année, avec un port en activité, le marché hebdomadaire et les bus vers Milas et Bodrum."
+      ],
+      [
+        "Quel temps fait-il en hiver ?",
+        "Selon les relevés voisins de Milas, les hivers sont doux (moyenne de 15,0 °C de maximale en janvier) avec des épisodes pluvieux entre décembre et février."
+      ],
+      [
+        "Où se trouvent pharmacies et hôpital ?",
+        "Il y a des pharmacies à Güllük (liste de garde via la Chambre de Muğla) et l’hôpital public est à Milas (~24 km). Appeler le 112 en cas d’urgence."
+      ],
+      [
+        "Peut-on visiter Iasos en hiver ?",
+        "Oui, par la route qui contourne le golfe sur environ 35 km, le bateau d’été étant arrêté."
+      ]
     ]
   },
   "es": {
@@ -213,11 +343,26 @@
     "description": "Güllük fuera de verano: 7.036 habitantes fijos, clima invernal, autobuses, mercado del jueves, farmacias, hospital de Milas y emergencias 112.",
     "answer": "Güllük no es un enclave que cierre por completo fuera de temporada: suma 7.036 residentes permanentes (TÜİK 2023) y un puerto comercial activo todo el año. En invierno se detiene el barco 0-4 a Iasos y cierran algunos locales de playa, pero siguen los autobuses MUTTAŞ 4-19 y 4-20 y el mercado del jueves. Emergencias: 112; hospital estatal en Milas (~24 km).",
     "facts": [
-      ["Población estable", "7.036 (TÜİK 2023) · código postal 48670 · prefijo 0252"],
-      ["Clima de invierno", "Estación vecina de Milas: máx. ene ~15,0 °C, lluvia ~145 mm"],
-      ["Activo todo el año", "Puerto comercial, mercado del jueves, buses 4-19 y 4-20"],
-      ["Pausa invernal", "Barco 0-4 a Iasos y actividad de playas de verano"],
-      ["Salud y emergencias", "Teléfono 112 · farmacias locales · hospital en Milas (~24 km)"]
+      [
+        "Población estable",
+        "7.036 (TÜİK 2023) · código postal 48670 · prefijo 0252"
+      ],
+      [
+        "Clima de invierno",
+        "Estación vecina de Milas: máx. ene ~15,0 °C, lluvia ~145 mm"
+      ],
+      [
+        "Activo todo el año",
+        "Puerto comercial, mercado del jueves, buses 4-19 y 4-20"
+      ],
+      [
+        "Pausa invernal",
+        "Barco 0-4 a Iasos y actividad de playas de verano"
+      ],
+      [
+        "Salud y emergencias",
+        "Teléfono 112 · farmacias locales · hospital en Milas (~24 km)"
+      ]
     ],
     "sections": [
       {
@@ -250,10 +395,22 @@
       }
     ],
     "faq": [
-      ["¿Se queda vacío Güllük en invierno?", "No. Viven más de 7.000 residentes permanentes y siguen funcionando el puerto, el mercado del jueves y los autobuses a Milas y Bodrum."],
-      ["¿Qué clima hace en invierno?", "Tomando la estación vecina de Milas como referencia, es suave (máximas medias en torno a 15,0 °C en enero) pero con lluvias concentradas de diciembre a febrero."],
-      ["¿Dónde hay farmacias y hospital?", "Hay farmacias en el propio Güllük (guardias en el Colegio de Muğla) y el hospital estatal está a unos 24 km en Milas. Para urgencias marque el 112."],
-      ["¿Cómo llegar a Iasos en invierno?", "Por carretera rodeando el golfo (~35 km), ya que el barco estacional 0-4 no opera en invierno."]
+      [
+        "¿Se queda vacío Güllük en invierno?",
+        "No. Viven más de 7.000 residentes permanentes y siguen funcionando el puerto, el mercado del jueves y los autobuses a Milas y Bodrum."
+      ],
+      [
+        "¿Qué clima hace en invierno?",
+        "Tomando la estación vecina de Milas como referencia, es suave (máximas medias en torno a 15,0 °C en enero) pero con lluvias concentradas de diciembre a febrero."
+      ],
+      [
+        "¿Dónde hay farmacias y hospital?",
+        "Hay farmacias en el propio Güllük (guardias en el Colegio de Muğla) y el hospital estatal está a unos 24 km en Milas. Para urgencias marque el 112."
+      ],
+      [
+        "¿Cómo llegar a Iasos en invierno?",
+        "Por carretera rodeando el golfo (~35 km), ya que el barco estacional 0-4 no opera en invierno."
+      ]
     ]
   }
 }

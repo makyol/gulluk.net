@@ -1,0 +1,242 @@
+{
+  "id": "kazikli-bozbuk-northern-shore",
+  "category": "coast",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "related": [
+    "mandalya-gulf",
+    "kiyikislacik-village",
+    "beaches-swimming",
+    "walking-and-carian-trail"
+  ],
+  "places": [
+    "kiyikislacik",
+    "zeytinlikuyu-plaji",
+    "port-iasos-marina",
+    "iasos"
+  ],
+  "sources": [
+    [
+      "Güllük Gulf (Wikipedia)",
+      "https://en.wikipedia.org/wiki/G%C3%BCll%C3%BCk_Gulf"
+    ],
+    [
+      "Karia Yolu / Carian Trail",
+      "https://www.cariantrail.com/"
+    ],
+    [
+      "Milas District (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Milas"
+    ]
+  ],
+  "tr": {
+    "slug": "kazikli-bozbuk-ve-gurcamlar-koylari",
+    "title": "Kazıklı, Bozbük ve Gürçamlar: körfezin kuzey koyları",
+    "description": "Güllük Körfezi’nin kuzey kıyısındaki Kazıklı, Bozbük ve Gürçamlar koyları: Milas–Didim hattında sakin kıyılar, yürüyüş patikaları ve ulaşım notları.",
+    "answer": "Güllük ve Kıyıkışlacık’ın ötesinde, Milas–Bodrum–Didim üçgeninde yer alan Bozbük, Kazıklı ve Gürçamlar, Güllük Körfezi’nin kuzey kıyısındaki en sakin Milas mahalleleridir. Bozbük, Milas köyleri arasında en uzun sahil şeritlerinden birine sahiptir; Kazıklı ile Bozbük arasında orman ve kıyı yürüyüş hattı uzanır.",
+    "facts": [
+      ["Bölge", "Güllük Körfezi kuzey kıyısı · Milas (Kıyıkışlacık–Akbük arası)"],
+      ["Yerleşimler", "Bozbük, Kazıklı ve Gürçamlar mahalleleri"],
+      ["Kıyı özelliği", "Bozbük, Milas’ın en uzun köy kıyılarından birine sahiptir"],
+      ["Yürüyüş", "Kazıklı Koyu ile Bozbük arası orman ve kıyı yürüyüş yolu"],
+      ["Ulaşım", "Sınırlı toplu taşıma; özel araç tavsiye edilir"]
+    ],
+    "sections": [
+      {
+        "h": "Haritada kuzey kıyının yeri",
+        "p": [
+          "Güllük Körfezi (Mandalya Körfezi), Bodrum Yarımadası ile Dilek Yarımadası arasında uzanır; kıyıları Bodrum, Milas ve kuzeyde kısmen Didim sınırlarına dağılır. Kıyıkışlacık’tan batıya ve kuzeye doğru çıkıldığında Kazıklı, Bozbük ve Gürçamlar hâlâ Milas ilçesine bağlı koylar olarak sıralanır.",
+          "Büyük turistik tesislerin yoğunlaştığı Güvercinlik veya Bodrum kıyılarının aksine bu kesim zeytinlikler, çam ormanları ve küçük yazlık/köy yerleşimleriyle daha seyrek dokuludur."
+        ]
+      },
+      {
+        "h": "Kazıklı ve Bozbük koyları ne sunar?",
+        "p": [
+          "Bozbük, Milas’ın kıyı köyleri arasında en uzun sahil şeridine sahip yerleşimlerden biri olarak bilinir. Hemen komşusundaki Kazıklı Koyu ise çam ağaçlarının kıyıya yaklaştığı sakin bir koy yapısına sahiptir.",
+          "İki koy arasında orman ve sahil dokusunu takip eden yürüyüş güzergâhı bulunur; ancak yaz aylarında yüksek sıcaklık nedeniyle kısa sabah yürüyüşleri dışında bahar ve sonbahar ayları daha rahattır."
+        ]
+      },
+      {
+        "h": "Ulaşım ve kendi kendine yetme gereksinimi",
+        "p": [
+          "Güllük ile Milas veya Bodrum arasındaki düzenli MUTTAŞ hatlarının aksine kuzey koylarına toplu taşıma seferi daha sınırlıdır ve mevsime göre değişiklik gösterebilir. Güllük’ten veya Kıyıkışlacık’tan bu koylara geçmek için özel araçla gitmek belirgin kolaylık sağlar.",
+          "Plaj imkânları, restoranlar ve market seçenekleri kasaba merkezine göre daha sınırlı olduğundan su ve temel ihtiyaçları önceden yanınıza almak, tesislerin açık olup olmadığını yerinde kontrol etmek iyi olur."
+        ]
+      }
+    ],
+    "faq": [
+      ["Kazıklı ve Bozbük hangi ilçeye bağlı?", "Her ikisi de Gürçamlar ile birlikte Muğla’nın Milas ilçesine bağlı sahil mahalleleridir."],
+      ["Güllük’ten bu koylara nasıl gidilir?", "Körfezi dolaşan karayolundan Kıyıkışlacık–Akbük yönüne gidilir; toplu taşıma seyrek olduğu için araç önerilir."],
+      ["Kazıklı ile Bozbük arasında yürüyüş yolu var mı?", "Evet, iki koy arasında çam ormanı ve kıyı şeridi boyunca yürüyüş parkuru bulunur."],
+      ["Yıl boyunca açık restoran veya tesis bulunur mu?", "Küçük kıyı yerleşimleri oldukları için özellikle sezon dışında pek çok yer kapalı olabilir; önceden teyit edin."]
+    ]
+  },
+  "en": {
+    "slug": "kazikli-bozbuk-and-northern-gulf-coves",
+    "title": "Kazıklı, Bozbük and northern Gulf of Güllük coves",
+    "description": "Explore the quiet northern coves of the Gulf of Güllük — Kazıklı, Bozbük and Gürçamlar in Milas district: long beaches, coastal walks and road access.",
+    "answer": "Beyond Kıyıkışlacık in the Milas–Bodrum–Didim triangle lie Kazıklı, Bozbük and Gürçamlar — three quiet Milas neighbourhoods along the northern shore of the Gulf of Güllük. Bozbük holds one of Milas's longest village coastlines, and a forest-and-coastal trail links Kazıklı Bay directly with Bozbük.",
+    "facts": [
+      ["Location", "North shore of Gulf of Güllük · Milas (toward Akbük/Didim)"],
+      ["Villages", "Bozbük, Kazıklı and Gürçamlar neighbourhoods"],
+      ["Coastline", "Bozbük has one of the longest coastlines among Milas villages"],
+      ["Walking link", "Forest and coastal trail between Kazıklı Bay and Bozbük"],
+      ["Access", "Limited public transit; a car is strongly recommended"]
+    ],
+    "sections": [
+      {
+        "h": "Where the northern shore sits on the gulf",
+        "p": [
+          "The Gulf of Güllük (Mandalya) stretches between the Bodrum and Dilek peninsulas across Bodrum, Milas and a corner of Didim district. Heading northwest past Kıyıkışlacık, the coves of Kazıklı, Bozbük and Gürçamlar still belong to Milas before reaching Akbük.",
+          "Whereas Bodrum's highway bays host large resort complexes, this northern crescent remains much less built-up, shaped by olive groves, pine hillsides and dispersed village homes."
+        ]
+      },
+      {
+        "h": "What distinguishes Kazıklı Bay and Bozbük",
+        "p": [
+          "Bozbük stands out among Milas coastal villages for the length of its shallow shoreline looking south across the Mandalya waters. Neighbouring Kazıklı Bay sits tucked against pine-covered hills in a sheltered cove.",
+          "A coastal and woodland path connects Kazıklı and Bozbük; because midday heat climbs sharply in July and August, spring and autumn offer far easier walking conditions."
+        ]
+      },
+      {
+        "h": "Getting there and planning supplies",
+        "p": [
+          "Unlike Güllük itself — served daily by MUTTAŞ Lines 4-19 and 4-20 — these northern bays sit off slower secondary roads with limited public bus coverage. Hiring a car gives far more flexibility than trying to time infrequent village connections.",
+          "Shops, cafés and sunbed setups vary heavily outside high summer; carry water and check locally before expecting full beach services off-season."
+        ]
+      }
+    ],
+    "faq": [
+      ["Which district do Kazıklı and Bozbük belong to?", "Kazıklı, Bozbük and Gürçamlar are coastal neighbourhoods of Milas district, Muğla Province."],
+      ["Can you reach Kazıklı and Bozbük without a car?", "Public transport beyond Kıyıkışlacık is sparse and seasonal, so driving around the northern gulf road is strongly advised."],
+      ["Is there a walking path between Kazıklı and Bozbük?", "Yes, a forest and coastal trail links Kazıklı Bay with Bozbük shoreline."],
+      ["Are facilities open year-round?", "No; outside May–October many shorefront spots are quiet or closed, so pack supplies in advance."]
+    ]
+  },
+  "de": {
+    "slug": "kazikli-bozbuk-und-buchten-im-nordgolf",
+    "title": "Kazıklı, Bozbük und Gürçamlar: Buchten im Nordgolf",
+    "description": "Die ruhige Nordküste des Golfs von Güllük im Kreis Milas: Bozbük mit langer Uferlinie, Waldbucht Kazıklı, Wanderweg und Anfahrt ab Kıyıkışlacık.",
+    "answer": "Jenseits von Kıyıkışlacık liegen im Dreieck Milas–Bodrum–Didim die ruhigen Küstendörfer Kazıklı, Bozbük und Gürçamlar am Nordufer des Golfs von Güllük. Bozbük besitzt eine der längsten dörflichen Küstenlinien im Kreis Milas, und ein Wald- und Küstenpfad verbindet die Bucht von Kazıklı mit Bozbük.",
+    "facts": [
+      ["Lage", "Nordufer des Golfs · Kreis Milas (Richtung Akbük/Didim)"],
+      ["Ortschaften", "Bozbük, Kazıklı und Gürçamlar"],
+      ["Küstenprofil", "Bozbük zählt zu den längsten Dorf-Ufern von Milas"],
+      ["Wanderweg", "Küsten- und Waldroute zwischen Kazıklı und Bozbük"],
+      ["Anreise", "Seltener Nahverkehr; eigenes Fahrzeug klar empfohlen"]
+    ],
+    "sections": [
+      {
+        "h": "Lage am ruhigen Nordbogen des Golfs",
+        "p": [
+          "Der Golf von Güllük (Mandalya) teilt sich auf Bodrum, Milas und einen kleinen Abschnitt von Didim auf. Folgt man der Küste hinter Kıyıkışlacık nach Nordwesten, liegen Kazıklı, Bozbük und Gürçamlar weiterhin im Landkreis Milas vor dem Übergang nach Akbük.",
+          "Im Unterschied zur Hotelküste um Bodrum prägen hier vor allem Kiefernwälder, Olivenhaine und weitläufige, ruhige Dörfer das Bild."
+        ]
+      },
+      {
+        "h": "Was Kazıklı und Bozbük auszeichnet",
+        "p": [
+          "Bozbük verfügt über einen der längsten Küstenstreifen aller Dörfer im Kreis Milas und öffnet sich weit über das ruhige Wasser des Golfs. Die Nachbarbucht von Kazıklı liegt geschützter zwischen bewaldeten Hängen.",
+          "Ein ausgewiesener Küsten- und Waldweg verbindet beide Buchten miteinander; für längere Strecken eignen sich Frühling und Herbst deutlich besser als der Hochsommer."
+        ]
+      },
+      {
+        "h": "Anfahrt und Vorbereitung",
+        "p": [
+          "Während Güllük täglich von den MUTTAŞ-Linien 4-19 und 4-20 bedient wird, führen in die Nordbuchten nur Nebenstraßen mit stark begrenztem ÖPNV. Ein Mietwagen macht Tagesausflüge ab Güllük wesentlich verlässlicher.",
+          "Da Läden und Strandcafés außerhalb der Hochsaison häufig geschlossen bleiben, empfiehlt es sich, Trinkwasser und Proviant mitzunehmen."
+        ]
+      }
+    ],
+    "faq": [
+      ["Zu welchem Landkreis gehören Kazıklı und Bozbük?", "Beide Dörfer sowie Gürçamlar gehören zum Landkreis Milas in der Provinz Muğla."],
+      ["Kommt man ohne Auto nach Kazıklı und Bozbük?", "Öffentliche Verbindungen jenseits von Kıyıkışlacık sind spärlich; ein eigener Wagen ist deutlich praktischer."],
+      ["Kann man zwischen Kazıklı und Bozbük wandern?", "Ja, zwischen der Bucht von Kazıklı und Bozbük verläuft ein Wald- und Küstenpfad."],
+      ["Sind Lokale und Strände ganzjährig besetzt?", "Außerhalb von Mai bis Oktober sind viele Betriebe geschlossen; Versorgung vorab einplanen."]
+    ]
+  },
+  "fr": {
+    "slug": "kazikli-bozbuk-et-criques-nord-du-golfe",
+    "title": "Kazıklı, Bozbük et Gürçamlar : les criques du nord du golfe",
+    "description": "Découvrir la rive nord du golfe de Güllük dans le district de Milas : longue côte de Bozbük, baie boisée de Kazıklı, sentier côtier et accès.",
+    "answer": "Au-delà de Kıyıkışlacık, dans le triangle Milas–Bodrum–Didim, les villages de Kazıklı, Bozbük et Gürçamlar bordent la rive nord calme du golfe de Güllük. Bozbük possède l’un des plus longs littoraux villageois du district de Milas, et un sentier forestier et côtier relie la baie de Kazıklı à Bozbük.",
+    "facts": [
+      ["Situation", "Rive nord du golfe · Milas (vers Akbük/Didim)"],
+      ["Quartiers côtiers", "Bozbük, Kazıklı et Gürçamlar"],
+      ["Littoral", "Bozbük compte parmi les plus longues côtes villageoises de Milas"],
+      ["Randonnée", "Sentier littoral et forestier entre Kazıklı et Bozbük"],
+      ["Accès", "Transports rares ; voiture vivement conseillée"]
+    ],
+    "sections": [
+      {
+        "h": "Situation sur l’arc nord du golfe",
+        "p": [
+          "Entre les péninsules de Bodrum et de Dilek, les rives du golfe de Güllük se partagent entre Bodrum, Milas et une frange de Didim. Passé Kıyıkışlacık vers le nord-ouest, Kazıklı, Bozbük et Gürçamlar relèvent encore de Milas avant Akbük.",
+          "À l’écart des grands complexes hôteliers du sud, cette côte reste composée d’oliveraies, de pinèdes et d’habitat dispersé."
+        ]
+      },
+      {
+        "h": "Attraits de Kazıklı et de Bozbük",
+        "p": [
+          "Bozbük offre l’un des plus vastes développements côtiers parmi les villages de Milas, face aux eaux abritées du golfe. Juste à côté, la baie de Kazıklı s’enfonce entre des collines couvertes de pins.",
+          "Un itinéraire pédestre relie les deux anses par la forêt et le littoral ; hors forte chaleur d’été, le printemps et l’automne conviennent le mieux à la marche."
+        ]
+      },
+      {
+        "h": "Venir et s’organiser sur place",
+        "p": [
+          "Contrairement à Güllük — desservi chaque jour par les bus MUTTAŞ 4-19 et 4-20 —, ces criques nordiques dépendent de routes secondaires peu fréquentées par les lignes régulières. Louer une voiture rend la visite nettement plus simple.",
+          "Hors juillet-août, de nombreux cafés ou supérettes restent fermés : emportez de l’eau et vérifiez localement les ouvertures."
+        ]
+      }
+    ],
+    "faq": [
+      ["À quel district appartiennent Kazıklı et Bozbük ?", "Tous deux, comme Gürçamlar, sont des quartiers côtiers du district de Milas (province de Muğla)."],
+      ["Peut-on visiter ces criques en bus depuis Güllük ?", "La desserte publique au-delà de Kıyıkışlacık reste limitée ; une voiture est fortement recommandée."],
+      ["Existe-t-il une marche entre Kazıklı et Bozbük ?", "Oui, un sentier forestier et côtier unit la baie de Kazıklı au littoral de Bozbük."],
+      ["Les commerces y sont-ils ouverts toute l’année ?", "Non, hors saison estivale beaucoup de services ferment ; prévoyez vos provisions au départ."]
+    ]
+  },
+  "es": {
+    "slug": "kazikli-bozbuk-y-calas-norte-del-golfo",
+    "title": "Kazıklı, Bozbük y Gürçamlar: calas del norte del golfo",
+    "description": "Recorrido por las calas del norte del golfo de Güllük en Milas: extensa costa de Bozbük, bahía boscosa de Kazıklı, sendero litoral y acceso.",
+    "answer": "Más allá de Kıyıkışlacık, en el triángulo entre Milas, Bodrum y Didim, las aldeas costeras de Kazıklı, Bozbük y Gürçamlar dibujan la orilla norte más tranquila del golfo de Güllük. Bozbük posee uno de los litorales más largos entre los pueblos de Milas, y un sendero forestal y costero une Kazıklı con Bozbük.",
+    "facts": [
+      ["Ubicación", "Orilla norte del golfo · Milas (hacia Akbük/Didim)"],
+      ["Pueblos", "Bozbük, Kazıklı y Gürçamlar"],
+      ["Costa", "Bozbük tiene uno de los frentes más largos de Milas"],
+      ["Sendero", "Ruta entre bosques y orilla entre Kazıklı y Bozbük"],
+      ["Acceso", "Transporte público escaso; muy recomendable coche"]
+    ],
+    "sections": [
+      {
+        "h": "Dónde queda la orilla norte del golfo",
+        "p": [
+          "Entre las penínsulas de Bodrum y Dilek, el golfo de Güllük se reparte entre Bodrum, Milas y una pequeña franja de Didim. Siguiendo al noroeste tras Kıyıkışlacık, Kazıklı, Bozbük y Gürçamlar siguen perteneciendo al distrito de Milas antes de llegar a Akbük.",
+          "Frente al frente turístico más urbanizado del sur, este tramo conserva olivares, pinares y caseríos poco densos."
+        ]
+      },
+      {
+        "h": "Qué ofrece el entorno de Kazıklı y Bozbük",
+        "p": [
+          "Bozbük destaca entre los núcleos rurales de Milas por la amplitud de su línea de costa orientada hacia el golfo. Su vecina bahía de Kazıklı queda más recogida bajo laderas cubiertas de pinos.",
+          "Ambas calas están unidas por una senda costera y boscosa; fuera de los meses más calurosos de julio y agosto, la primavera y el otoño permiten recorrerla con comodidad."
+        ]
+      },
+      {
+        "h": "Cómo llegar y qué prever",
+        "p": [
+          "Mientras Güllük cuenta a diario con las líneas MUTTAŞ 4-19 y 4-20, estas calas norteñas dependen de carreteras secundarias con escasa frecuencia de autobuses, por lo que disponer de vehículo propio aporta libertad.",
+          "Fuera de temporada alta muchos establecimientos permanecen cerrados; lleve agua y confirme servicios en origen."
+        ]
+      }
+    ],
+    "faq": [
+      ["¿A qué distrito pertenecen Kazıklı y Bozbük?", "Tanto Kazıklı y Bozbük como Gürçamlar forman parte del distrito de Milas, provincia de Muğla."],
+      ["¿Es fácil ir sin coche desde Güllük?", "Más allá de Kıyıkışlacık las líneas regulares son muy limitadas; resulta mucho más cómodo ir en coche."],
+      ["¿Hay ruta a pie entre Kazıklı y Bozbük?", "Sí, existe un sendero por pinar y costa que enlaza ambas bahías."],
+      ["¿Están abiertos todo el año los restaurantes y tiendas?", "No; fuera de mayo–octubre la mayoría cierra o reduce horario, así que conviene llevar provisiones."]
+    ]
+  }
+}

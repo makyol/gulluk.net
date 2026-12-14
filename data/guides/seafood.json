@@ -1,13 +1,13 @@
 {
   "id": "seafood",
-  "category": "culture",
+  "category": "food-economy",
   "published": "2026-12-13",
   "modified": "2026-12-13",
   "related": [
-    "thursday-market-olive-oil",
-    "overview",
-    "beaches-swimming",
-    "one-day-itinerary"
+    "gulluk-dalyan-lagoon",
+    "milas-aegean-cuisine",
+    "gulluk-port-economy",
+    "thursday-market-olive-oil"
   ],
   "places": [
     "gulluk-ata-restoran",

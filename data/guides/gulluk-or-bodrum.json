@@ -5,9 +5,9 @@
   "modified": "2026-12-13",
   "related": [
     "where-to-stay",
-    "getting-there",
-    "overview",
-    "winter-and-living"
+    "gulluk-vs-nearby-bays",
+    "airport-transfer-bjv",
+    "family-and-senior-travel"
   ],
   "places": [
     "persembe-pazari",
@@ -26,6 +26,10 @@
     [
       "Milas (Wikipedia)",
       "https://en.wikipedia.org/wiki/Milas"
+    ],
+    [
+      "Milas–Bodrum Airport (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Milas%E2%80%93Bodrum_Airport"
     ]
   ],
   "tr": {
@@ -52,7 +56,7 @@
       ],
       [
         "Ulaşım",
-        "Milas ve Bodrum’a dolmuş"
+        "Milas ve Bodrum’a dolmuş / MUTTAŞ"
       ]
     ],
     "sections": [
@@ -61,7 +65,47 @@
         "p": [
           "Güllük, Muğla’nın Milas ilçesine bağlı küçük bir balıkçı limanı mahallesidir. Bodrum ise ayrı bir ilçe ve büyük bir tatil kentidir. Vikipedi, Güllük’ü Bodrum’un kalabalığına karşıt, sakin, küçük kasaba havasında bir tatil bölgesi olarak tanımlıyor.",
           "Aradaki yol yaklaşık 42 km ve 40 dakikadır. Mesafeler yaklaşık değerdir; yoğun sezonda trafiğe göre değişebilir."
-        ]
+        ],
+        "table": {
+          "caption": "Güllük ve Bodrum yan yana karşılaştırması",
+          "headers": [
+            "Ölçüt",
+            "Güllük (Milas)",
+            "Bodrum (Bodrum ilçesi)"
+          ],
+          "rows": [
+            [
+              "İdari bağlılık",
+              "Milas ilçesine bağlı mahalle (7.036 nüfus, 2023)",
+              "Ayrı ilçe ve büyük yarımada merkezi"
+            ],
+            [
+              "BJV Havalimanı’na uzaklık",
+              "Yaklaşık 10 km (~15 dakika)",
+              "Yaklaşık 36 km (BJV hattı); merkez arası ~42 km"
+            ],
+            [
+              "Ortam ve ölçek",
+              "Sakin balıkçı limanı, taş depolar, sınırlı sayıda işletme",
+              "Yoğun gece hayatı, geniş çarşı, çok sayıda otel ve restoran"
+            ],
+            [
+              "Kıyı ve yüzme",
+              "Manastır halk plajı, körfez koyları ve Iasos teknesi",
+              "Çok sayıda koy, kulüp ve büyük marina bölgesi"
+            ],
+            [
+              "Toplu taşıma",
+              "MUTTAŞ 4-19 (Milas), 4-20 (Bodrum) ve dolmuş",
+              "Bölge otogarı ve geniş yarımada dolmuş ağı"
+            ],
+            [
+              "Kış ve çalışma düzeni",
+              "Boksit/feldspat ticaret limanı ve balıkçılık yıl boyu sürer",
+              "Yaz sezonu dışındaki aylarda kıyı hareketi belirgin şekilde azalır"
+            ]
+          ]
+        }
       },
       {
         "h": "Havalimanına hangisi daha yakın?",
@@ -72,7 +116,7 @@
       {
         "h": "Güllük kimlere uygun?",
         "p": [
-          "Limanda yürüyüş, balık akşam yemeği, Perşembe pazarı ve Manastır halk plajı gibi sade bir tempo isteyenlere uygundur. Güllük aynı zamanda Iasos’a tekneyle yaklaşmak için iyi bir üstür. Liman bölgesinde bir yandan boksit ve feldispat sevkiyatı yapıldığı için yer yer ticari bir liman havası da vardır.",
+          "Limanda yürüyüş, balık akşam yemeği, Perşembe pazarı ve Manastır halk plajı gibi sade bir tempo isteyenlere uygundur. Güllük aynı zamanda Iasos’a tekneyle yaklaşmak için iyi bir üstür. Liman bölgesinde bir yandan boksit ve feldspat sevkiyatı yapıldığı için yer yer ticari bir liman havası da vardır.",
           "Ancak hizmetler sınırlıdır: Bodrum’a kıyasla daha az restoran, otel ve mağaza bulunur. Alışverişi ve ihtiyaçları önceden planlamak iyi olur."
         ]
       },
@@ -105,7 +149,7 @@
       ],
       [
         "Güllük’ten Bodrum’a nasıl gidilir?",
-        "Güllük ile Bodrum arasında dolmuş bağlantısı vardır. Mesafe yaklaşık 42 km’dir; sefer saatlerini yerinde sorun."
+        "Güllük ile Bodrum arasında dolmuş ve MUTTAŞ 4-20 bağlantısı vardır. Sefer saatlerini yerinde sorun."
       ]
     ]
   },
@@ -133,7 +177,7 @@
       ],
       [
         "Transport",
-        "shuttle minibuses to Milas and Bodrum"
+        "MUTTAŞ buses and dolmuş to Milas and Bodrum"
       ]
     ],
     "sections": [
@@ -142,7 +186,47 @@
         "p": [
           "Güllük is a small fishing-harbour neighbourhood of Milas district in Muğla Province. Bodrum is a separate district and a large resort town. Turkish Wikipedia describes Güllük as a quiet, small-town holiday area in contrast with the crowds of Bodrum.",
           "The road between them is about 42 km, roughly 40 minutes. Distances are approximate and can vary with traffic in peak season."
-        ]
+        ],
+        "table": {
+          "caption": "Güllük and Bodrum side by side",
+          "headers": [
+            "Criterion",
+            "Güllük (Milas district)",
+            "Bodrum (Bodrum district)"
+          ],
+          "rows": [
+            [
+              "Administration",
+              "Neighbourhood of Milas (7,036 pop., 2023)",
+              "Separate district & major resort city"
+            ],
+            [
+              "Distance to BJV Airport",
+              "~10 km (~15 min)",
+              "~36 km via airport road (~42 km from Güllük)"
+            ],
+            [
+              "Scale & pace",
+              "Quiet fishing harbour, stone warehouses, compact town",
+              "Busy nightlife, extensive dining, dense resort strips"
+            ],
+            [
+              "Swimming & trips",
+              "Manastır public beach, gulf coves, summer Iasos boat",
+              "Numerous peninsula bays, beach clubs & marinas"
+            ],
+            [
+              "Public transport",
+              "MUTTAŞ Line 4-19 (Milas), Line 4-20 (Bodrum) & dolmuş",
+              "Intercity bus terminal & wide peninsula dolmuş hub"
+            ],
+            [
+              "Off-season rhythm",
+              "Commercial bauxite/feldspar shipping & fishing all year",
+              "Seasonal resort pace drops sharply outside May–Oct"
+            ]
+          ]
+        }
       },
       {
         "h": "Which is closer to the airport?",
@@ -186,7 +270,7 @@
       ],
       [
         "How do I get from Güllük to Bodrum?",
-        "Shuttle minibuses (dolmuş) connect the two. The distance is about 42 km; ask locally for timetables."
+        "MUTTAŞ Line 4-20 and dolmuş minibuses connect the two. Ask locally or check muttas.com.tr for current times."
       ]
     ]
   },
@@ -214,7 +298,7 @@
       ],
       [
         "Verkehr",
-        "Dolmuş nach Milas und Bodrum"
+        "MUTTAŞ-Busse und Dolmuş nach Milas und Bodrum"
       ]
     ],
     "sections": [
@@ -223,7 +307,47 @@
         "p": [
           "Güllük ist ein kleiner Fischerhafen-Stadtteil im Landkreis Milas der Provinz Muğla. Bodrum ist ein eigener Landkreis und ein großer Badeort. Die türkische Wikipedia beschreibt Güllük als ruhiges, kleinstädtisches Urlaubsgebiet im Gegensatz zum Trubel von Bodrum.",
           "Die Straße dazwischen ist etwa 42 km lang, die Fahrt dauert rund 40 Minuten. Die Angaben sind ungefähr und können in der Hochsaison je nach Verkehr abweichen."
-        ]
+        ],
+        "table": {
+          "caption": "Güllük und Bodrum im direkten Vergleich",
+          "headers": [
+            "Kriterium",
+            "Güllük (Kreis Milas)",
+            "Bodrum (Kreis Bodrum)"
+          ],
+          "rows": [
+            [
+              "Verwaltung",
+              "Stadtteil von Milas (7.036 Einw., 2023)",
+              "Eigener Landkreis und großes Tourismuszentrum"
+            ],
+            [
+              "Weg zum Flughafen BJV",
+              "Etwa 10 km (~15 Min.)",
+              "Etwa 36 km zum Zentrum (~42 km ab Güllük)"
+            ],
+            [
+              "Größe & Stimmung",
+              "Ruhiger Fischerhafen, steinerne Lagerhäuser, überschaubar",
+              "Ausgeprägtes Nachtleben, Einkaufsviertel, dichte Hotels"
+            ],
+            [
+              "Baden & Ausflüge",
+              "Öffentlicher Strand Manastır, Buchten, Boot nach Iasos",
+              "Zahlreiche Halbinsel-Buchten, Beachclubs und Marinas"
+            ],
+            [
+              "ÖPNV",
+              "MUTTAŞ 4-19 (Milas), 4-20 (Bodrum) und Dolmuş",
+              "Überland-Busbahnhof und dichtes Halbinsel-Dolmuş-Netz"
+            ],
+            [
+              "Nebensaison",
+              "Frachthafen (Bauxit/Feldspat) und Fischerei ganzjährig",
+              "Betrieb in den Badeorten außerhalb Mai–Oktober stark reduziert"
+            ]
+          ]
+        }
       },
       {
         "h": "Was liegt näher am Flughafen?",
@@ -267,7 +391,7 @@
       ],
       [
         "Wie komme ich von Güllük nach Bodrum?",
-        "Dolmuş-Minibusse verbinden beide Orte. Die Strecke beträgt etwa 42 km; Fahrzeiten erfragen Sie bitte vor Ort."
+        "Die Linie MUTTAŞ 4-20 und Dolmuş-Minibusse verbinden beide Orte; aktuelle Fahrzeiten vor Ort prüfen."
       ]
     ]
   },
@@ -295,7 +419,7 @@
       ],
       [
         "Transport",
-        "dolmuş vers Milas et Bodrum"
+        "bus MUTTAŞ et dolmuş vers Milas et Bodrum"
       ]
     ],
     "sections": [
@@ -304,7 +428,47 @@
         "p": [
           "Güllük est un petit quartier de port de pêche du district de Milas, dans la province de Muğla. Bodrum est un district à part entière et une grande station balnéaire. Wikipédia en turc décrit Güllük comme une zone de vacances calme, à taille de petite ville, par contraste avec la foule de Bodrum.",
           "La route qui les sépare fait environ 42 km, soit à peu près 40 minutes. Ces distances sont approximatives et peuvent varier avec la circulation en haute saison."
-        ]
+        ],
+        "table": {
+          "caption": "Güllük et Bodrum côte à côte",
+          "headers": [
+            "Critère",
+            "Güllük (district de Milas)",
+            "Bodrum (district de Bodrum)"
+          ],
+          "rows": [
+            [
+              "Statut",
+              "Quartier de Milas (7 036 hab., 2023)",
+              "District distinct et grande station balnéaire"
+            ],
+            [
+              "Distance aéroport BJV",
+              "Environ 10 km (~15 min)",
+              "Environ 36 km (~42 km depuis Güllük)"
+            ],
+            [
+              "Échelle et ambiance",
+              "Port de pêche calme, entrepôts de pierre, offre limitée",
+              "Vie nocturne animée, nombreuses boutiques et hôtels"
+            ],
+            [
+              "Baignade et sorties",
+              "Plage publique de Manastır, criques, bateau vers Iasos",
+              "Nombreuses baies sur la péninsule, plages privées, marinas"
+            ],
+            [
+              "Transports publics",
+              "Bus MUTTAŞ 4-19 (Milas), 4-20 (Bodrum) et dolmuş",
+              "Gare routière régionale et dense réseau de dolmuş"
+            ],
+            [
+              "Hors saison",
+              "Port minéralier (bauxite/feldspath) et pêche toute l’année",
+              "Activité touristique fortement réduite hors mai–octobre"
+            ]
+          ]
+        }
       },
       {
         "h": "Lequel est le plus proche de l’aéroport ?",
@@ -348,7 +512,7 @@
       ],
       [
         "Comment aller de Güllük à Bodrum ?",
-        "Des minibus collectifs (dolmuş) relient les deux localités. La distance est d’environ 42 km ; renseignez-vous sur place pour les horaires."
+        "La ligne MUTTAŞ 4-20 et des minibus dolmuş relient les deux villes ; vérifiez les horaires sur place."
       ]
     ]
   },
@@ -376,7 +540,7 @@
       ],
       [
         "Transporte",
-        "dolmuş a Milas y Bodrum"
+        "autobuses MUTTAŞ y dolmuş a Milas y Bodrum"
       ]
     ],
     "sections": [
@@ -385,7 +549,47 @@
         "p": [
           "Güllük es un pequeño barrio de puerto pesquero del distrito de Milas, en la provincia de Muğla. Bodrum es un distrito independiente y una gran ciudad turística. La Wikipedia turca describe Güllük como una zona de vacaciones tranquila y de aire pueblerino, frente a las multitudes de Bodrum.",
           "La carretera entre ambos mide unos 42 km, aproximadamente 40 minutos. Las distancias son aproximadas y pueden variar con el tráfico en temporada alta."
-        ]
+        ],
+        "table": {
+          "caption": "Güllük y Bodrum cara a cara",
+          "headers": [
+            "Criterio",
+            "Güllük (distrito de Milas)",
+            "Bodrum (distrito de Bodrum)"
+          ],
+          "rows": [
+            [
+              "Administración",
+              "Barrio de Milas (7.036 hab., 2023)",
+              "Distrito independiente y gran centro turístico"
+            ],
+            [
+              "Distancia al aeropuerto BJV",
+              "Unos 10 km (~15 min)",
+              "Unos 36 km (~42 km desde Güllük)"
+            ],
+            [
+              "Tamaño y ritmo",
+              "Puerto pesquero tranquilo, almacenes de piedra, oferta acotada",
+              "Vida nocturna intensa, gran comercio y abundantes hoteles"
+            ],
+            [
+              "Baño y excursiones",
+              "Playa pública de Manastır, calas, barco estival a Iasos",
+              "Numerosas bahías en la península, clubes de playa y marinas"
+            ],
+            [
+              "Transporte público",
+              "MUTTAŞ 4-19 (Milas), 4-20 (Bodrum) y dolmuş",
+              "Estación regional de autobuses y densa red de dolmuş"
+            ],
+            [
+              "Invierno y actividad",
+              "Puerto comercial (bauxita/feldespato) y pesca todo el año",
+              "Menor actividad turística fuera de la temporada mayo–octubre"
+            ]
+          ]
+        }
       },
       {
         "h": "¿Cuál queda más cerca del aeropuerto?",
@@ -429,7 +633,7 @@
       ],
       [
         "¿Cómo se va de Güllük a Bodrum?",
-        "Hay minibuses compartidos (dolmuş) entre ambos. La distancia es de unos 42 km; consulte los horarios en el lugar."
+        "La línea MUTTAŞ 4-20 y minibuses dolmuş conectan ambos núcleos; consulte los horarios en el lugar."
       ]
     ]
   }
